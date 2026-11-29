@@ -1,0 +1,1133 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poznańska 107 — Studio detailingu w Komornikach | Koncept B</title>
+<meta name="description" content="Studio detailingu w Komornikach. Od 2014 roku: polerowanie lakieru, folie ochronne, zmiana koloru folią, renowacja tapicerki skórzanej, wygłuszanie. Zadzwoń: +48 733 222 954.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="color-scheme" content="dark">
+<script>document.documentElement.classList.add('js')</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Geist+Mono:wght@400..600&family=Geist:wght@300..700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   KONCEPT B — Studio
+   Ciemny, kameralny, rzemieślniczy. Czerń / Lava Orange.
+   Motyw: szew skórzany (przerywana linia), serif + mono.
+   ========================================================= */
+:root{
+  --bg:#0a0a0a;
+  --bg2:#111113;
+  --bg3:#19191c;
+  --tx:#f4f1ec;
+  --tx2:#b9b4ab;
+  --tx3:#7d786f;
+  --line:rgba(255,255,255,.1);
+  --line2:rgba(255,255,255,.2);
+  --or:#ff8200;           /* Signal / Lava Orange — akcent usług */
+  --or-d:#e67300;
+  --co:#005bbb;           /* Cobalt — kolor sklepu Mylna25 */
+  --co-t:#6aa9ff;
+  --f-d:'Fraunces',Georgia,serif;
+  --f-b:'Geist',system-ui,sans-serif;
+  --f-m:'Geist Mono',ui-monospace,Menlo,monospace;
+  --f-l:'Archivo',system-ui,sans-serif;   /* tylko do logotypu */
+  --gut:clamp(18px,4vw,64px);
+  --max:1440px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --r:22px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:var(--f-b);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;z-index:250;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+ul,ol{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4,p,figure,dl,dd{margin:0}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--or);color:#000;padding:10px 16px;z-index:300;transition:top .2s;border-radius:999px;font-weight:600}
+.skip:focus{top:12px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+svg.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+::selection{background:var(--or);color:#000}
+
+/* ---------- typografia ---------- */
+.kicker{display:inline-flex;align-items:center;gap:14px;font-family:var(--f-m);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--tx2);font-weight:500}
+.kicker::before{content:"";width:30px;height:1px;background:var(--or)}
+.d{font-family:var(--f-d);font-weight:300;letter-spacing:-.032em;line-height:.96}
+.d em,.d i{font-style:italic;color:var(--or);font-weight:300}
+.h1{font-size:clamp(3rem,8.2vw,8.6rem);line-height:.92;letter-spacing:-.04em}
+.h2{font-size:clamp(2.3rem,5vw,4.6rem);line-height:1}
+.h3{font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:400;letter-spacing:-.02em;line-height:1.08}
+.lead{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.6;color:var(--tx2);max-width:34em}
+.mono{font-family:var(--f-m);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+
+/* ---------- przyciski ---------- */
+.btn{--bg:var(--or);--fg:#0a0a0a;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 28px;border-radius:999px;background:var(--bg);color:var(--fg);font-weight:600;font-size:15.5px;letter-spacing:.005em;text-decoration:none;white-space:nowrap;transition:background .3s,color .3s,transform .4s var(--ease),box-shadow .4s;box-shadow:0 10px 40px -12px rgba(255,130,0,.55)}
+.btn:hover,.btn:focus-visible{background:var(--tx);color:#0a0a0a;transform:translateY(-2px);box-shadow:0 16px 44px -12px rgba(255,255,255,.35)}
+.btn .i{width:20px;height:20px;transition:transform .35s var(--ease)}
+.btn:hover .i{transform:rotate(-12deg) scale(1.1)}
+.btn small{font-family:var(--f-m);font-weight:500;font-size:12.5px;letter-spacing:.02em;opacity:.75;padding-left:14px;border-left:1px solid rgba(0,0,0,.28)}
+.btn--ghost{--bg:transparent;--fg:var(--tx);box-shadow:inset 0 0 0 1px var(--line2)}
+.btn--ghost:hover,.btn--ghost:focus-visible{background:rgba(255,255,255,.1);color:var(--tx);box-shadow:inset 0 0 0 1px var(--tx)}
+.btn--co{--bg:var(--co);--fg:#fff;box-shadow:0 10px 40px -12px rgba(0,91,187,.7)}
+.btn--co:hover{background:#fff;color:var(--co)}
+.link{display:inline-flex;align-items:center;gap:10px;font-weight:500;text-decoration:none;color:var(--tx);padding-bottom:5px;background:linear-gradient(var(--or),var(--or)) 0 100%/100% 1px no-repeat;transition:background-size .4s var(--ease),color .3s}
+.link:hover{background-size:100% 100%;color:#000}
+.link .i{width:18px;height:18px;transition:transform .35s var(--ease)}
+.link:hover .i{transform:translateX(4px)}
+
+/* link do sklepu — „podświetlany” */
+.shop-link{position:relative;color:var(--co-t);font-weight:600;text-decoration:none;white-space:nowrap;padding:.05em .4em;margin:0 -.2em;border-radius:999px;background:rgba(0,91,187,.2);box-shadow:inset 0 0 0 1px rgba(106,169,255,.35),0 0 24px -4px rgba(0,91,187,.55);transition:background .3s,color .3s,box-shadow .4s;animation:pulse 3.6s ease-in-out 1.2s infinite}
+.shop-link .i{width:.85em;height:.85em;vertical-align:-.06em;margin-left:.15em}
+.shop-link:hover,.shop-link:focus-visible{background:var(--co);color:#fff;box-shadow:inset 0 0 0 1px var(--co-t),0 0 40px 0 rgba(0,91,187,.9);animation:none}
+@keyframes pulse{0%,100%{box-shadow:inset 0 0 0 1px rgba(106,169,255,.3),0 0 14px -6px rgba(0,91,187,.4)}50%{box-shadow:inset 0 0 0 1px rgba(106,169,255,.6),0 0 30px -2px rgba(0,91,187,.8)}}
+@media (prefers-reduced-motion:reduce){.shop-link{animation:none}}
+
+/* ---------- logo (poziome: znak drogi po lewej) ---------- */
+.logo{display:inline-flex;align-items:center;gap:13px;text-decoration:none;color:var(--tx);line-height:1}
+.logo__mark{height:40px;width:auto;aspect-ratio:346/299;fill:currentColor;flex:none}
+.logo__txt{display:flex;flex-direction:column;gap:5px;font-family:var(--f-l);text-transform:uppercase}
+.logo__top{font-weight:800;font-stretch:125%;font-size:11.5px;letter-spacing:.09em}
+.logo__num{font-weight:900;font-stretch:112%;font-size:27px;letter-spacing:-.015em;line-height:.8}
+.logo--lg .logo__mark{height:64px}.logo--lg .logo__top{font-size:18px}.logo--lg .logo__num{font-size:43px}.logo--lg{gap:18px}
+
+/* =========================================================
+   PASEK GÓRNY: przełącznik firm + kontakt
+   ========================================================= */
+.topbar{position:relative;z-index:90;background:#050505;border-bottom:1px solid var(--line);font-size:13px;color:var(--tx2)}
+.topbar__in{display:flex;justify-content:space-between;align-items:center;min-height:46px;gap:20px}
+.sw{display:flex;align-items:center;gap:14px}
+.sw__label{color:var(--tx3)}
+.sw__pill{position:relative;display:flex;padding:3px;border-radius:999px;background:#131315;box-shadow:inset 0 0 0 1px var(--line)}
+.sw__opt{position:relative;z-index:1;display:flex;align-items:center;gap:9px;height:34px;padding:0 16px;border-radius:999px;text-decoration:none;color:var(--tx2);font-weight:500;transition:color .3s,background .3s}
+.sw__opt .dot{width:7px;height:7px;border-radius:50%;background:var(--tx3)}
+.sw__opt .mono{font-size:10px;opacity:.7}
+.sw__opt .i{width:13px;height:13px;opacity:.7;transition:transform .3s var(--ease)}
+.sw__opt.is-active{background:var(--tx);color:#0a0a0a;box-shadow:0 4px 14px -4px rgba(255,255,255,.3)}
+.sw__opt.is-active .dot{background:var(--or)}
+.sw__opt--shop .dot{background:var(--co-t)}
+.sw__opt--shop:hover,.sw__opt--shop:focus-visible{background:var(--co);color:#fff}
+.sw__opt--shop:hover .i{transform:translate(2px,-2px);opacity:1}
+.topbar__info{display:flex;align-items:center;gap:26px}
+.topbar__info li{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.topbar__info .i{width:15px;height:15px;color:var(--or)}
+.topbar__info a{text-decoration:none;color:var(--tx);font-weight:600}
+.topbar__info a:hover{color:var(--or)}
+
+/* =========================================================
+   NAGŁÓWEK + MEGAMENU
+   ========================================================= */
+.header{position:sticky;top:0;z-index:80;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent;background:linear-gradient(180deg,rgba(10,10,10,.75),rgba(10,10,10,0))}
+.header.is-solid{background:rgba(10,10,10,.82);-webkit-backdrop-filter:saturate(1.3) blur(18px);backdrop-filter:saturate(1.3) blur(18px);border-color:var(--line)}
+.header__in{display:flex;align-items:center;justify-content:space-between;min-height:78px;gap:24px}
+.nav{display:flex;align-items:center;gap:4px}
+.nav>li>a,.nav>li>button{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:999px;font-weight:500;font-size:15.5px;text-decoration:none;color:var(--tx2);transition:color .25s,background .25s}
+.nav>li>a:hover,.nav>li>button:hover,.nav>li>button[aria-expanded="true"]{color:var(--tx);background:rgba(255,255,255,.08)}
+.nav .i{width:16px;height:16px;transition:transform .3s var(--ease)}
+.nav button[aria-expanded="true"] .i{transform:rotate(180deg)}
+.header__cta{display:flex;align-items:center;gap:12px}
+.header .btn{min-height:48px;padding:0 22px}
+.burger{display:none;width:48px;height:48px;align-items:center;justify-content:center;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line2)}
+
+.mega{position:absolute;left:0;right:0;top:100%;background:#0c0c0d;border-block:1px solid var(--line);box-shadow:0 50px 80px -30px rgba(0,0,0,.8);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .25s,transform .4s var(--ease),visibility 0s .4s}
+.mega.is-open{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.mega__grid{display:grid;grid-template-columns:1fr 1.15fr .9fr 1.1fr;gap:clamp(24px,3.4vw,64px);padding-block:44px 40px}
+.mega__col h3{display:flex;align-items:baseline;gap:12px;font-family:var(--f-d);font-style:italic;font-weight:300;font-size:2rem;letter-spacing:-.02em;line-height:1;padding-bottom:18px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.mega__col h3 span{font-family:var(--f-m);font-style:normal;font-size:11px;letter-spacing:.14em;color:var(--or)}
+.mega__col a{display:flex;align-items:center;gap:12px;padding:10px 0;font-size:16px;text-decoration:none;color:var(--tx2);transition:color .25s,transform .4s var(--ease)}
+.mega__col a::before{content:"";width:0;height:1px;background:var(--or);transition:width .35s var(--ease)}
+.mega__col a:hover,.mega__col a:focus-visible{color:var(--tx);transform:translateX(2px)}
+.mega__col a:hover::before,.mega__col a:focus-visible::before{width:18px}
+.badge{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;background:var(--or);color:#000;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.mega__prev{position:relative;aspect-ratio:5/5.4;border-radius:var(--r);overflow:hidden;background:var(--bg3)}
+.mega__prev img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.mega__prev::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.75))}
+.mega__prev figcaption{position:absolute;z-index:2;left:18px;right:18px;bottom:16px;font-family:var(--f-d);font-size:1.35rem;font-weight:400;letter-spacing:-.01em}
+.mega__shop{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:30px;padding:16px 22px;border-radius:999px;background:linear-gradient(90deg,rgba(0,91,187,.28),rgba(0,91,187,.06));box-shadow:inset 0 0 0 1px rgba(106,169,255,.25);font-size:15px;color:var(--tx2)}
+.mega__shop p{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+.hero{position:relative;margin-top:-78px;min-height:max(680px,calc(100svh - 46px));display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate;align-items:center;}
+.hero__bg{position:absolute;inset:0;z-index:-3;background:#000}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s var(--ease)}
+.slide.is-on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);filter:saturate(.92) contrast(1.06)}
+.slide.is-on img{animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.13)}}
+@media (prefers-reduced-motion:reduce){.slide.is-on img{animation:none}}
+.hero__shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(10,10,10,.9) 0%,rgba(10,10,10,.62) 42%,rgba(10,10,10,.12) 100%),linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 38%),linear-gradient(180deg,rgba(10,10,10,.5),transparent 24%)}
+.hero__spot{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(560px circle at var(--mx,72%) var(--my,38%),rgba(255,130,0,.16),transparent 62%);mix-blend-mode:screen}
+.hero__in{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:end;padding-block:150px 52px;width: 100%;}
+.hero__txt .kicker{margin-bottom:28px}
+.hero__txt .lead{margin-top:30px;color:#d4cfc6}
+.hero__cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.chap{display:grid;gap:0;align-self:end}
+.chap button{display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:baseline;text-align:left;padding:15px 0;border-top:1px solid var(--line2);color:var(--tx3);position:relative;transition:color .3s}
+.chap button::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--or)}
+.chap button.is-on{color:var(--tx)}
+.chap button.is-on::before{width:100%;animation:wipe var(--dur,7000ms) linear forwards}
+.hero.is-paused .chap button.is-on::before{animation-play-state:paused}
+@keyframes wipe{to{width:100%}}
+.chap button:not(.is-on):hover{color:var(--tx2)}
+.chap .mono{font-size:11px}
+.chap b{font-weight:500;font-size:15px}
+.chap__ctrl{display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid var(--line2);color:var(--tx3)}
+.chap__ctrl button{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line2);color:var(--tx);padding:0;border-top:0;grid-template-columns:none;transition:background .25s,color .25s}
+.chap__ctrl button::before{display:none}
+.chap__ctrl button:hover{background:var(--tx);color:#000}
+.chap__ctrl .i{width:18px;height:18px}
+.strip3{border-top:1px solid var(--line2);background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.strip3__in{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip3 div{padding:20px 28px 20px 0;display:flex;align-items:center;gap:16px}
+.strip3 div+div{padding-left:28px;border-left:1px solid var(--line)}
+.strip3 .i{width:22px;height:22px;color:var(--or)}
+.strip3 b{display:block;font-weight:600;font-size:15.5px;line-height:1.3}
+.strip3 span{display:block;font-size:13px;color:var(--tx3)}
+
+/* =========================================================
+   SEKCJE — wspólne
+   ========================================================= */
+.sec{padding-block:clamp(88px,10vw,168px);position:relative}
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,96px);align-items:end;margin-bottom:clamp(44px,5vw,80px)}
+.head .h2{margin-top:22px}
+.head p.lead{justify-self:end}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+html:not(.js) .reveal{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- manifest + USP ---------- */
+.manifest{font-family:var(--f-d);font-weight:300;font-size:clamp(2rem,4.7vw,4.6rem);line-height:1.1;letter-spacing:-.03em;max-width:19em;margin:34px 0 clamp(64px,8vw,120px)}
+.manifest .w{color:rgba(244,241,236,.16);transition:color .6s var(--ease)}
+.manifest .w.on{color:var(--tx)}
+.manifest em{font-style:italic}
+.manifest em .w.on{color:var(--or)}
+html:not(.js) .manifest .w{color:var(--tx)}
+.usp{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.usp li{padding:30px clamp(16px,2vw,36px) 12px 0;margin-right:clamp(16px,2vw,36px);border-top:1px solid var(--line2);position:relative}
+.usp li::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:56px;background:var(--or)}
+.usp__n{font-family:var(--f-m);font-size:12px;letter-spacing:.14em;color:var(--or)}
+.usp h3{margin:22px 0 14px;font-family:var(--f-d);font-weight:400;font-size:clamp(1.4rem,2vw,1.8rem);letter-spacing:-.02em;line-height:1.1}
+.usp p{font-size:15.5px;color:var(--tx2)}
+
+/* ---------- WYRÓŻNIONA USŁUGA (szew skórzany) ---------- */
+.feat{background:var(--bg2);border-radius:34px;padding:clamp(22px,3.4vw,56px);position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,88px);align-items:center;overflow:hidden}
+.feat::before{content:"";position:absolute;inset:12px;border-radius:24px;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'><rect width='100%25' height='100%25' rx='24' fill='none' stroke='%23ff8200' stroke-opacity='.65' stroke-width='3' stroke-dasharray='10 8' stroke-linecap='round'/></svg>")}
+.feat::after{content:"";position:absolute;right:-12%;top:-30%;width:60%;aspect-ratio:1;background:radial-gradient(closest-side,rgba(255,130,0,.14),transparent);pointer-events:none}
+.feat>*{position:relative;z-index:1}
+.feat__txt{padding:clamp(8px,2vw,28px)}
+.feat__txt .badge{display:inline-block;margin-bottom:24px}
+.feat__txt .h2{margin:0 0 24px}
+.ticks{display:grid;margin:30px 0 36px}
+.ticks li{display:flex;gap:16px;align-items:center;padding:15px 0;border-top:1px solid var(--line);font-size:16.5px}
+.ticks li:last-child{border-bottom:1px solid var(--line)}
+.ticks li::before{content:"";width:18px;height:18px;flex:none;border-radius:50%;background:radial-gradient(circle,var(--or) 0 3px,transparent 3.5px),transparent;box-shadow:inset 0 0 0 1.5px var(--or)}
+.feat__ctas{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}
+.feat__shop{margin-top:30px;padding:18px 22px;border-radius:18px;background:rgba(0,91,187,.14);box-shadow:inset 0 0 0 1px rgba(106,169,255,.22);font-size:15px;color:#c6d9f3;max-width:34em}
+
+.ba{--pos:50%;position:relative;aspect-ratio:5/4.4;border-radius:22px;overflow:hidden;background:#000;user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba__before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba__before img{filter:grayscale(.92) contrast(.7) brightness(.6) sepia(.3) blur(.5px)}
+.ba__before::after{content:"";position:absolute;inset:0;opacity:.55;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .15  0 0 0 1.4 -.35'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.ba__line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:var(--or);box-shadow:0 0 24px rgba(255,130,0,.8)}
+.ba__knob{position:absolute;top:50%;left:var(--pos);width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--or);color:#000;display:grid;place-items:center;box-shadow:0 10px 36px -6px rgba(255,130,0,.7)}
+.ba__knob svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.ba:focus-within .ba__knob{outline:3px solid #fff;outline-offset:3px}
+.ba__tag{position:absolute;top:18px;z-index:2;font-family:var(--f-m);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.55);padding:7px 13px;border-radius:999px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.ba__tag--l{left:18px}.ba__tag--r{right:18px;background:var(--or);color:#000}
+.ba__note{position:absolute;left:20px;bottom:16px;z-index:2;font-family:var(--f-m);font-size:10.5px;letter-spacing:.08em;color:rgba(255,255,255,.8);text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+
+/* ---------- USŁUGI (zakładki + karty) ---------- */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.tab{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 26px 0 22px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line2);font-family:var(--f-d);font-size:1.35rem;font-weight:400;letter-spacing:-.015em;color:var(--tx2);transition:background .3s,color .3s,box-shadow .3s}
+.tab span{font-family:var(--f-m);font-size:11px;letter-spacing:.1em;color:var(--tx3);transition:color .3s}
+.tab:hover{color:var(--tx);box-shadow:inset 0 0 0 1px var(--tx2)}
+.tab[aria-selected="true"]{background:var(--tx);color:#0a0a0a;box-shadow:none}
+.tab[aria-selected="true"] span{color:var(--or-d)}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g1{grid-template-columns:1fr}
+.panel:not([hidden]) .card{animation:up .7s var(--ease) both;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--tx);isolation:isolate;background:var(--bg3);padding:26px}
+.g2 .card{aspect-ratio:16/11}
+.g1 .card{aspect-ratio:21/8}
+.card img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .6s;filter:saturate(.9) brightness(.92)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,10,.1) 25%,rgba(10,10,10,.92))}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .4s;pointer-events:none}
+.card:hover img,.card:focus-visible img,.card.flash img{transform:scale(1.07);filter:saturate(1.05) brightness(1)}
+.card:hover::after,.card:focus-visible::after,.card.flash::after{box-shadow:inset 0 0 0 2px var(--or)}
+.card__top{position:absolute;left:26px;right:26px;top:24px;display:flex;justify-content:space-between;align-items:center}
+.card__n{font-family:var(--f-m);font-size:12px;letter-spacing:.14em;color:var(--tx2)}
+.card__go{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .3s,color .3s,transform .5s var(--ease)}
+.card:hover .card__go,.card.flash .card__go{background:var(--or);color:#000;transform:rotate(-45deg)}
+.card__go .i{width:18px;height:18px}
+.card h3{font-family:var(--f-d);font-weight:400;font-size:clamp(1.5rem,2.1vw,1.9rem);letter-spacing:-.02em;line-height:1.08;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.card p{margin-top:10px;font-size:15px;color:var(--tx2);max-width:28em}
+.cta-strip{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 34px;border-radius:var(--r);background:linear-gradient(100deg,#1f1409,#120d07 60%);box-shadow:inset 0 0 0 1px rgba(255,130,0,.35)}
+.cta-strip p{font-family:var(--f-d);font-size:clamp(1.3rem,2.2vw,1.9rem);font-weight:300;letter-spacing:-.02em;line-height:1.15;max-width:26em}
+.cta-strip p em{font-style:italic;color:var(--or)}
+.svc-shop{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 28px;border-radius:999px;background:linear-gradient(90deg,rgba(0,91,187,.26),rgba(0,91,187,.05));box-shadow:inset 0 0 0 1px rgba(106,169,255,.25);color:var(--tx2);font-size:15.5px}
+.svc-shop p{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+
+/* ---------- REALIZACJE (filmstrip) ---------- */
+.head__ctrl{display:flex;gap:10px;justify-self:end}
+.round{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line2);transition:background .25s,color .25s}
+.round:hover{background:var(--tx);color:#000}
+.round:disabled{opacity:.3;pointer-events:none}
+.round .i{width:22px;height:22px}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding-inline:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));scroll-padding-inline:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));height:clamp(380px,44vw,640px);scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.strip::-webkit-scrollbar{display:none}
+.strip.drag{cursor:grabbing;scroll-snap-type:none}
+.fs{position:relative;flex:none;height:100%;border-radius:var(--r);overflow:hidden;scroll-snap-align:start;background:var(--bg3);display:block;text-align:left;color:var(--tx)}
+.fs--p{aspect-ratio:4/5}.fs--l{aspect-ratio:16/11}
+.fs img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease);pointer-events:none;-webkit-user-drag:none}
+.fs:hover img{transform:scale(1.05)}
+.fs::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.8))}
+.fs figcaption{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.fs figcaption strong{font-family:var(--f-d);font-weight:400;font-size:1.35rem;letter-spacing:-.015em;line-height:1.1}
+.fs figcaption .mono{font-size:11px;color:var(--tx2)}
+.prog{margin-top:30px;display:flex;align-items:center;gap:20px}
+.prog__bar{flex:1;height:2px;background:var(--line2);position:relative;border-radius:2px}
+.prog__bar i{position:absolute;left:0;top:0;bottom:0;width:20%;background:var(--or);border-radius:2px;transition:left .15s linear}
+.prog .mono{color:var(--tx3)}
+
+.lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100%;height:100%;color:var(--tx)}
+.lb::backdrop{background:rgba(5,5,5,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.lb__in{position:relative;width:100%;height:100%;display:grid;grid-template-rows:1fr auto;place-items:center;padding:clamp(16px,4vw,56px)}
+.lb img{max-width:100%;max-height:calc(100vh - 170px);object-fit:contain;border-radius:14px}
+.lb__cap{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1100px;padding-top:18px;font-family:var(--f-d);font-size:1.3rem;gap:20px}
+.lb .round{position:absolute;background:rgba(20,20,22,.7);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lb__btn{top:50%;margin-top:-28px}.lb__btn--p{left:18px}.lb__btn--n{right:18px}.lb__x{top:18px;right:18px}
+
+/* ---------- POLECENIA ---------- */
+.ref{text-align:center;overflow:hidden;background:radial-gradient(60% 70% at 50% 40%,rgba(255,130,0,.12),transparent 70%),var(--bg)}
+.ref .kicker::before{display:none}
+.ref .kicker::after{content:"";width:30px;height:1px;background:var(--or)}
+.ref__giant{font-family:var(--f-d);font-weight:300;font-size:clamp(4.6rem,17vw,16rem);letter-spacing:-.06em;line-height:.85;margin:26px 0 12px;padding-bottom:.08em}
+.ref__giant em{font-style:italic;color:var(--or)}
+.ref__stitch{height:10px;max-width:640px;margin:0 auto 44px;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100%25' height='10'><line x1='0' y1='5' x2='100%25' y2='5' stroke='%23ff8200' stroke-width='2.5' stroke-dasharray='12 9' stroke-linecap='round'/></svg>")}
+.ref p.lead{margin-inline:auto;max-width:36em}
+.ref__cta{margin-top:40px;display:flex;justify-content:center}
+
+/* ---------- O NAS + PROCES ---------- */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,120px);align-items:start}
+.about__l{position:sticky;top:110px;display:grid;gap:30px}
+.about__fig{position:relative;aspect-ratio:4/3.6;border-radius:var(--r);overflow:hidden}
+.about__fig img{width:100%;height:100%;object-fit:cover}
+.about__fig::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.65))}
+.about__fig figcaption{position:absolute;z-index:2;left:20px;bottom:16px;color:var(--tx2)}
+.about__l .h2{margin-top:22px}
+.about__l p{color:var(--tx2);max-width:34em}
+.proof{padding:20px 24px;border-radius:18px;background:rgba(0,91,187,.14);box-shadow:inset 0 0 0 1px rgba(106,169,255,.22);color:#c6d9f3;font-size:16.5px}
+.proof strong{color:var(--tx);font-weight:600}
+.steps__h{margin-bottom:40px}
+.steps__h .h2{margin-top:22px;font-size:clamp(2rem,3.6vw,3.4rem)}
+.steps{position:relative;display:grid;gap:0}
+.steps::before{content:"";position:absolute;left:31px;top:20px;bottom:20px;width:3px;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='3' height='100%25'><line x1='1.5' y1='0' x2='1.5' y2='100%25' stroke='%23ff8200' stroke-opacity='.7' stroke-width='3' stroke-dasharray='10 9' stroke-linecap='round'/></svg>")}
+.step{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 28px;padding-bottom:44px}
+.step:last-child{padding-bottom:0}
+.step__n{position:relative;z-index:1;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--or);font-family:var(--f-d);font-style:italic;font-weight:300;font-size:2rem;color:var(--or);transition:background .4s,color .4s}
+.step:hover .step__n{background:var(--or);color:#000}
+.step h4{font-family:var(--f-d);font-weight:400;font-size:clamp(1.4rem,2vw,1.8rem);letter-spacing:-.02em;line-height:1.1;padding-top:6px;margin-bottom:10px}
+.step p{color:var(--tx2);max-width:32em;font-size:16px}
+
+/* ---------- KONTAKT ---------- */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,88px);align-items:stretch}
+.contact__l{display:flex;flex-direction:column;gap:38px}
+.contact__tel{display:inline-block;font-family:var(--f-d);font-weight:300;font-size:clamp(2.4rem,5vw,4.8rem);letter-spacing:-.045em;line-height:1;text-decoration:none;white-space:nowrap;background:linear-gradient(var(--or),var(--or)) 0 100%/0 2px no-repeat;padding-bottom:12px;transition:background-size .6s var(--ease),color .3s}
+.contact__tel:hover{background-size:100% 2px;color:var(--or)}
+.dl{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line2)}
+.dl div{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
+.dl dt{font-family:var(--f-m);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tx3);margin-bottom:8px}
+.dl dd{font-size:18px;line-height:1.45}
+.contact__btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+.map{position:relative;min-height:460px;border-radius:var(--r);overflow:hidden;background:var(--bg3);box-shadow:inset 0 0 0 1px var(--line)}
+.map iframe{position:absolute;left:0;top:-130px;width:100%;height:calc(100% + 130px);border:0;filter:invert(.92) hue-rotate(180deg) grayscale(.55) contrast(.92) brightness(.95)}
+.map::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--line);pointer-events:none;background:linear-gradient(180deg,rgba(10,10,10,.25),transparent 25%,transparent 75%,rgba(10,10,10,.35))}
+.map__pin{position:absolute;left:18px;bottom:18px;z-index:2;background:var(--or);color:#000;padding:10px 16px;border-radius:999px;font-family:var(--f-m);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+
+/* ---------- STOPKA ---------- */
+.footer{background:var(--bg);border-top:1px solid var(--line);padding-top:clamp(64px,7vw,112px);position:relative;overflow:hidden}
+.roof__h{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:44px}
+.roof__h .h2{margin-top:20px;max-width:12em}
+.roof__h p{color:var(--tx2);max-width:30em}
+.pan{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel2{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:70px;min-height:340px;padding:clamp(26px,3vw,44px);border-radius:28px;text-decoration:none;color:var(--tx);overflow:hidden;isolation:isolate;transition:transform .6s var(--ease),box-shadow .5s}
+.panel2--here{background:var(--bg2);box-shadow:inset 0 0 0 1px var(--line2)}
+.panel2--shop{background:linear-gradient(140deg,#0a3d7a,#005bbb 60%,#1f78e0);box-shadow:0 30px 70px -30px rgba(0,91,187,.8)}
+.panel2--shop:hover{transform:translateY(-6px)}
+.road-bg{position:absolute;right:-50px;bottom:-70px;width:320px;z-index:-1;opacity:.07;fill:currentColor;transition:opacity .5s,transform .8s var(--ease)}
+.panel2:hover .road-bg{opacity:.16;transform:translateY(-10px)}
+.panel2__top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-m);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line2);color:var(--tx2)}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--or)}
+.panel2--shop .chip{box-shadow:inset 0 0 0 1px rgba(255,255,255,.45);color:#fff}
+.panel2--shop .chip i{background:#fff}
+.panel2 h3{font-family:var(--f-d);font-weight:300;font-size:clamp(1.8rem,3vw,2.7rem);letter-spacing:-.03em;line-height:1.05}
+.panel2 p{margin-top:12px;color:var(--tx2);max-width:28em;font-size:16px}
+.panel2--shop p{color:#d3e4fa}
+.panel2__go{display:inline-flex;align-items:center;gap:12px;margin-top:24px;font-weight:600}
+.panel2__go .i{width:44px;height:44px;padding:12px;border-radius:50%;box-shadow:inset 0 0 0 1px currentColor;transition:background .3s,color .3s,transform .5s var(--ease)}
+.panel2:hover .panel2__go .i{background:#fff;color:var(--co);transform:rotate(-45deg)}
+.panel2--here:hover .panel2__go .i{background:var(--tx);color:#000;transform:translateY(-3px)}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:40px;padding-block:64px;margin-top:64px;border-top:1px solid var(--line)}
+.foot h4{font-family:var(--f-m);font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tx3);margin-bottom:18px}
+.foot li{padding:5px 0}
+.foot a{text-decoration:none;color:var(--tx2)}
+.foot a:hover{color:var(--or)}
+.foot p{color:var(--tx3);font-size:15px;max-width:22em}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:24px;border-top:1px solid var(--line);color:var(--tx3);font-size:13px}
+
+/* =========================================================
+   PRAWY, RUCHOMY ELEMENT → SKLEP (zawsze widoczny)
+   plakietka „25” + kontekstowy komunikat
+   ========================================================= */
+.fab{position:fixed;right:14px;top:50%;z-index:95;translate:0 -50%;transition:opacity .45s,transform .6s var(--ease)}
+.fab.is-hidden{opacity:0;pointer-events:none;transform:translateX(40px)}
+.fab__a{display:flex;align-items:center;justify-content:flex-end;gap:0;text-decoration:none;color:var(--tx)}
+.fab__card{width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:width .6s var(--ease),opacity .4s,margin .6s var(--ease);margin-right:0}
+.fab__card>div{width:274px;padding:16px 20px;border-radius:22px;background:rgba(18,18,20,.82);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:inset 0 0 0 1px rgba(106,169,255,.3),0 24px 50px -16px rgba(0,0,0,.7);white-space:normal;display:grid;gap:6px}
+.fab__card .mono{font-size:10.5px;color:var(--co-t)}
+.fab__card b{font-family:var(--f-d);font-weight:400;font-size:1.35rem;letter-spacing:-.015em;line-height:1.1}
+.fab__tip{font-size:14px;line-height:1.4;color:var(--tx2);min-height:2.8em;transition:opacity .3s}
+.fab__card .go{display:inline-flex;align-items:center;gap:8px;color:var(--co-t);font-weight:600;font-size:14px}
+.fab.is-open .fab__card,.fab__a:hover .fab__card,.fab__a:focus-visible .fab__card{width:274px;opacity:1;margin-right:12px}
+.fab__badge{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;width:58px;padding:7px 7px 12px;border-radius:999px;background:rgba(18,18,20,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 16px 40px -12px rgba(0,0,0,.7);transition:background .35s,box-shadow .35s}
+.fab__num{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--co);color:#fff;font-family:var(--f-l);font-weight:900;font-stretch:112%;font-size:18px;letter-spacing:-.02em;box-shadow:0 6px 18px -4px rgba(0,91,187,.8)}
+.fab__num::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1.5px solid var(--co-t);opacity:0;animation:ping 3.4s ease-out 2.5s infinite}
+@keyframes ping{0%{opacity:.8;transform:scale(.85)}70%,100%{opacity:0;transform:scale(1.5)}}
+.fab__lbl{writing-mode:vertical-rl;rotate:180deg;font-family:var(--f-m);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--tx2);line-height:1}
+.fab__arr{width:14px;height:14px;color:var(--co-t)}
+.fab__a:hover .fab__badge,.fab.is-open .fab__badge{background:var(--co);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),0 16px 50px -8px rgba(0,91,187,.9)}
+.fab__a:hover .fab__num,.fab.is-open .fab__num{background:#fff;color:var(--co)}
+.fab__a:hover .fab__lbl,.fab__a:hover .fab__arr,.fab.is-open .fab__lbl,.fab.is-open .fab__arr{color:#fff}
+@media (prefers-reduced-motion:reduce){.fab__num::after{animation:none}}
+
+.toast{position:fixed;left:50%;bottom:28px;z-index:300;translate:-50% 30px;max-width:min(92vw,520px);background:rgba(22,22,24,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--tx);padding:16px 24px;border-radius:999px;font-size:15px;box-shadow:inset 0 0 0 1px rgba(106,169,255,.4),0 20px 50px -10px rgba(0,0,0,.7);opacity:0;pointer-events:none;transition:.4s var(--ease)}
+.toast.show{opacity:1;translate:-50% 0}
+
+/* ---------- mobilne: pasek „Zadzwoń” + menu ---------- */
+.callbar{display:none}
+.drawer{position:fixed;inset:0;z-index:150;background:var(--bg);transform:translateY(-102%);transition:transform .6s var(--ease);overflow:auto;display:flex;flex-direction:column;visibility:hidden}
+.drawer.is-open{transform:none;visibility:visible}
+.drawer__top{display:flex;align-items:center;justify-content:space-between;padding:16px var(--gut);border-bottom:1px solid var(--line)}
+.drawer nav{padding:10px var(--gut) 24px;flex:1}
+.drawer nav>a,.drawer summary{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);font-family:var(--f-d);font-weight:300;font-size:2rem;letter-spacing:-.03em;text-decoration:none;cursor:pointer;list-style:none}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer details[open] summary .i{transform:rotate(180deg)}
+.drawer details div{padding:6px 0 18px}
+.drawer details h5{font-family:var(--f-d);font-style:italic;font-weight:300;font-size:1.3rem;color:var(--or);margin:16px 0 4px}
+.drawer details a{display:block;padding:9px 0;font-size:1.05rem;text-decoration:none;color:var(--tx2)}
+.drawer__foot{padding:20px var(--gut) calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px;border-top:1px solid var(--line);background:var(--bg2)}
+.drawer__foot .sw__pill{display:grid;grid-template-columns:1fr 1fr}
+.drawer__foot .sw__opt{justify-content:center;height:44px}
+
+/* =========================================================
+   RESPONSYWNOŚĆ
+   ========================================================= */
+@media (max-width:1180px){
+  .topbar__info li:nth-child(2){display:none}
+  .nav>li>a,.nav>li>button{padding:0 13px}
+  .mega__grid{grid-template-columns:1fr 1.2fr .9fr}
+  .mega__prev{display:none}
+  .header__cta .btn small{display:none}
+  .hero__in{grid-template-columns:1fr}
+  .chap{display:none}
+}
+@media (max-width:980px){
+  .nav,.header__cta .btn{display:none}
+  .burger{display:inline-flex}
+  .mega{display:none}
+  .topbar__info,.sw__label{display:none}
+  .sw{width:100%}.sw__pill{width:100%;display:grid;grid-template-columns:1fr 1fr}
+  .sw__opt{justify-content:center;padding:0 8px}.sw__opt .mono{display:none}
+  .topbar__in{padding-block:6px}
+  .hero{min-height:max(620px,calc(100svh - 120px))}
+  .hero__in{padding-block:120px 36px}
+  .strip3__in{grid-template-columns:1fr}
+  .strip3 div,.strip3 div+div{padding:14px 0;border-left:0}
+  .strip3 div+div{border-top:1px solid var(--line)}
+  .strip3 div:nth-child(2){display:none}
+  .head,.about,.feat,.contact{grid-template-columns:1fr}
+  .head{align-items:start}
+  .head p.lead,.head__ctrl{justify-self:start}
+  .about__l{position:static}
+  .usp{grid-template-columns:1fr 1fr;row-gap:12px}
+  .usp li{margin-right:0;padding-right:20px}
+  .g3{grid-template-columns:1fr 1fr}
+  .g1 .card{aspect-ratio:16/10}
+  .pan{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .map{min-height:340px}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:120;gap:10px}
+  .callbar .btn{flex:1;min-height:58px;box-shadow:0 14px 40px -8px rgba(255,130,0,.6),0 0 0 6px rgba(10,10,10,.55)}
+  .callbar .btn--ghost{flex:none;width:58px;padding:0;--bg:rgba(20,20,22,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  body{padding-bottom:92px}
+  .fab{right:10px;top:auto;bottom:96px;translate:none}
+  .fab__card{display:none}
+  .fab__badge{flex-direction:row;width:auto;height:46px;padding:5px 14px 5px 5px;gap:10px}
+  .fab__num{width:36px;height:36px;font-size:15px}
+  .fab__lbl{writing-mode:horizontal-tb;rotate:none;font-size:11px}
+  .fab__arr{display:block}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .usp{grid-template-columns:1fr}
+  .g3,.g2{grid-template-columns:1fr}
+  .g2 .card{aspect-ratio:4/3.4}
+  .card{aspect-ratio:4/3.6}
+  .dl{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  .hero__cta .btn{width:100%}
+  .cta-strip{padding:24px}
+  .svc-shop{border-radius:22px}
+  .mega__shop{border-radius:22px}
+  .tab{height:50px;font-size:1.15rem;padding:0 18px 0 16px}
+  .step{grid-template-columns:52px minmax(0,1fr);gap:0 18px}
+  .step__n{width:52px;height:52px;font-size:1.6rem}
+  .steps::before{left:25px}
+  .strip{height:clamp(340px,92vw,440px)}
+  .lb .round{top:auto;bottom:18px;margin:0}
+  .lb__cap{padding-bottom:72px}
+  .panel2{min-height:300px}
+}
+</style>
+</head>
+
+<body id="top">
+<a class="skip" href="#main">Przejdź do treści</a>
+
+<!-- ============ SPRITE IKON ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 5.9 5.9l1.5-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></symbol>
+    <!-- znak drogi z logo (dwie belki) -->
+    <symbol id="road" viewBox="0 0 346 299"><path d="M128 0h30l-47 299H0zM188 0h30l128 299H235z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ PASEK GÓRNY ============ -->
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <div class="sw">
+      <span class="sw__label mono">Nasze firmy</span>
+      <nav class="sw__pill" aria-label="Nasze firmy">
+        <a class="sw__opt is-active" href="#top" aria-current="page"><span class="dot"></span>Poznańska 107 <span class="mono">Usługi</span></a>
+        <a class="sw__opt sw__opt--shop" href="#" data-shop><span class="dot"></span>Mylna25 <span class="mono">Sklep</span><svg class="i"><use href="#i-ur"/></svg></a>
+      </nav>
+    </div>
+    <ul class="topbar__info">
+      <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+48733222954">+48 733 222 954</a></li>
+      <li><svg class="i"><use href="#i-pin"/></svg>ul. Poznańska 107, Komorniki</li>
+      <li><svg class="i"><use href="#i-clock"/></svg>8:00–16:00</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ NAGŁÓWEK ============ -->
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" aria-label="Poznańska 107 — strona główna">
+      <svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg>
+      <span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span>
+    </a>
+
+    <nav aria-label="Główna">
+      <ul class="nav">
+        <li><button type="button" aria-expanded="false" aria-controls="mega" id="mega-btn">Usługi <svg class="i"><use href="#i-chev"/></svg></button></li>
+        <li><a href="#realizacje">Realizacje</a></li>
+        <li><a href="#o-nas">O nas</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__cta">
+      <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>733 222 954</small></a>
+      <button class="burger" type="button" aria-label="Otwórz menu" aria-controls="drawer" id="burger"><svg class="i"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+
+  <!-- MEGAMENU -->
+  <div class="mega" id="mega" role="region" aria-label="Usługi">
+    <div class="wrap">
+      <div class="mega__grid">
+        <div class="mega__col">
+          <h3>Wnętrze <span>02</span></h3>
+          <a href="#uslugi" data-tab="wnetrze" data-card="usluga-wnetrze" data-prev="1771491237218-cbd4a707497e" data-cap="Pielęgnacja wnętrza">Kompleksowa pielęgnacja wnętrza</a>
+          <a href="#uslugi" data-tab="wnetrze" data-card="usluga-skora" data-prev="1775848366579-3178bc69115c" data-cap="Renowacja tapicerki skórzanej">Renowacja tapicerki skórzanej <span class="badge">Specjalność</span></a>
+        </div>
+        <div class="mega__col">
+          <h3>Zewnątrz <span>06</span></h3>
+          <a href="#uslugi" data-tab="zewnatrz" data-card="usluga-lakier" data-prev="1617898528081-20d57598d40d" data-cap="Zabezpieczenie lakieru">Zabezpieczenie lakieru</a>
+          <a href="#uslugi" data-tab="zewnatrz" data-card="usluga-folia" data-prev="1632605157148-6313421c504b" data-cap="Zmiana koloru folią">Zmiana koloru folią</a>
+          <a href="#uslugi" data-tab="zewnatrz" data-card="usluga-polerowanie" data-prev="1780558852671-e47265577239" data-cap="Polerowanie lakieru">Polerowanie lakieru</a>
+          <a href="#uslugi" data-tab="zewnatrz" data-card="usluga-reflektory" data-prev="1665944956738-7bde2372622d" data-cap="Korekta reflektorów">Korekta reflektorów</a>
+          <a href="#uslugi" data-tab="zewnatrz" data-card="usluga-wgniecenia" data-prev="1788030467582-663f136ce63f" data-cap="Usuwanie wgnieceń">Usuwanie wgnieceń</a>
+          <a href="#uslugi" data-tab="zewnatrz" data-card="usluga-szyby" data-prev="1690022676526-2762ac826843" data-cap="Przyciemnianie szyb">Przyciemnianie szyb</a>
+        </div>
+        <div class="mega__col">
+          <h3>Wygłuszanie <span>01</span></h3>
+          <a href="#uslugi" data-tab="wyglus" data-card="usluga-wyglus" data-prev="1599836653544-c39c4666e627" data-cap="Wygłuszanie pojazdu">Wygłuszanie / wyciszanie pojazdu</a>
+        </div>
+        <figure class="mega__prev" aria-hidden="true">
+          <img id="mega-img" src="https://images.unsplash.com/photo-1775848366579-3178bc69115c?auto=format&fit=crop&w=700&q=70" alt="" width="700" height="756">
+          <figcaption id="mega-cap">Renowacja tapicerki skórzanej</figcaption>
+        </figure>
+      </div>
+      <!-- <div class="mega__shop">
+        <p><span class="mono" style="color:var(--co-t)">Druga firma</span> Szukasz chemii i akcesoriów do własnego auta? Zajrzyj do sklepu <a class="shop-link" href="#" data-shop>Mylna25.pl<svg class="i"><use href="#i-ur"/></svg></a></p>
+        <a class="link" href="#kontakt">Umów rozmowę <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div> -->
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" data-hero aria-label="Wprowadzenie" data-tip="Chemia i akcesoria detailingowe — w naszym sklepie.">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="slide is-on" data-cap="Zabezpieczenie lakieru"><img src="https://images.unsplash.com/photo-1787178605090-8532e8a6ba00?auto=format&fit=crop&w=2000&q=72" alt="" width="2000" height="1250" style="object-position:62% 50%" fetchpriority="high"></div>
+    <div class="slide" data-cap="Polerowanie lakieru"><img src="https://images.unsplash.com/photo-1708805282695-ef186db20192?auto=format&fit=crop&w=2000&q=72" alt="" width="2000" height="1250" style="object-position:50% 28%" fetchpriority="low"></div>
+    <div class="slide" data-cap="Renowacja tapicerki skórzanej"><img src="https://images.unsplash.com/photo-1705079483667-844c6e5c6085?auto=format&fit=crop&w=2000&q=72" alt="" width="2000" height="1250" fetchpriority="low"></div>
+    <div class="slide" data-cap="Zmiana koloru folią"><img src="https://images.unsplash.com/photo-1646531840695-62810bcd1171?auto=format&fit=crop&w=2000&q=72" alt="" width="2000" height="1250" style="object-position:60% 50%" fetchpriority="low"></div>
+  </div>
+  <div class="hero__shade"></div>
+  <div class="hero__spot"></div>
+
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <p class="kicker reveal">Poznańska 107 · Komorniki · since 2014</p>
+      <h1 class="d h1 reveal" style="--d:.08s">Zajmiemy się <br><em>Twoim</em> autem</h1>
+      <p class="lead reveal" style="--d:.18s">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore obcaecati quidem fugiat incidunt quam, cumque aperiam hic architecto repudiandae deserunt itaque perspiciatis dolorem dolore sint dignissimos veniam, non unde voluptatem. </p>
+      <div class="hero__cta reveal" style="--d:.28s">
+        <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>+48 733 222 954</small></a>
+        <a class="btn btn--ghost" href="#realizacje">Zobacz realizacje <svg class="i"><use href="#i-down"/></svg></a>
+      </div>
+    </div>
+    <div class="chap reveal" style="--d:.34s" role="tablist" aria-label="Slajdy">
+      <button type="button" class="is-on"><span class="mono">01</span><b>Zabezpieczenie lakieru</b></button>
+      <button type="button"><span class="mono">02</span><b>Polerowanie lakieru</b></button>
+      <button type="button"><span class="mono">03</span><b>Renowacja tapicerki skórzanej</b></button>
+      <button type="button"><span class="mono">04</span><b>Zmiana koloru folią</b></button>
+      <div class="chap__ctrl"><span class="mono" data-count>01 / 04</span><button type="button" data-pp aria-label="Zatrzymaj pokaz slajdów"><svg class="i"><use href="#i-pause"/></svg></button></div>
+    </div>
+  </div>
+
+  <!-- <div class="strip3"><div class="wrap strip3__in">
+    <div><svg class="i"><use href="#i-clock"/></svg><p><b>Od 2014 roku</b><span>doświadczenie, które widać</span></p></div>
+    <div><svg class="i"><use href="#i-pin"/></svg><p><b>ul. Poznańska 107, Komorniki</b><span>zadzwoń, wpadnij na rozmowę</span></p></div>
+    <div><svg class="i"><use href="#i-phone"/></svg><p><b>8:00–16:00</b><span>telefonicznie i na miejscu</span></p></div>
+  </div> -->
+</div>
+</section>
+
+<!-- ============ 2. USP ============ -->
+<section class="sec" id="dlaczego" data-tip="Pracujemy na renomowanych produktach — kupisz je w sklepie.">
+  <div class="wrap">
+    <p class="kicker reveal">Dlaczego Poznańska 107</p>
+    <p class="manifest" data-manifest>Jesteśmy <em>małą pracownią</em> — i&nbsp;to jest nasza siła. Każde auto dostaje tyle uwagi, ile potrzebuje, a&nbsp;każdy klient — <em>rozmowę</em>, nie&nbsp;gotowy pakiet.</p>
+    <ul class="usp">
+      <li class="reveal"><span class="usp__n">01</span><h3>Doświadczenie od&nbsp;2014&nbsp;roku</h3><p>Znamy branżę od lat. Przetrwaliśmy wiele zmieniających się trendów, więc wiemy, co naprawdę się sprawdza.</p></li>
+      <li class="reveal" style="--d:.08s"><span class="usp__n">02</span><h3>Indywidualne podejście</h3><p>Mniejsza skala to więcej uwagi dla każdego klienta i&nbsp;każdego auta. Usługa jest szyta na&nbsp;miarę.</p></li>
+      <li class="reveal" style="--d:.16s"><span class="usp__n">03</span><h3>Bliska relacja z&nbsp;klientem</h3><p>Bezpośredni kontakt zamiast anonimowego procesu. To on buduje zaufanie i&nbsp;długą współpracę.</p></li>
+      <li class="reveal" style="--d:.24s"><span class="usp__n">04</span><h3>Siła poleceń</h3><p>Nowi klienci przychodzą od&nbsp;dotychczasowych. Tak wygląda zaufanie budowane latami.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 3. WYRÓŻNIONA USŁUGA ============ -->
+<section class="sec" style="padding-top:0" id="usluga-skora" data-tip="Po renowacji skóry — środki do pielęgnacji kupisz w sklepie.">
+  <div class="wrap">
+    <div class="feat reveal">
+      <div class="feat__txt">
+        <span class="badge">Nasza specjalność</span>
+        <h2 class="d h2">Skóra, która znów <em>cieszy.</em></h2>
+        <p class="lead">Renowacja tapicerki skórzanej: przywracamy kolor, miękkość i&nbsp;wygląd — dobierając metodę do&nbsp;stanu Twojego wnętrza, a&nbsp;nie odwrotnie.</p>
+        <ul class="ticks">
+          <li>Gruntowne czyszczenie i&nbsp;odtłuszczenie skóry</li>
+          <li>Naprawa pęknięć, przetarć i&nbsp;uszkodzeń</li>
+          <li>Odświeżenie lub zmiana koloru</li>
+          <li>Zabezpieczenie przed dalszym zużyciem</li>
+        </ul>
+        <div class="feat__ctas">
+          <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Opisz nam stan wnętrza</a>
+          <a class="link" href="#uslugi" data-tab="wnetrze" data-card="usluga-skora-card">Szczegóły usługi <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+        <!-- <p class="feat__shop">Po renowacji skórę warto pielęgnować. Odpowiednie środki znajdziesz w&nbsp;sklepie <a class="shop-link" href="#" data-shop>Mylna25.pl<svg class="i"><use href="#i-ur"/></svg></a></p> -->
+      </div>
+      <div class="ba" data-ba>
+        <img src="https://images.unsplash.com/photo-1775848366579-3178bc69115c?auto=format&fit=crop&w=1400&q=72" alt="Tapicerka skórzana — po renowacji" width="1400" height="1232" loading="lazy">
+        <div class="ba__before"><img src="https://images.unsplash.com/photo-1775848366579-3178bc69115c?auto=format&fit=crop&w=1400&q=72" alt="Tapicerka skórzana — przed renowacją" width="1400" height="1232" loading="lazy"></div>
+        <span class="ba__tag ba__tag--l">Przed</span><span class="ba__tag ba__tag--r">Po</span>
+        <div class="ba__line"></div>
+        <div class="ba__knob"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Porównanie przed i po renowacji — przesuń suwak">
+        <span class="ba__note">Podgląd modułu · docelowo zdjęcia z realizacji</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ USŁUGI ============ -->
+<section class="sec" style="padding-top:clamp(40px,5vw,80px)" id="uslugi" data-tip="Chemia, którą widzisz w pracy — kupisz ją w sklepie.">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker reveal">Usługi</p><h2 class="d h2 reveal" style="--d:.06s">Trzy obszary. <em>Jedna firma.</em></h2></div>
+      <p class="lead reveal" style="--d:.12s">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus nobis soluta minima suscipit saepe expedita qui nulla, natus dicta maxime, amet nesciunt repellat assumenda, voluptatem ullam quas optio molestias ratione.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Obszary usług">
+      <button class="tab" role="tab" type="button" id="t-wnetrze" data-tab="wnetrze" aria-selected="false" aria-controls="p-wnetrze" tabindex="-1">Wnętrze <span>02</span></button>
+      <button class="tab" role="tab" type="button" id="t-zewnatrz" data-tab="zewnatrz" aria-selected="true" aria-controls="p-zewnatrz">Zewnątrz <span>06</span></button>
+      <button class="tab" role="tab" type="button" id="t-wyglus" data-tab="wyglus" aria-selected="false" aria-controls="p-wyglus" tabindex="-1">Wygłuszanie <span>01</span></button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-wnetrze" aria-labelledby="t-wnetrze" data-panel="wnetrze" hidden>
+      <div class="grid g2">
+        <a class="card" id="usluga-wnetrze" href="#kontakt" style="--i:0"><img src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=1000&q=70" alt="" loading="lazy" width="1000" height="690"><div class="card__top"><span class="card__n">01</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Kompleksowa pielęgnacja wnętrza</h3><p>Dokładne czyszczenie, odświeżenie i&nbsp;zabezpieczenie wszystkich powierzchni we wnętrzu auta.</p></a>
+        <a class="card" id="usluga-skora-card" href="#kontakt" style="--i:1"><img src="https://images.unsplash.com/photo-1775848366579-3178bc69115c?auto=format&fit=crop&w=1000&q=70" alt="" loading="lazy" width="1000" height="690"><div class="card__top"><span class="card__n">02</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Renowacja tapicerki skórzanej <span class="badge">Specjalność</span></h3><p>Naprawa uszkodzeń, odświeżenie koloru i&nbsp;zabezpieczenie skóry — aby znów wyglądała i&nbsp;była przyjemna w&nbsp;dotyku.</p></a>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-zewnatrz" aria-labelledby="t-zewnatrz" data-panel="zewnatrz">
+      <div class="grid g3">
+        <a class="card" id="usluga-lakier" href="#kontakt" style="--i:0"><img src="https://images.unsplash.com/photo-1617898528081-20d57598d40d?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" width="900" height="1125"><div class="card__top"><span class="card__n">03</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Zabezpieczenie lakieru</h3><p>Folia ochronna, powłoka lub wosk — dobrane do&nbsp;auta i&nbsp;sposobu użytkowania.</p></a>
+        <a class="card" id="usluga-folia" href="#kontakt" style="--i:1"><img src="https://images.unsplash.com/photo-1632605157148-6313421c504b?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" width="900" height="1125"><div class="card__top"><span class="card__n">04</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Zmiana koloru folią</h3><p>Oklejanie całego auta lub wybranych elementów — nowy wygląd bez ingerencji w&nbsp;lakier.</p></a>
+        <a class="card" id="usluga-polerowanie" href="#kontakt" style="--i:2"><img src="https://images.unsplash.com/photo-1780558852671-e47265577239?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" width="900" height="1125"><div class="card__top"><span class="card__n">05</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Polerowanie lakieru</h3><p>Usuwanie rys i&nbsp;matowienia, odzyskanie głębi koloru i&nbsp;połysku.</p></a>
+        <a class="card" id="usluga-reflektory" href="#kontakt" style="--i:3"><img src="https://images.unsplash.com/photo-1665944956738-7bde2372622d?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" width="900" height="1125"><div class="card__top"><span class="card__n">06</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Korekta reflektorów</h3><p>Przywracamy przejrzystość zmatowiałych kloszy — lepszy wygląd i&nbsp;widoczność.</p></a>
+        <a class="card" id="usluga-wgniecenia" href="#kontakt" style="--i:4"><img src="https://images.unsplash.com/photo-1788030467582-663f136ce63f?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" width="900" height="1125"><div class="card__top"><span class="card__n">07</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Usuwanie wgnieceń</h3><p>Likwidacja wgnieceń i&nbsp;poprawa wyglądu karoserii.</p></a>
+        <a class="card" id="usluga-szyby" href="#kontakt" style="--i:5"><img src="https://images.unsplash.com/photo-1690022676526-2762ac826843?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" width="900" height="1125"><div class="card__top"><span class="card__n">08</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Przyciemnianie szyb</h3><p>Folie dobrane do&nbsp;auta — więcej prywatności i&nbsp;komfortu podczas jazdy.</p></a>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-wyglus" aria-labelledby="t-wyglus" data-panel="wyglus" hidden>
+      <div class="grid g1">
+        <a class="card" id="usluga-wyglus" href="#kontakt" style="--i:0"><img src="https://images.unsplash.com/photo-1599836653544-c39c4666e627?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" width="1600" height="610"><div class="card__top"><span class="card__n">09</span><span class="card__go"><svg class="i"><use href="#i-arrow"/></svg></span></div><h3>Wygłuszanie / wyciszanie pojazdu</h3><p>Mniej hałasu z&nbsp;drogi i&nbsp;układu jezdnego, wyższy komfort w&nbsp;trasie.</p></a>
+      </div>
+    </div>
+
+    <div class="cta-strip reveal">
+      <p>Nie znalazłeś czego szukasz? Zadzwoń — <em>porozmawiamy.</em></p>
+      <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>733 222 954</small></a>
+    </div>
+    <!-- <div class="svc-shop reveal">
+      <p><span class="mono" style="color:var(--co-t)">Wolisz zadbać o&nbsp;auto sam?</span> Chemię i&nbsp;akcesoria — te, na&nbsp;których pracujemy — znajdziesz w&nbsp;sklepie <a class="shop-link" href="#" data-shop>Mylna25.pl<svg class="i"><use href="#i-ur"/></svg></a></p>
+      <a class="btn btn--co" href="#" data-shop style="min-height:48px;padding:0 22px">Przejdź do sklepu <svg class="i"><use href="#i-ur"/></svg></a>
+    </div> -->
+  </div>
+</section>
+
+<!-- ============ 4. GALERIA ============ -->
+<section class="sec" id="realizacje" style="padding-top:clamp(24px,4vw,64px)" data-tip="Zdjęcia z pracowni — a środki z tych prac w sklepie.">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker reveal">Realizacje</p><h2 class="d h2 reveal" style="--d:.06s">Efekty widać. <em>Zobacz sam.</em></h2></div>
+      <div class="head__ctrl reveal" style="--d:.12s"><button class="round" type="button" data-s-prev aria-label="Przewiń w lewo"><svg class="i"><use href="#i-arrow-l"/></svg></button><button class="round" type="button" data-s-next aria-label="Przewiń w prawo"><svg class="i"><use href="#i-arrow"/></svg></button></div>
+    </div>
+  </div>
+  <div class="strip" id="strip" tabindex="0" role="region" aria-label="Realizacje — przewiń poziomo">
+    <button class="fs fs--p" data-full="1780558852671-e47265577239" data-t="Polerowanie lakieru"><img src="https://images.unsplash.com/photo-1780558852671-e47265577239?auto=format&fit=crop&w=900&q=70" alt="Polerowanie lakieru" width="900" height="1125" loading="lazy"><figcaption><strong>Polerowanie lakieru</strong><span class="mono">01</span></figcaption></button>
+    <button class="fs fs--l" data-full="1699078042053-ecd9166d3f26" data-t="Zmiana koloru folią"><img src="https://images.unsplash.com/photo-1699078042053-ecd9166d3f26?auto=format&fit=crop&w=1300&q=70" alt="Auto w nowym kolorze po oklejeniu folią" width="1300" height="900" loading="lazy"><figcaption><strong>Zmiana koloru folią</strong><span class="mono">02</span></figcaption></button>
+    <button class="fs fs--p" data-full="1775848366579-3178bc69115c" data-t="Renowacja tapicerki skórzanej"><img src="https://images.unsplash.com/photo-1775848366579-3178bc69115c?auto=format&fit=crop&w=900&q=70" alt="Perforowana skóra z kontrastowym szwem" width="900" height="1125" loading="lazy"><figcaption><strong>Renowacja tapicerki skórzanej</strong><span class="mono">03</span></figcaption></button>
+    <button class="fs fs--p" data-full="1617898528081-20d57598d40d" data-t="Folia ochronna"><img src="https://images.unsplash.com/photo-1617898528081-20d57598d40d?auto=format&fit=crop&w=900&q=70" alt="Folia ochronna na przodzie auta" width="900" height="1125" loading="lazy"><figcaption><strong>Folia ochronna</strong><span class="mono">04</span></figcaption></button>
+    <button class="fs fs--l" data-full="1783740486469-eee891153ff6" data-t="Zmiana koloru folią"><img src="https://images.unsplash.com/photo-1783740486469-eee891153ff6?auto=format&fit=crop&w=1300&q=70" alt="Auto w chromowej folii w garażu" width="1300" height="900" loading="lazy"><figcaption><strong>Zmiana koloru folią</strong><span class="mono">05</span></figcaption></button>
+    <button class="fs fs--l" data-full="1665944956738-7bde2372622d" data-t="Korekta reflektorów"><img src="https://images.unsplash.com/photo-1665944956738-7bde2372622d?auto=format&fit=crop&w=1300&q=70" alt="Reflektory sportowego auta" width="1300" height="900" loading="lazy"><figcaption><strong>Korekta reflektorów</strong><span class="mono">06</span></figcaption></button>
+    <button class="fs fs--p" data-full="1705079483667-844c6e5c6085" data-t="Pielęgnacja wnętrza"><img src="https://images.unsplash.com/photo-1705079483667-844c6e5c6085?auto=format&fit=crop&w=900&q=70" alt="Brązowe skórzane wnętrze auta" width="900" height="1125" loading="lazy"><figcaption><strong>Pielęgnacja wnętrza</strong><span class="mono">07</span></figcaption></button>
+    <button class="fs fs--l" data-full="1760135442898-edd0018b8682" data-t="Zabezpieczenie lakieru"><img src="https://images.unsplash.com/photo-1760135442898-edd0018b8682?auto=format&fit=crop&w=1300&q=70" alt="Białe auto w oświetlonej pracowni" width="1300" height="900" loading="lazy"><figcaption><strong>Zabezpieczenie lakieru</strong><span class="mono">08</span></figcaption></button>
+    <button class="fs fs--p" data-full="1778784076372-33d719338063" data-t="Wygłuszanie pojazdu"><img src="https://images.unsplash.com/photo-1778784076372-33d719338063?auto=format&fit=crop&w=900&q=70" alt="Panel drzwi we wnętrzu auta" width="900" height="1125" loading="lazy"><figcaption><strong>Wygłuszanie pojazdu</strong><span class="mono">09</span></figcaption></button>
+    <button class="fs fs--l" data-full="1711513503808-53380d724182" data-t="Polerowanie lakieru"><img src="https://images.unsplash.com/photo-1711513503808-53380d724182?auto=format&fit=crop&w=1300&q=70" alt="Czerwone auto sportowe w garażu" width="1300" height="900" loading="lazy"><figcaption><strong>Polerowanie lakieru</strong><span class="mono">10</span></figcaption></button>
+  </div>
+  <div class="wrap"><div class="prog"><div class="prog__bar"><i id="prog"></i></div><span class="mono">Przeciągnij lub użyj strzałek</span></div></div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Powiększone zdjęcie">
+  <div class="lb__in">
+    <button class="round lb__x" type="button" aria-label="Zamknij" data-lb-close><svg class="i"><use href="#i-x"/></svg></button>
+    <button class="round lb__btn lb__btn--p" type="button" aria-label="Poprzednie" data-lb-prev><svg class="i"><use href="#i-arrow-l"/></svg></button>
+    <img id="lb-img" alt="">
+    <button class="round lb__btn lb__btn--n" type="button" aria-label="Następne" data-lb-next><svg class="i"><use href="#i-arrow"/></svg></button>
+    <div class="lb__cap"><span id="lb-cap"></span><span class="mono" id="lb-n"></span></div>
+  </div>
+</dialog>
+
+<!-- ============ 5. POLECENIA (zamiast opinii) ============ -->
+<section class="sec ref" id="polecenia" data-tip="Polecamy też nasz sklep — tak jak nas polecają klienci.">
+  <div class="wrap">
+    <p class="kicker reveal">Polecenia</p>
+    <h2 class="ref__giant reveal" style="--d:.06s">Zaufaj <em>doświadeczniu</em></h2>
+    <div class="ref__stitch reveal" aria-hidden="true" style="--d:.1s"></div>
+    <p class="lead reveal" style="--d:.14s">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil accusantium in dolore pariatur! Reprehenderit, magni voluptatibus laborum sequi molestiae quidem provident modi, nulla alias unde, asperiores adipisci totam ad. Nam!</p>
+    <div class="ref__cta reveal" style="--d:.2s"><a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń i&nbsp;porozmawiajmy</a></div>
+  </div>
+</section>
+
+<!-- ============ 6. O NAS + PROCES ============ -->
+<section class="sec" id="o-nas" data-tip="Nasze produkty pochodzą z jednego miejsca — sklepu Mylna25.">
+  <div class="wrap about">
+    <div class="about__l">
+      <figure class="about__fig reveal"><img src="https://images.unsplash.com/photo-1665326278095-6526bd0990d8?auto=format&fit=crop&w=1100&q=72" alt="Studio detailingu z oświetleniem studyjnym" loading="lazy" width="1100" height="990"><figcaption class="mono">Studio · Komorniki</figcaption></figure>
+      <div>
+        <p class="kicker reveal">O nas</p>
+        <h2 class="d h2 reveal" style="--d:.06s">Małe studio, <em>duża uwaga.</em></h2>
+      </div>
+      <p class="lead reveal" style="--d:.1s">Od&nbsp;2014&nbsp;roku zajmujemy się detailingiem w&nbsp;Komornikach. Każdemu autu poświęcamy tyle uwagi, ile potrzebuje — bez pośpiechu i&nbsp;bez gotowych szablonów.</p>
+      <p class="proof reveal" style="--d:.14s"><strong>Pracujemy wyłącznie na&nbsp;renomowanych produktach.</strong> Zaopatrujemy się w&nbsp;nie w&nbsp;sklepie <a class="shop-link" href="#" data-shop>Mylna25.pl<svg class="i"><use href="#i-ur"/></svg></a> — naszej drugiej firmie.</p>
+      <div class="reveal" style="--d:.18s"><a class="link" href="#" onclick="return false">Poznaj naszą historię <svg class="i"><use href="#i-arrow"/></svg></a></div>
+    </div>
+
+    <div>
+      <div class="steps__h"><p class="kicker reveal">Jak pracujemy</p><h3 class="d h2 reveal" style="--d:.06s">Od telefonu <em>do&nbsp;odbioru.</em></h3></div>
+      <ol class="steps">
+        <li class="step reveal"><span class="step__n">1</span><div><h4>Rozmowa i&nbsp;poznanie potrzeb</h4><p>Spokojna rozmowa bez narzucania własnej opinii. Dopytujemy i&nbsp;słuchamy, czego potrzebujesz — zamiast gotowych pakietów wspólnie analizujemy potrzeby. To podstawa usługi szytej na&nbsp;miarę.</p></div></li>
+        <li class="step reveal"><span class="step__n">2</span><div><h4>Propozycja rozwiązania</h4><p>Proponujemy kompleksowe rozwiązanie dopasowane do&nbsp;Ciebie i&nbsp;wspólnie szukamy złotego środka.</p></div></li>
+        <li class="step reveal"><span class="step__n">3</span><div><h4>Wycena</h4><p>Ustalamy kwotę za każdą usługę lub jej część — wiesz, za co płacisz.</p></div></li>
+        <li class="step reveal"><span class="step__n">4</span><div><h4>Termin</h4><p>Ustalamy termin dogodny dla obu stron.</p></div></li>
+        <li class="step reveal"><span class="step__n">5</span><div><h4>Realizacja i&nbsp;odbiór</h4><p>Wykonujemy prace, a&nbsp;przy odbiorze razem oglądamy efekt.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. KONTAKT ============ -->
+<section class="sec" id="kontakt" style="padding-top:0;padding-bottom:clamp(56px,6vw,96px)" data-tip="Zajrzyj też do sklepu — chemia i akcesoria detailingowe.">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact__l">
+        <div>
+          <p class="kicker reveal">Kontakt</p>
+          <h2 class="d h2 reveal" style="--d:.06s;margin:22px 0 30px">Tu mógłby być formularz kontaktowy. Ale my <em>wolimy rozmawiać.</em></h2>
+          <p class="lead reveal" style="--d:.1s">Wierzymy, że najlepsze pomysły zaczynają się od rozmowy, a nie od wypełniania kolejnych rubryk.</p>
+          <a class="contact__tel reveal" style="--d:.1s; margin-top:20px;" href="tel:+48733222954">+48 733 222 954</a>
+        </div>
+        <dl class="dl reveal" style="--d:.14s">
+          <div><dt>Adres</dt><dd>ul. Poznańska 107<br>Komorniki</dd></div>
+          <div><dt>Godziny otwarcia</dt><dd>8:00–16:00</dd></div>
+        </dl>
+        <div class="contact__btns reveal" style="--d:.18s">
+          <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń teraz</a>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Pozna%C5%84ska+107%2C+Komorniki" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Wyznacz trasę</a>
+        </div>
+      </div>
+      <div class="map reveal" style="--d:.1s">
+        <iframe title="Mapa dojazdu — ul. Poznańska 107, Komorniki" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pozna%C5%84ska%20107%2C%20Komorniki&output=embed&hl=pl"></iframe>
+        <span class="map__pin">Poznańska 107</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ STOPKA ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <section id="pod-jednym-dachem" aria-labelledby="roof-h">
+      <div class="roof__h">
+        <div><p class="kicker">Pod jednym dachem</p><h2 class="d h2" id="roof-h">Dwie firmy. <em>Jeden dach.</em></h2></div>
+        <p>Usługi detailingowe i&nbsp;sklep z&nbsp;artykułami detailingowymi — prowadzimy oba. Przechodź między nimi jednym kliknięciem.</p>
+      </div>
+      <div class="pan">
+        <a class="panel2 panel2--here" href="#top" aria-current="page">
+          <svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg>
+          <div class="panel2__top">
+            <span class="logo logo--lg"><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span></span>
+            <span class="chip"><i></i>Jesteś tutaj</span>
+          </div>
+          <div><h3>Usługi detailingowe</h3><p>Polerowanie, folie, renowacja skóry, wygłuszanie. Od 2014 roku w&nbsp;Komornikach.</p><span class="panel2__go">Wróć na górę <svg class="i"><use href="#i-arrow"/></svg></span></div>
+        </a>
+        <a class="panel2 panel2--shop" href="#" data-shop>
+          <svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg>
+          <div class="panel2__top">
+            <span class="logo logo--lg"><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Mylna</span><span class="logo__num">25</span></span></span>
+            <span class="chip"><i></i>Sklep</span>
+          </div>
+          <div><h3>Sklep z&nbsp;artykułami detailingowymi</h3><p>Renomowana chemia i&nbsp;akcesoria — te same, na&nbsp;których pracujemy w&nbsp;pracowni.</p><span class="panel2__go">Przejdź do Mylna25.pl <svg class="i"><use href="#i-ur"/></svg></span></div>
+        </a>
+      </div>
+    </section>
+
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top" aria-label="Poznańska 107"><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span></a>
+        <p style="margin-top:20px">Studio detailingu w&nbsp;Komornikach. Od&nbsp;2014&nbsp;roku.</p>
+      </div>
+      <div><h4>Nawigacja</h4><ul><li><a href="#uslugi">Usługi</a></li><li><a href="#realizacje">Realizacje</a></li><li><a href="#o-nas">O nas</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
+      <div><h4>Usługi</h4><ul><li><a href="#uslugi" data-tab="wnetrze">Wnętrze</a></li><li><a href="#uslugi" data-tab="zewnatrz">Zewnątrz</a></li><li><a href="#uslugi" data-tab="wyglus">Wygłuszanie</a></li><li><a href="#" data-shop>Sklep Mylna25.pl ↗</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+48733222954">+48 733 222 954</a></li><li>ul. Poznańska 107, Komorniki</li><li>8:00–16:00</li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Poznańska 107. Wszelkie prawa zastrzeżone.</span><span>Krzysztof Zalewski · Koncept B</span></div>
+  </div>
+</footer>
+
+<!-- ============ PRAWY, RUCHOMY ELEMENT → SKLEP ============ -->
+<aside class="fab" id="fab" aria-label="Sklep Mylna25">
+  <a class="fab__a" href="#" data-shop aria-label="Przejdź do sklepu Mylna25.pl">
+    <span class="fab__card"><div>
+      <span class="mono">Druga firma · Sklep</span>
+      <b>Mylna25.pl</b>
+      <span class="fab__tip" data-fab-tip>Chemia i akcesoria detailingowe — w naszym sklepie.</span>
+      <span class="go">Przejdź do sklepu <svg class="i"><use href="#i-ur"/></svg></span>
+    </div></span>
+    <span class="fab__badge"><span class="fab__num">25</span><span class="fab__lbl">Sklep</span><svg class="i fab__arr"><use href="#i-ur"/></svg></span>
+  </a>
+</aside>
+
+<!-- mobilny pasek Zadzwoń -->
+<div class="callbar">
+  <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>733 222 954</small></a>
+  <a class="btn btn--ghost" href="#kontakt" aria-label="Kontakt i mapa"><svg class="i"><use href="#i-pin"/></svg></a>
+</div>
+
+<!-- mobilne menu -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <a class="logo" href="#top" data-close><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span></a>
+    <button class="burger" type="button" aria-label="Zamknij menu" data-close><svg class="i"><use href="#i-x"/></svg></button>
+  </div>
+  <nav aria-label="Menu mobilne">
+    <details>
+      <summary>Usługi <svg class="i"><use href="#i-chev"/></svg></summary>
+      <div>
+        <h5>Wnętrze</h5><a href="#uslugi" data-tab="wnetrze" data-card="usluga-wnetrze">Kompleksowa pielęgnacja wnętrza</a><a href="#uslugi" data-tab="wnetrze" data-card="usluga-skora-card">Renowacja tapicerki skórzanej</a>
+        <h5>Zewnątrz</h5><a href="#uslugi" data-tab="zewnatrz" data-card="usluga-lakier">Zabezpieczenie lakieru</a><a href="#uslugi" data-tab="zewnatrz" data-card="usluga-folia">Zmiana koloru folią</a><a href="#uslugi" data-tab="zewnatrz" data-card="usluga-polerowanie">Polerowanie lakieru</a><a href="#uslugi" data-tab="zewnatrz" data-card="usluga-reflektory">Korekta reflektorów</a><a href="#uslugi" data-tab="zewnatrz" data-card="usluga-wgniecenia">Usuwanie wgnieceń</a><a href="#uslugi" data-tab="zewnatrz" data-card="usluga-szyby">Przyciemnianie szyb</a>
+        <h5>Wygłuszanie</h5><a href="#uslugi" data-tab="wyglus" data-card="usluga-wyglus">Wygłuszanie / wyciszanie pojazdu</a>
+      </div>
+    </details>
+    <a href="#realizacje" data-close>Realizacje</a>
+    <a href="#o-nas" data-close>O nas</a>
+    <a href="#kontakt" data-close>Kontakt</a>
+  </nav>
+  <div class="drawer__foot">
+    <nav class="sw__pill" aria-label="Nasze firmy">
+      <a class="sw__opt is-active" href="#top" data-close><span class="dot"></span>Poznańska 107</a>
+      <a class="sw__opt sw__opt--shop" href="#" data-shop><span class="dot"></span>Mylna25 <svg class="i"><use href="#i-ur"/></svg></a>
+    </nav>
+    <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>+48 733 222 954</small></a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+  /* ============================================================
+     ADRES SKLEPU — gdy powstanie strona Mylna25, wpisz go tutaj.
+     Dopóki pole jest puste, kliknięcie pokazuje komunikat podglądu.
+     ============================================================ */
+  const SHOP_URL = '';
+  const U = (id, w = 1400, q = 72) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=${q}`;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canHover = matchMedia('(hover:hover)').matches;
+
+  /* --- polskie „sierotki” --- */
+  (function orphans(){
+    const w = document.createTreeWalker($('#main'), NodeFilter.SHOW_TEXT);
+    const re = /(^|[\s(„"])([aiouwzAIOUWZ]|na|do|po|za|od|we|ze|ku|że|bo|lub|czy)\s+(?=\S)/g;
+    const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+    nodes.forEach(n => { if (n.parentElement.closest('script,style,svg')) return; const t = n.nodeValue.replace(re, '$1$2 ').replace(re, '$1$2 '); if (t !== n.nodeValue) n.nodeValue = t; });
+  })();
+
+  /* --- link do sklepu --- */
+  const toast = $('#toast'); let tt;
+  function say(msg){ toast.textContent = msg; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 4200); }
+  $$('[data-shop]').forEach(a => {
+    if (SHOP_URL) a.href = SHOP_URL;
+    a.addEventListener('click', e => { if (!SHOP_URL) { e.preventDefault(); say('Tu będzie przejście do sklepu Mylna25.pl — strona sklepu jest w przygotowaniu.'); } });
+  });
+
+  /* --- nagłówek: tło po przewinięciu --- */
+  const header = $('#header');
+  const onScroll = () => header.classList.toggle('is-solid', scrollY > 40);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* --- megamenu --- */
+  const mega = $('#mega'), megaBtn = $('#mega-btn');
+  let closeT;
+  const openMega = () => { clearTimeout(closeT); mega.classList.add('is-open'); megaBtn.setAttribute('aria-expanded', 'true'); header.classList.add('is-solid'); };
+  const closeMega = () => { mega.classList.remove('is-open'); megaBtn.setAttribute('aria-expanded', 'false'); onScroll(); };
+  megaBtn.addEventListener('click', e => { if (canHover && e.detail > 0) return openMega(); mega.classList.contains('is-open') ? closeMega() : openMega(); });
+  megaBtn.parentElement.addEventListener('mouseenter', () => { if (canHover) openMega(); });
+  header.addEventListener('mouseleave', () => { closeT = setTimeout(closeMega, 160); });
+  header.addEventListener('mouseenter', () => clearTimeout(closeT));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && mega.classList.contains('is-open')) { closeMega(); megaBtn.focus(); } });
+  document.addEventListener('click', e => { if (!header.contains(e.target)) closeMega(); });
+  mega.addEventListener('focusout', e => { if (!mega.contains(e.relatedTarget) && e.relatedTarget !== megaBtn) closeMega(); });
+  const mImg = $('#mega-img'), mCap = $('#mega-cap');
+  $$('[data-prev]', mega).forEach(a => {
+    const show = () => { const src = U(a.dataset.prev, 700, 70); if (mImg.src !== src) { mImg.style.opacity = 0; const im = new Image(); im.onload = () => { mImg.src = src; mImg.style.opacity = 1; }; im.src = src; } mCap.textContent = a.dataset.cap; };
+    a.addEventListener('mouseenter', show); a.addEventListener('focus', show);
+  });
+
+  /* --- menu mobilne --- */
+  const drawer = $('#drawer');
+  const setDrawer = on => { drawer.classList.toggle('is-open', on); drawer.setAttribute('aria-hidden', String(!on)); document.body.style.overflow = on ? 'hidden' : ''; };
+  $('#burger').addEventListener('click', () => setDrawer(true));
+  $$('[data-close]', drawer).forEach(el => el.addEventListener('click', () => setDrawer(false)));
+
+  /* --- usługi: zakładki + skok do karty --- */
+  const tabs = $$('.tab'), panels = $$('.panel');
+  function selectTab(name){
+    tabs.forEach(t => { const on = t.dataset.tab === name; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    panels.forEach(p => { p.hidden = p.dataset.panel !== name; });
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => selectTab(t.dataset.tab));
+    t.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); selectTab(n.dataset.tab); });
+  });
+  function openService(tab, id){
+    selectTab(tab);
+    const card = id && document.getElementById(id);
+    const target = card || $('#uslugi');
+    requestAnimationFrame(() => {
+      const y = card ? card.getBoundingClientRect().top + scrollY - innerHeight * .22 : target.getBoundingClientRect().top + scrollY - 90;
+      scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
+      if (card) { card.classList.add('flash'); setTimeout(() => card.classList.remove('flash'), 2200); }
+    });
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-tab]'); if (!a) return;
+    e.preventDefault(); closeMega(); setDrawer(false);
+    openService(a.dataset.tab, a.dataset.card);
+  });
+
+  /* --- hero --- */
+  (function hero(){
+    const root = $('[data-hero]'); const slides = $$('.slide', root), chap = $$('.chap > button:not([data-pp])', root);
+    const cnt = $('[data-count]', root), pp = $('[data-pp]', root);
+    const DUR = 7000; let i = 0, timer, paused = reduce;
+    root.style.setProperty('--dur', DUR + 'ms');
+    function paint(){
+      slides.forEach((s, k) => s.classList.toggle('is-on', k === i));
+      chap.forEach((b, k) => { b.classList.remove('is-on'); });
+      void root.offsetWidth; chap[i].classList.add('is-on');
+      cnt.textContent = String(i + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
+    }
+    function arm(){ clearTimeout(timer); if (!paused) timer = setTimeout(() => go(i + 1), DUR); }
+    function go(n){ i = (n + slides.length) % slides.length; paint(); arm(); }
+    chap.forEach((b, k) => b.addEventListener('click', () => go(k)));
+    function setPaused(p){ paused = p; root.classList.toggle('is-paused', p); pp.innerHTML = `<svg class="i"><use href="#${p ? 'i-play' : 'i-pause'}"/></svg>`; pp.setAttribute('aria-label', p ? 'Wznów pokaz slajdów' : 'Zatrzymaj pokaz slajdów'); if (p) clearTimeout(timer); else go(i); }
+    pp.addEventListener('click', () => setPaused(!paused));
+    if (reduce) setPaused(true); else { paint(); arm(); }
+    document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else if (!paused) arm(); });
+    /* reflektor podążający za kursorem */
+    if (canHover && !reduce) {
+      let raf; root.addEventListener('pointermove', e => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { const r = root.getBoundingClientRect(); root.style.setProperty('--mx', (e.clientX - r.left) + 'px'); root.style.setProperty('--my', (e.clientY - r.top) + 'px'); }); });
+    }
+  })();
+
+  /* --- manifest: słowa rozjaśniają się podczas przewijania --- */
+  (function manifest(){
+    const el = $('[data-manifest]'); if (!el) return;
+    const words = [];
+    (function split(node){
+      [...node.childNodes].forEach(n => {
+        if (n.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          n.nodeValue.split(/(\s+)/).forEach(tok => { if (!tok) return; if (/^\s+$/.test(tok)) frag.append(tok); else { const s = document.createElement('span'); s.className = 'w'; s.textContent = tok; words.push(s); frag.append(s); } });
+          n.replaceWith(frag);
+        } else if (n.nodeType === 1) split(n);
+      });
+    })(el);
+    const lit = p => words.forEach((w, k) => w.classList.toggle('on', k / words.length < p));
+    if (reduce) { lit(1.1); return; }
+    let raf;
+    const upd = () => { const r = el.getBoundingClientRect(), vh = innerHeight; const p = (vh * .82 - r.top) / (r.height + vh * .3); lit(Math.max(0, Math.min(1.1, p * 1.12))); };
+    addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(upd); }, { passive: true }); upd();
+  })();
+
+  /* --- przed / po --- */
+  (function ba(){
+    $$('[data-ba]').forEach(el => {
+      const r = $('input', el); let touched = false;
+      const set = v => el.style.setProperty('--pos', v + '%');
+      r.addEventListener('input', () => { touched = true; set(r.value); });
+      set(50);
+      if (reduce) return;
+      new IntersectionObserver((en, ob) => { if (!en[0].isIntersecting) return; ob.disconnect();
+        const t0 = performance.now(), D = 2200;
+        (function tick(t){ if (touched) return; const p = Math.min((t - t0) / D, 1); const v = 50 + Math.sin(p * Math.PI * 2) * 26 * (1 - p * .2); set(v); r.value = v; if (p < 1) requestAnimationFrame(tick); else { set(50); r.value = 50; } })(t0);
+      }, { threshold: .55 }).observe(el);
+    });
+  })();
+
+  /* --- galeria: filmstrip (przeciąganie, strzałki, pasek postępu) + lightbox --- */
+  (function gallery(){
+    const strip = $('#strip'), prog = $('#prog'), items = $$('.fs', strip);
+    const prev = $('[data-s-prev]'), next = $('[data-s-next]');
+    const upd = () => { const max = strip.scrollWidth - strip.clientWidth; const p = max > 0 ? strip.scrollLeft / max : 0; const w = Math.max(12, strip.clientWidth / strip.scrollWidth * 100); prog.style.width = w + '%'; prog.style.left = (p * (100 - w)) + '%'; prev.disabled = strip.scrollLeft < 8; next.disabled = strip.scrollLeft > max - 8; };
+    strip.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
+    const step = () => Math.max(300, strip.clientWidth * .6);
+    prev.addEventListener('click', () => strip.scrollBy({ left: -step(), behavior: 'smooth' }));
+    next.addEventListener('click', () => strip.scrollBy({ left: step(), behavior: 'smooth' }));
+    strip.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); } if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); } });
+    /* drag myszą */
+    let down = false, sx = 0, sl = 0, moved = 0;
+    strip.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = 0; sx = e.clientX; sl = strip.scrollLeft; });
+    addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); if (moved > 5) { strip.classList.add('drag'); strip.scrollLeft = sl - dx; } });
+    addEventListener('pointerup', () => { if (!down) return; down = false; setTimeout(() => strip.classList.remove('drag'), 0); });
+    /* lightbox */
+    const lb = $('#lb'), lbImg = $('#lb-img'), lbCap = $('#lb-cap'), lbN = $('#lb-n'); let idx = 0;
+    const show = n => { idx = (n + items.length) % items.length; const s = items[idx]; lbImg.src = U(s.dataset.full, 1800, 80); lbImg.alt = s.dataset.t; lbCap.textContent = s.dataset.t; lbN.textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0'); };
+    items.forEach((s, k) => s.addEventListener('click', () => { if (moved > 5) { moved = 0; return; } show(k); lb.showModal(); }));
+    $('[data-lb-close]').addEventListener('click', () => lb.close());
+    $('[data-lb-prev]').addEventListener('click', () => show(idx - 1));
+    $('[data-lb-next]').addEventListener('click', () => show(idx + 1));
+    lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb__in')) lb.close(); });
+    lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+  })();
+
+  /* --- pojawianie się sekcji --- */
+  const io = new IntersectionObserver(en => en.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1, rootMargin: '0px 0px -5% 0px' });
+  $$('.reveal').forEach(el => io.observe(el));
+
+  /* --- boczna plakietka → sklep: kontekstowy komunikat, ukrycie przy kaflu w stopce, „peek” raz na sesję --- */
+  (function fab(){
+    const f = $('#fab'), tip = $('[data-fab-tip]'), roof = $('#pod-jednym-dachem');
+    new IntersectionObserver(en => f.classList.toggle('is-hidden', en[0].isIntersecting), { threshold: .3 }).observe(roof);
+    /* komunikat dopasowany do sekcji, która jest akurat w centrum ekranu */
+    let cur = '';
+    const tipIO = new IntersectionObserver(en => en.forEach(e => {
+      if (!e.isIntersecting || e.target.dataset.tip === cur) return;
+      cur = e.target.dataset.tip; tip.style.opacity = 0;
+      setTimeout(() => { tip.textContent = cur; tip.style.opacity = 1; }, 220);
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    $$('[data-tip]').forEach(s => tipIO.observe(s));
+    let seen = false; try { seen = sessionStorage.getItem('p107b-peek') === '1'; } catch (e) {}
+    if (!seen && !reduce && matchMedia('(min-width:981px)').matches) {
+      setTimeout(() => { f.classList.add('is-open'); setTimeout(() => f.classList.remove('is-open'), 3400); try { sessionStorage.setItem('p107b-peek', '1'); } catch (e) {} }, 4200);
+    }
+  })();
+})();
+</script>
+</body>
+</html>

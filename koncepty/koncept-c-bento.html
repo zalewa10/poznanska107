@@ -1,0 +1,1158 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poznańska 107 — Detailing w Komornikach | Koncept C „Bento”</title>
+<meta name="description" content="Pracownia detailingu w Komornikach. Od 2014 roku: polerowanie lakieru, folie ochronne, zmiana koloru folią, renowacja tapicerki skórzanej, wygłuszanie. Zadzwoń: +48 733 222 954.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4f1f8">
+<script>document.documentElement.classList.add('js')</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Figtree:wght@300..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   KONCEPT C — „BENTO”
+   Siatka bento, karuzele, duże zaokrąglenia.
+   Ultraviolet (usługi) + Lime (sklep Mylna25).
+   ========================================================= */
+:root{
+  --bg:#f4f1f8;
+  --card:#ffffff;
+  --lilac:#ebe3f4;
+  --lilac-2:#dccdee;
+  --ink:#14101b;
+  --ink-2:#4b4556;
+  --ink-3:#877f94;
+  --line:#e2daec;
+  --pu:#602f82;           /* Ultraviolet — akcent usług */
+  --pu-d:#43205e;
+  --pu-dd:#1c0d2b;
+  --pu-l:#c6a3ec;
+  --lime:#cedc00;         /* Lime Green — kolor sklepu Mylna25 */
+  --lime-d:#a9b500;
+  --lime-l:#f3f7c4;
+  --f-d:'Bricolage Grotesque',system-ui,sans-serif;
+  --f-b:'Figtree',system-ui,sans-serif;
+  --f-m:'Geist Mono',ui-monospace,Menlo,monospace;
+  --f-l:'Archivo',system-ui,sans-serif;     /* tylko logotyp */
+  --gap:14px;
+  --gut:clamp(12px,2vw,28px);
+  --max:1480px;
+  --r-xl:34px;
+  --r-l:26px;
+  --r-m:18px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:104px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-b);font-size:17px;line-height:1.58;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+ul,ol{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4,p,figure,dl,dd{margin:0}
+:focus-visible{outline:2.5px solid var(--pu);outline-offset:3px}
+.dark :focus-visible,.t-pu :focus-visible,.t-ink :focus-visible{outline-color:var(--lime)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 18px;z-index:300;border-radius:999px;transition:top .2s}
+.skip:focus{top:12px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+svg.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+::selection{background:var(--pu);color:#fff}
+
+/* ---------- typografia ---------- */
+.d{font-family:var(--f-d);font-weight:600;letter-spacing:-.038em;line-height:.98}
+.d em{font-style:normal;color:var(--pu)}
+.t-pu .d em,.t-ink .d em,.dark .d em{color:var(--lime)}
+.h1{font-size:clamp(2.5rem,5.2vw,5.2rem)}
+.h2{font-size:clamp(2rem,4vw,3.7rem)}
+.h3{font-size:clamp(1.35rem,1.9vw,1.75rem);letter-spacing:-.025em;line-height:1.08;font-weight:600}
+.lead{font-size:clamp(1.02rem,1.25vw,1.18rem);line-height:1.55;color:var(--ink-2);max-width:34em}
+.mono{font-family:var(--f-m);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.chip{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 15px;border-radius:999px;background:rgba(255,255,255,.7);box-shadow:inset 0 0 0 1px rgba(98,47,130,.14);font-family:var(--f-m);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;white-space:nowrap}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--pu)}
+.chip--glass{background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);color:#fff}
+.chip--glass i{background:var(--lime)}
+.chip--lime{background:var(--lime);box-shadow:none;color:var(--ink)}
+.chip--lime i{background:var(--ink)}
+.chip--ink{background:var(--ink);color:#fff;box-shadow:none}
+
+/* ---------- kafelek ---------- */
+.tile{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--r-xl);background:var(--card);padding:clamp(22px,2.4vw,36px)}
+.t-pu{background:var(--pu);color:#fff}
+.t-pud{background:linear-gradient(150deg,#2c1443,#1c0d2b 70%);color:#fff}
+.t-ink{background:var(--ink);color:#fff}
+.t-lilac{background:var(--lilac)}
+.t-lime{background:var(--lime);color:var(--ink)}
+.t-pu .lead,.t-pud .lead,.t-ink .lead{color:rgba(255,255,255,.76)}
+.tile--hover{transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.tile--hover:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(40,10,70,.5)}
+.tile>*{position:relative;z-index:1}
+.tile .road-bg{position:absolute;z-index:0;fill:currentColor;opacity:.07;pointer-events:none}
+
+/* ---------- przyciski ---------- */
+.btn{--bg:var(--pu);--fg:#fff;--hv:var(--ink);position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 26px;border-radius:999px;background:var(--bg);color:var(--fg);font-weight:700;font-size:15.5px;text-decoration:none;white-space:nowrap;transition:background .3s,color .3s,transform .5s var(--ease),box-shadow .4s;box-shadow:0 12px 30px -14px rgba(96,47,130,.8)}
+.btn:hover,.btn:focus-visible{background:var(--hv);transform:translateY(-2px)}
+.btn .i{width:20px;height:20px;transition:transform .4s var(--ease)}
+.btn:hover .i{transform:rotate(-14deg) scale(1.1)}
+.btn small{font-family:var(--f-m);font-weight:500;font-size:12.5px;letter-spacing:.02em;opacity:.8;padding-left:14px;border-left:1px solid rgba(255,255,255,.35)}
+.btn--white{--bg:#fff;--fg:var(--ink);--hv:var(--lime);box-shadow:0 12px 30px -14px rgba(0,0,0,.4)}
+.btn--lime{--bg:var(--lime);--fg:var(--ink);--hv:#fff;box-shadow:0 12px 30px -14px rgba(206,220,0,.7)}
+.btn--ink{--bg:var(--ink);--fg:#fff;--hv:var(--pu);box-shadow:none}
+.btn--ghost{--bg:rgba(255,255,255,.14);--fg:#fff;--hv:rgba(255,255,255,.28);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn--line{--bg:transparent;--fg:var(--ink);--hv:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn--line:hover{color:#fff}
+.round{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1px var(--line);transition:background .3s,color .3s,transform .4s var(--ease)}
+.round:hover{background:var(--ink);color:#fff;transform:scale(1.06)}
+.round:disabled{opacity:.35;pointer-events:none}
+.round .i{width:22px;height:22px}
+.go{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--ink);transition:transform .5s var(--ease),background .3s,color .3s}
+.go .i{width:20px;height:20px}
+a:hover>.go,a:hover .go,.tile:hover>.go{transform:rotate(-45deg);background:var(--lime)}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;color:var(--pu);padding-bottom:3px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat;transition:background-size .4s var(--ease)}
+.link .i{width:18px;height:18px;transition:transform .35s var(--ease)}
+.link:hover .i{transform:translateX(4px)}
+
+/* link do sklepu — „podświetlany” na limonkowo */
+.shop-link{background:var(--lime);color:var(--ink);font-weight:800;text-decoration:none;white-space:nowrap;padding:.1em .55em;margin:0 -.1em;border-radius:999px;transition:background .3s,color .3s,box-shadow .4s;animation:limeGlow 3.6s ease-in-out 1.2s infinite}
+.shop-link .i{width:.85em;height:.85em;vertical-align:-.06em;margin-left:.15em}
+.shop-link:hover,.shop-link:focus-visible{background:var(--pu);color:#fff;box-shadow:0 0 0 6px rgba(96,47,130,.18);animation:none}
+@keyframes limeGlow{0%,100%{box-shadow:0 0 0 0 rgba(206,220,0,0)}50%{box-shadow:0 0 0 7px rgba(206,220,0,.28)}}
+@media (prefers-reduced-motion:reduce){.shop-link{animation:none}}
+
+/* ---------- logo (poziome: znak drogi po lewej) ---------- */
+.logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);line-height:1}
+.logo__mark{height:38px;width:auto;aspect-ratio:346/299;fill:currentColor;flex:none}
+.logo__txt{display:flex;flex-direction:column;gap:5px;font-family:var(--f-l);text-transform:uppercase}
+.logo__top{font-weight:800;font-stretch:125%;font-size:11px;letter-spacing:.09em}
+.logo__num{font-weight:900;font-stretch:112%;font-size:26px;letter-spacing:-.015em;line-height:.8}
+.logo--lg .logo__mark{height:62px}.logo--lg .logo__top{font-size:17px}.logo--lg .logo__num{font-size:42px}.logo--lg{gap:17px}
+.logo--sm .logo__mark{height:26px}.logo--sm .logo__top{font-size:8.5px}.logo--sm .logo__num{font-size:17px}.logo--sm{gap:9px}
+
+/* =========================================================
+   PASEK GÓRNY — przełącznik firm + kontakt
+   ========================================================= */
+.topbar{background:var(--ink);color:#d8d2e0;font-size:13px}
+.topbar__in{display:flex;justify-content:space-between;align-items:center;min-height:50px;gap:20px;padding-block:6px}
+.sw{display:flex;align-items:center;gap:12px}
+.sw__label{color:#8f879c}
+.sw__row{display:flex;gap:6px}
+.sw__opt{display:flex;align-items:center;gap:10px;height:38px;padding:0 16px 0 10px;border-radius:999px;text-decoration:none;color:#c8c0d4;font-weight:600;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:background .3s,color .3s,box-shadow .3s}
+.sw__opt .mk{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#2a2234;color:#fff}
+.sw__opt .mk svg{width:13px;height:11px;fill:currentColor}
+.sw__opt .mono{font-size:10px;opacity:.65}
+.sw__opt .i{width:13px;height:13px;opacity:.7;transition:transform .3s var(--ease)}
+.sw__opt.is-active{background:#fff;color:var(--ink);box-shadow:none}
+.sw__opt.is-active .mk{background:var(--pu);color:#fff}
+.sw__opt--shop .mk{background:var(--lime);color:var(--ink)}
+.sw__opt--shop:hover,.sw__opt--shop:focus-visible{background:var(--lime);color:var(--ink);box-shadow:none}
+.sw__opt--shop:hover .i{transform:translate(2px,-2px);opacity:1}
+.topbar__info{display:flex;align-items:center;gap:24px}
+.topbar__info li{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.topbar__info .i{width:15px;height:15px;color:var(--pu-l)}
+.topbar__info a{text-decoration:none;color:#fff;font-weight:700}
+.topbar__info a:hover{color:var(--lime)}
+
+/* =========================================================
+   NAGŁÓWEK — pływająca „pastylka” + megamenu
+   ========================================================= */
+.header{position:sticky;top:10px;z-index:80;margin-top:10px;padding-inline:var(--gut);pointer-events:none}
+.header>*{pointer-events:auto}
+.pill{max-width:calc(var(--max) - var(--gut)*2);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:8px 8px 8px 24px;border-radius:999px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.5) blur(18px);backdrop-filter:saturate(1.5) blur(18px);box-shadow:0 14px 44px -18px rgba(40,10,70,.4),0 0 0 1px rgba(96,47,130,.1)}
+.nav{display:flex;align-items:center;gap:2px}
+.nav>li>a,.nav>li>button{display:inline-flex;align-items:center;gap:6px;height:46px;padding:0 20px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;color:var(--ink-2);transition:background .25s,color .25s}
+.nav>li>a:hover,.nav>li>button:hover,.nav>li>button[aria-expanded="true"]{background:var(--lilac);color:var(--pu)}
+.nav .i{width:16px;height:16px;transition:transform .3s var(--ease)}
+.nav button[aria-expanded="true"] .i{transform:rotate(180deg)}
+.pill__cta{display:flex;align-items:center;gap:8px}
+.pill .btn{min-height:50px;padding:0 24px}
+.burger{display:none;width:50px;height:50px;align-items:center;justify-content:center;border-radius:50%;background:var(--lilac)}
+
+.mega{position:absolute;left:var(--gut);right:var(--gut);top:calc(100% + 10px);max-width:calc(var(--max) - var(--gut)*2);margin-inline:auto;background:#fff;border-radius:var(--r-xl);padding:14px;box-shadow:0 50px 90px -30px rgba(40,10,70,.55),0 0 0 1px rgba(96,47,130,.1);opacity:0;visibility:hidden;transform:translateY(-12px) scale(.985);transform-origin:50% 0;transition:opacity .25s,transform .45s var(--ease),visibility 0s .45s}
+.mega.is-open{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.mega__grid{display:grid;grid-template-columns:1fr 1.25fr .9fr 1.15fr;gap:12px}
+.mega__col{background:var(--bg);border-radius:var(--r-l);padding:22px 22px 14px}
+.mega__col h3{display:flex;align-items:center;justify-content:space-between;font-family:var(--f-d);font-weight:600;font-size:1.5rem;letter-spacing:-.03em;margin-bottom:10px}
+.mega__col h3 span{display:grid;place-items:center;min-width:30px;height:30px;padding:0 8px;border-radius:999px;background:var(--pu);color:#fff;font-family:var(--f-m);font-size:11px;letter-spacing:.04em;font-weight:500}
+.mega__col a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;margin-inline:-14px;border-radius:14px;font-weight:600;font-size:15.5px;line-height:1.25;text-decoration:none;transition:background .25s,color .25s,padding .35s var(--ease)}
+.mega__col a .i{width:16px;height:16px;opacity:0;transform:translateX(-6px);transition:.3s var(--ease)}
+.mega__col a:hover,.mega__col a:focus-visible{background:#fff;color:var(--pu);padding-left:18px}
+.mega__col a:hover .i,.mega__col a:focus-visible .i{opacity:1;transform:none}
+.badge{font-family:var(--f-m);font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;background:var(--pu);color:#fff;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.mega__prev{position:relative;border-radius:var(--r-l);overflow:hidden;background:var(--lilac);min-height:260px}
+.mega__prev img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.mega__prev::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(28,13,43,.8))}
+.mega__prev figcaption{position:absolute;z-index:2;left:20px;right:20px;bottom:18px;color:#fff;font-family:var(--f-d);font-weight:600;font-size:1.3rem;letter-spacing:-.02em;line-height:1.1}
+.mega__shop{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:12px;padding:14px 14px 14px 26px;border-radius:999px;background:var(--lime-l);font-size:15px;color:var(--ink-2)}
+.mega__shop p{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+
+/* =========================================================
+   HERO — bento
+   ========================================================= */
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:var(--gap);height:clamp(640px,calc(100svh - 168px),800px);margin-top:var(--gap)}
+.hm{grid-column:1/9;grid-row:1/4;padding:0;color:#fff;background:#0d0814;display:flex;flex-direction:column;justify-content:flex-end}
+.slides{position:absolute;inset:0;z-index:0}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.3s var(--ease)}
+.slide.is-on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.05)}
+.slide.is-on img{animation:pan 9s ease-out forwards}
+@keyframes pan{from{transform:scale(1.05) translateX(0)}to{transform:scale(1.12) translateX(-1.2%)}}
+@media (prefers-reduced-motion:reduce){.slide.is-on img{animation:none}}
+.hm::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,8,35,.35) 0%,rgba(20,8,35,0) 28%,rgba(20,8,35,.15) 48%,rgba(20,8,35,.9) 100%)}
+.hm__top{position:absolute;z-index:3;left:clamp(20px,2.4vw,34px);top:clamp(20px,2.4vw,30px);right:clamp(20px,2.4vw,34px);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hm__body{position:relative;z-index:3;padding:clamp(24px,3vw,46px);display:grid;gap:22px}
+.hm .d em{color:var(--lime)}
+.hm__body .h1{max-width:11em}
+.hm__body .lead{color:rgba(255,255,255,.84);max-width:31em}
+.hm__cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hm__ctrl{position:absolute;z-index:4;right:clamp(20px,2.4vw,34px);bottom:clamp(24px,3vw,46px);display:flex;align-items:center;gap:10px}
+.dots{display:flex;gap:6px;align-items:center;padding:10px 12px;border-radius:999px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.dots button{width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.5);transition:width .5s var(--ease),background .3s;position:relative;overflow:hidden}
+.dots button::before{content:"";position:absolute;inset:-10px}
+.dots button.is-on{width:34px;background:rgba(255,255,255,.35)}
+.dots button.is-on::after{content:"";position:absolute;inset:0;background:var(--lime);transform-origin:left;transform:scaleX(0);animation:fillx var(--dur,7000ms) linear forwards}
+.hero.is-paused .dots button.is-on::after{animation-play-state:paused}
+@keyframes fillx{to{transform:scaleX(1)}}
+.pp{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .3s,color .3s}
+.pp:hover{background:#fff;color:var(--ink)}
+.pp .i{width:17px;height:17px}
+
+.hp{grid-column:9/13;grid-row:1;display:flex;flex-direction:column;justify-content:space-between;gap:12px;text-decoration:none;color:#fff}
+.hp .mono{opacity:.75}
+.hp .hp__num{display:block;font-family:var(--f-d);font-weight:600;font-size:clamp(2rem,3.4vw,3.3rem);letter-spacing:-.045em;line-height:1;white-space:nowrap;opacity:1}
+.hp__row{display:flex;align-items:end;justify-content:space-between;gap:14px}
+.hp__sub{display:block;margin-top:8px;font-size:14.5px;opacity:.8;line-height:1.35}
+.hp .road-bg{right:-40px;top:-30px;width:210px}
+.hs{grid-column:9/13;grid-row:2;padding:0;display:flex;align-items:flex-end;text-decoration:none;color:#fff;background:#222}
+.hs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.hs:hover img{transform:scale(1.06)}
+.hs::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(28,13,43,0) 8%,rgba(28,13,43,.55) 52%,rgba(28,13,43,.94))}
+.hs__in{position:relative;z-index:2;padding:22px 24px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px;width:100%}
+.hs h3{font-family:var(--f-d);font-weight:600;font-size:clamp(1.3rem,1.8vw,1.7rem);letter-spacing:-.03em;line-height:1.05}
+.hshop{grid-column:9/11;grid-row:3;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;padding:20px 22px}
+.hshop .mono{opacity:.7;padding-right:52px}
+.hshop b{font-family:var(--f-d);font-weight:700;font-size:clamp(1.15rem,1.6vw,1.55rem);letter-spacing:-.03em;line-height:1.05;display:block}
+.hshop .go{position:absolute;right:16px;top:16px;width:42px;height:42px;background:var(--ink);color:var(--lime)}
+.hadr{grid-column:11/13;grid-row:3;display:flex;flex-direction:column;justify-content:space-between;padding:20px 22px}
+.hadr .mono{color:var(--ink-3)}
+.hadr b{font-family:var(--f-d);font-weight:600;font-size:clamp(1.05rem,1.45vw,1.4rem);letter-spacing:-.03em;line-height:1.1;display:block}
+.hadr span{font-size:13.5px;color:var(--ink-2)}
+
+/* =========================================================
+   SEKCJE — wspólne
+   ========================================================= */
+.sec{padding-top:clamp(56px,7vw,112px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:clamp(26px,3vw,44px)}
+.head .chip{margin-bottom:18px}
+.head p.lead{margin-top:16px}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
+.reveal{opacity:0;transform:translateY(26px) scale(.985);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+html:not(.js) .reveal{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- USP ---------- */
+.usp{grid-template-rows:repeat(2,minmax(230px,auto))}
+.u1{grid-column:1/6;grid-row:1/3;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.u1 .big{font-family:var(--f-d);font-weight:700;font-size:clamp(5rem,12vw,11rem);letter-spacing:-.07em;line-height:.8;background:linear-gradient(180deg,#fff 20%,var(--pu-l));-webkit-background-clip:text;background-clip:text;color:transparent}
+.u1 p{color:rgba(255,255,255,.8);max-width:26em}
+.u1 .road-bg{right:-60px;bottom:-60px;width:380px;opacity:.12}
+.u2{grid-column:6/10;grid-row:1}
+.u3{grid-column:10/13;grid-row:1}
+.u4{grid-column:6/13;grid-row:2;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.u .n{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--lilac);color:var(--pu);font-family:var(--f-m);font-size:12px;font-weight:500;margin-bottom:26px}
+.t-ink .n,.t-pu .n{background:rgba(255,255,255,.14);color:#fff}
+.u h3{margin-bottom:12px}
+.u p{font-size:15.5px;color:var(--ink-2)}
+.t-ink.u p{color:rgba(255,255,255,.72)}
+.t-pud.u p{color:rgba(255,255,255,.8)}
+.u4 .h3{margin-bottom:8px}
+.u4 p{max-width:34em}
+
+/* ---------- WYRÓŻNIONA USŁUGA ---------- */
+.f-ba{grid-column:1/8;grid-row:1/3;padding:10px}
+.f-txt{grid-column:8/13;grid-row:1}
+.f-mini{grid-column:8/13;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.f-shop{grid-column:1/13;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 20px 20px 34px;border-radius:999px}
+.f-shop p{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:16.5px;color:var(--ink-2)}
+.ba{--pos:50%;position:relative;height:100%;min-height:480px;border-radius:calc(var(--r-xl) - 10px);overflow:hidden;background:#111;user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba__before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba__before img{filter:grayscale(.9) contrast(.72) brightness(.62) sepia(.28) blur(.4px)}
+.ba__before::after{content:"";position:absolute;inset:0;opacity:.5;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .2  0 0 0 0 .15  0 0 0 0 .1  0 0 0 1.4 -.35'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.ba__line{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 24px rgba(0,0,0,.4)}
+.ba__knob{position:absolute;top:50%;left:var(--pos);width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:#fff;color:var(--pu);display:grid;place-items:center;box-shadow:0 12px 34px -6px rgba(0,0,0,.5)}
+.ba__knob svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.ba:focus-within .ba__knob{outline:3px solid var(--lime);outline-offset:3px}
+.ba__tag{position:absolute;top:18px;z-index:2}
+.ba__tag--l{left:18px}.ba__tag--r{right:18px}
+.ba__note{position:absolute;left:20px;bottom:16px;z-index:2;font-family:var(--f-m);font-size:10.5px;letter-spacing:.08em;color:rgba(255,255,255,.85);text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.f-txt .chip{margin-bottom:22px}
+.f-txt .h2{margin-bottom:18px;font-size:clamp(1.9rem,3.2vw,3rem)}
+.f-txt .lead{margin-bottom:26px;font-size:16.5px}
+.f-txt .ctas{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.mini{padding:22px;display:flex;flex-direction:column;justify-content:flex-start;gap:30px;min-height:150px}
+.mini .n{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--lilac);color:var(--pu);font-family:var(--f-m);font-size:11.5px;font-weight:500}
+.mini b{font-family:var(--f-d);font-weight:600;font-size:1.2rem;letter-spacing:-.025em;line-height:1.1;display:block}
+.mini span{display:block;margin-top:6px;font-size:14px;color:var(--ink-2);line-height:1.4}
+
+/* ---------- KARUZELE ---------- */
+.seg{display:inline-flex;gap:2px;padding:5px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);flex-wrap:wrap}
+.seg button{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px;border-radius:999px;font-weight:700;font-size:15px;color:var(--ink-2);transition:background .3s,color .3s}
+.seg button span{font-family:var(--f-m);font-size:10.5px;font-weight:500;opacity:.6}
+.seg button:hover{background:var(--lilac);color:var(--pu)}
+.seg button.is-on{background:var(--ink);color:#fff}
+.seg button.is-on span{opacity:.7}
+.arrows{display:flex;gap:8px}
+.track{position:relative;display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x proximity;padding-block:6px 22px;padding-inline:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));scroll-padding-inline:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.track.drag *{pointer-events:none}
+.prog{display:flex;align-items:center;gap:18px;margin-top:6px}
+.prog__bar{flex:1;height:4px;border-radius:4px;background:var(--lilac-2);position:relative}
+.prog__bar i{position:absolute;top:0;bottom:0;left:0;width:20%;border-radius:4px;background:var(--pu);transition:left .15s linear}
+.prog .mono{color:var(--ink-3)}
+
+.svc{flex:none;width:clamp(290px,25vw,372px);background:#fff;border-radius:var(--r-l);padding:10px;scroll-snap-align:start;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.svc:hover,.svc:focus-visible,.svc.flash{transform:translateY(-6px);box-shadow:0 30px 60px -28px rgba(40,10,70,.5)}
+.svc.flash{box-shadow:0 0 0 3px var(--pu),0 30px 60px -28px rgba(40,10,70,.5)}
+.svc__img{position:relative;aspect-ratio:4/3.1;border-radius:calc(var(--r-l) - 10px);overflow:hidden;background:var(--lilac)}
+.svc__img img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease);-webkit-user-drag:none}
+.svc:hover .svc__img img{transform:scale(1.07)}
+.svc__img .chip{position:absolute;left:12px;top:12px;height:30px;padding:0 12px;font-size:10px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.svc__n{position:absolute;right:12px;top:12px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-family:var(--f-m);font-size:11px;font-weight:500}
+.svc__b{padding:18px 12px 10px;display:flex;flex-direction:column;gap:10px;flex:1}
+.svc__b h3{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.svc__b p{font-size:15px;color:var(--ink-2);flex:1}
+.svc__go{display:flex;align-items:center;justify-content:space-between;padding-top:14px;margin-top:6px;border-top:1px solid var(--line);font-weight:700;font-size:14.5px;color:var(--pu)}
+.svc__go .go{width:38px;height:38px;background:var(--lilac)}
+.svc:hover .svc__go .go{background:var(--lime);color:var(--ink);transform:rotate(-45deg)}
+.svc--cta{background:var(--pu);color:#fff;padding:30px;justify-content:space-between;position:relative;overflow:hidden;isolation:isolate}
+.svc--cta .road-bg{position:absolute;right:-50px;bottom:-60px;width:300px;fill:#fff;opacity:.08;z-index:-1}
+.svc--cta h3{font-size:clamp(1.8rem,2.4vw,2.4rem);letter-spacing:-.04em}
+.svc--cta p{color:rgba(255,255,255,.8);margin-top:14px;font-size:16px}
+
+/* ---------- GALERIA — bento mosaic ---------- */
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(170px,15.5vw,230px);gap:var(--gap);grid-auto-flow:dense}
+.g{position:relative;overflow:hidden;border-radius:var(--r-l);background:var(--lilac);display:block;text-align:left;color:#fff;cursor:zoom-in}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
+.g:hover img{transform:scale(1.07)}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(28,13,43,.85));opacity:0;transition:opacity .45s}
+.g:hover::after,.g:focus-visible::after{opacity:1}
+.g .cap{position:absolute;z-index:2;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;opacity:0;transform:translateY(10px);transition:.5s var(--ease)}
+.g:hover .cap,.g:focus-visible .cap{opacity:1;transform:none}
+.g .cap strong{font-family:var(--f-d);font-weight:600;font-size:1.05rem;letter-spacing:-.02em;line-height:1.1}
+.g .cap .go{width:36px;height:36px;background:var(--lime);color:var(--ink);flex:none}
+.s22{grid-column:span 2;grid-row:span 2}.s12{grid-row:span 2}.s21{grid-column:span 2}
+@media (hover:none){.g::after{opacity:1}.g .cap{opacity:1;transform:none}}
+.mosaic__more{margin-top:var(--gap);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:18px 18px 18px 30px;border-radius:999px;background:#fff;color:var(--ink-2)}
+
+.lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100%;height:100%;color:#fff}
+.lb::backdrop{background:rgba(20,10,32,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.lb__in{position:relative;width:100%;height:100%;display:grid;grid-template-rows:1fr auto;place-items:center;padding:clamp(16px,4vw,56px)}
+.lb img{max-width:100%;max-height:calc(100vh - 170px);object-fit:contain;border-radius:var(--r-m)}
+.lb__cap{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1100px;padding-top:18px;font-family:var(--f-d);font-weight:600;font-size:1.3rem;gap:20px}
+.lb .round{position:absolute;background:rgba(255,255,255,.14);color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:none}
+.lb .round:hover{background:#fff;color:var(--ink)}
+.lb__btn{top:50%;margin-top:-28px}.lb__btn--p{left:18px}.lb__btn--n{right:18px}.lb__x{top:18px;right:18px}
+
+/* ---------- POLECENIA ---------- */
+.r1{grid-column:1/9;grid-row:1/3;display:flex;flex-direction:column;justify-content:space-between;gap:40px;min-height:480px;padding:clamp(28px,3.4vw,52px)}
+.r1 .giant{font-family:var(--f-d);font-weight:700;font-size:clamp(4.4rem,11vw,10.5rem);letter-spacing:-.07em;line-height:.85}
+.r1 .giant em{color:var(--lime);font-style:normal}
+.r1 .orb{position:absolute;z-index:0;border-radius:50%;filter:blur(60px);pointer-events:none}
+.r1 .orb--a{width:420px;height:420px;right:-120px;top:-120px;background:rgba(150,80,210,.55)}
+.r1 .orb--b{width:300px;height:300px;left:30%;bottom:-160px;background:rgba(206,220,0,.18)}
+.r1__b{display:flex;align-items:end;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.r1__b p{max-width:30em}
+.r2{grid-column:9/13;grid-row:1;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.r2 .num{font-family:var(--f-d);font-weight:700;font-size:clamp(4.6rem,8vw,7.6rem);letter-spacing:-.07em;line-height:.8}
+.r2 span.s{font-size:15.5px;opacity:.85;max-width:16em;display:block}
+.r3{grid-column:9/13;grid-row:2;display:flex;flex-direction:column;justify-content:space-between;gap:20px;text-decoration:none}
+.r3 b{font-family:var(--f-d);font-weight:600;font-size:clamp(1.7rem,2.5vw,2.4rem);letter-spacing:-.04em;line-height:1;white-space:nowrap}
+
+/* ---------- O NAS + PROCES ---------- */
+.a1{grid-column:1/6;grid-row:1/3;padding:0;min-height:520px;background:#111}
+.a1 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.a1::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(28,13,43,.8))}
+.a1 .chip{position:absolute;z-index:2;left:20px;bottom:20px}
+.a2{grid-column:6/13;grid-row:1}
+.a2 .chip{margin-bottom:20px}
+.a2 .h2{margin-bottom:18px}
+.a2 p+p{margin-top:14px;color:var(--ink-2);max-width:36em}
+.a3{grid-column:6/13;grid-row:2;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.a3 p{font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.4;max-width:30em;color:var(--ink)}
+.a3 p strong{font-family:var(--f-d);font-weight:600;letter-spacing:-.02em}
+.a3 .shop-link{font-size:1.02em}
+.stepc{flex:none;width:clamp(280px,27vw,380px);background:#fff;border-radius:var(--r-l);padding:28px 26px 26px;scroll-snap-align:start;display:flex;flex-direction:column;gap:46px;min-height:280px}
+.stepc .n{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--lilac);color:var(--pu);font-family:var(--f-d);font-weight:700;font-size:1.5rem;letter-spacing:-.04em}
+.stepc:first-child{background:var(--pu);color:#fff}
+.stepc:first-child .n{background:var(--lime);color:var(--ink)}
+.stepc:first-child p{color:rgba(255,255,255,.82)}
+.stepc h4{font-family:var(--f-d);font-weight:600;font-size:1.4rem;letter-spacing:-.03em;line-height:1.08;margin-bottom:10px}
+.stepc p{font-size:15.5px;color:var(--ink-2)}
+.stepc>div{margin-top:auto}
+
+/* ---------- KONTAKT ---------- */
+.k-map{grid-column:1/8;grid-row:1/3;padding:0;min-height:520px;background:var(--lilac)}
+.k-map iframe{position:absolute;left:0;top:-130px;width:100%;height:calc(100% + 130px);border:0;filter:grayscale(1) contrast(1.04)}
+.k-map::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(96,47,130,.14);mix-blend-mode:multiply;pointer-events:none}
+.k-map .chip{position:absolute;z-index:2;left:20px;bottom:20px;background:var(--ink);color:#fff;box-shadow:none}
+.k-map .chip i{background:var(--lime)}
+.k-tel{grid-column:8/13;grid-row:1;display:flex;flex-direction:column;justify-content:space-between;gap:30px;text-decoration:none;color:#fff}
+.k-tel .num{font-family:var(--f-d);font-weight:600;font-size:clamp(2rem,3.6vw,3.5rem);letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.k-tel .road-bg{right:-50px;top:-40px;width:260px}
+.k-adr{grid-column:8/11;grid-row:2;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.k-adr b{font-family:var(--f-d);font-weight:600;font-size:1.45rem;letter-spacing:-.03em;line-height:1.1;display:block}
+.k-adr .mono,.k-hrs .mono{color:var(--ink-3);display:block;margin-bottom:12px}
+.k-hrs{grid-column:11/13;grid-row:2;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.k-hrs .mono{color:rgba(255,255,255,.6)}
+.k-hrs b{font-family:var(--f-d);font-weight:600;font-size:clamp(1.3rem,2vw,1.8rem);letter-spacing:-.04em;line-height:1.05;display:block}
+.k-hrs span.s{font-size:13.5px;color:rgba(255,255,255,.65)}
+
+/* ---------- STOPKA ---------- */
+.footer{margin:clamp(56px,7vw,112px) var(--gap) var(--gap);background:var(--ink);color:#fff;border-radius:calc(var(--r-xl) + 6px);padding:clamp(22px,3vw,48px)}
+.roof__h{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.roof__h .chip{margin-bottom:18px}
+.roof__h .h2{max-width:11em;font-size:clamp(2rem,4.2vw,3.8rem)}
+.roof__h p{color:rgba(255,255,255,.65);max-width:28em}
+.pan{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.pan .tile{min-height:340px;display:flex;flex-direction:column;justify-content:space-between;gap:56px;text-decoration:none}
+.pan .tile .logo{color:inherit}
+.pan__top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px 16px;flex-wrap:wrap}
+.pan h3{font-family:var(--f-d);font-weight:600;font-size:clamp(1.6rem,2.6vw,2.4rem);letter-spacing:-.04em;line-height:1.02}
+.pan p{margin-top:10px;max-width:27em;font-size:16px}
+.pan .t-pu p{color:rgba(255,255,255,.78)}
+.pan .t-lime p{color:rgba(20,16,27,.75)}
+.pan__go{display:inline-flex;align-items:center;gap:12px;margin-top:22px;font-weight:700}
+.pan__go .go{width:44px;height:44px}
+.pan .t-pu .go{background:#fff;color:var(--pu)}
+.pan .t-lime .go{background:var(--ink);color:var(--lime)}
+.pan .tile:hover .go{transform:rotate(-45deg)}
+.pan .road-bg{right:-40px;bottom:-60px;width:340px;opacity:.1}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:40px;padding-block:52px 40px}
+.foot h4{font-family:var(--f-m);font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8f879c;margin-bottom:16px}
+.foot li{padding:5px 0}
+.foot a{text-decoration:none;color:#e4deec}
+.foot a:hover{color:var(--lime)}
+.foot p{color:#a199ae;font-size:15px;max-width:22em}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);color:#8f879c;font-size:13px}
+.logo.on-dark{color:#fff}
+
+/* =========================================================
+   PRAWY, RUCHOMY ELEMENT → SKLEP (zawsze widoczny)
+   czarna, zaokrąglona zakładka z limonkowym akcentem
+   ========================================================= */
+.fab{position:fixed;right:0;top:50%;z-index:90;translate:0 -50%;transition:opacity .45s,transform .6s var(--ease)}
+.fab.is-hidden{opacity:0;pointer-events:none;transform:translateX(40px)}
+.fab__a{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;width:52px;padding:14px 0 18px;background:var(--ink);color:#fff;border-radius:28px 0 0 28px;text-decoration:none;box-shadow:-12px 16px 36px -14px rgba(20,16,27,.6);transition:width .45s var(--ease),background .3s}
+.fab__ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--ink);transition:transform .5s var(--ease)}
+.fab__ic .i{width:17px;height:17px}
+.fab__t{writing-mode:vertical-rl;rotate:180deg;font-family:var(--f-d);font-weight:600;font-size:15px;letter-spacing:.02em;white-space:nowrap}
+.fab__t b{color:var(--lime);font-weight:700}
+.fab__a:hover,.fab__a:focus-visible,.fab.is-open .fab__a{width:60px;background:var(--pu-dd)}
+.fab__a:hover .fab__ic,.fab__a:focus-visible .fab__ic,.fab.is-open .fab__ic{transform:rotate(45deg)}
+.fab__tip{position:absolute;right:calc(100% + 14px);top:50%;translate:12px -50%;opacity:0;pointer-events:none;width:max-content;max-width:240px;padding:14px 18px;border-radius:20px;background:#fff;color:var(--ink);font-size:14.5px;line-height:1.4;font-weight:500;box-shadow:0 20px 50px -16px rgba(40,10,70,.5);transition:opacity .35s,translate .5s var(--ease)}
+.fab__tip b{display:block;font-family:var(--f-d);font-weight:700;font-size:1.05rem;letter-spacing:-.02em;margin-bottom:2px}
+.fab__tip::after{content:"";position:absolute;right:-6px;top:50%;width:14px;height:14px;background:#fff;rotate:45deg;translate:0 -50%;border-radius:3px}
+.fab__a:hover .fab__tip,.fab__a:focus-visible .fab__tip,.fab.is-open .fab__tip{opacity:1;translate:0 -50%}
+
+.toast{position:fixed;left:50%;bottom:28px;z-index:300;translate:-50% 30px;max-width:min(92vw,520px);background:var(--ink);color:#fff;padding:16px 24px;border-radius:999px;font-size:15px;box-shadow:0 20px 50px -10px rgba(0,0,0,.6),inset 0 0 0 1px rgba(206,220,0,.5);opacity:0;pointer-events:none;transition:.4s var(--ease)}
+.toast.show{opacity:1;translate:-50% 0}
+
+/* ---------- mobilne ---------- */
+.callbar{display:none}
+.drawer{position:fixed;inset:0;z-index:150;background:var(--bg);transform:translateX(100%);transition:transform .55s var(--ease);overflow:auto;display:flex;flex-direction:column;visibility:hidden}
+.drawer.is-open{transform:none;visibility:visible}
+.drawer__top{display:flex;align-items:center;justify-content:space-between;padding:14px var(--gut)}
+.drawer nav{padding:6px var(--gut) 20px;flex:1;display:grid;gap:8px;align-content:start}
+.drawer nav>a,.drawer summary{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-radius:var(--r-l);background:#fff;font-family:var(--f-d);font-weight:600;font-size:1.5rem;letter-spacing:-.03em;text-decoration:none;cursor:pointer;list-style:none}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer details{background:#fff;border-radius:var(--r-l)}
+.drawer details summary{background:none}
+.drawer details[open] summary .i{transform:rotate(180deg)}
+.drawer details div{padding:0 24px 18px}
+.drawer details h5{font-family:var(--f-m);font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--pu);margin:14px 0 4px}
+.drawer details a{display:block;padding:9px 0;font-size:1.05rem;text-decoration:none;font-weight:600}
+.drawer__foot{padding:14px var(--gut) calc(14px + env(safe-area-inset-bottom));display:grid;gap:10px}
+.drawer__foot .sw__row{display:grid;grid-template-columns:1fr 1fr}
+.drawer__foot .sw__opt{justify-content:center;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);background:#fff}
+.drawer__foot .sw__opt.is-active{background:var(--ink);color:#fff}
+
+/* =========================================================
+   RESPONSYWNOŚĆ
+   ========================================================= */
+@media (max-width:1180px){
+  .topbar__info li:nth-child(2){display:none}
+  .nav>li>a,.nav>li>button{padding:0 14px}
+  .mega__grid{grid-template-columns:1fr 1.2fr .9fr}
+  .mega__prev{display:none}
+  .pill .btn small{display:none}
+  .hero{height:auto;grid-template-rows:none}
+  .hm{grid-column:1/13;grid-row:auto;min-height:620px}
+  .hp{grid-column:1/7;grid-row:auto;min-height:190px}
+  .hs{grid-column:7/13;grid-row:auto;min-height:190px}
+  .hshop{grid-column:1/7;grid-row:auto;min-height:150px}
+  .hadr{grid-column:7/13;grid-row:auto;min-height:150px}
+}
+@media (max-width:980px){
+  .nav,.pill .btn{display:none}
+  .burger{display:inline-flex}
+  .mega{display:none}
+  .pill{padding:7px 7px 7px 20px}
+  .topbar__info,.sw__label{display:none}
+  .sw{width:100%}.sw__row{width:100%;display:grid;grid-template-columns:1fr 1fr}
+  .sw__opt{justify-content:center;padding:0 12px 0 8px}.sw__opt .mono{display:none}
+  .u1,.u2,.u3,.u4{grid-column:1/13;grid-row:auto}
+  .u1{min-height:340px}
+  .u2,.u3{grid-column:span 6}
+  .f-ba,.f-txt,.f-mini{grid-column:1/13;grid-row:auto}
+  .ba{min-height:380px;aspect-ratio:4/3.4}
+  .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(150px,34vw,230px)}
+  .mosaic .s12{grid-row:span 1}
+  .r1,.r2,.r3{grid-column:1/13;grid-row:auto}
+  .r2,.r3{grid-column:span 6}
+  .a1,.a2,.a3{grid-column:1/13;grid-row:auto}
+  .a1{min-height:380px}
+  .k-map,.k-tel,.k-adr,.k-hrs{grid-column:1/13;grid-row:auto}
+  .k-map{min-height:340px}
+  .k-adr{grid-column:span 7}.k-hrs{grid-column:span 5}
+  .pan{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:120;gap:8px;padding:8px;border-radius:999px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 16px 44px -12px rgba(40,10,70,.55),0 0 0 1px rgba(96,47,130,.12)}
+  .callbar .btn{flex:1;min-height:54px;box-shadow:none}
+  .callbar .btn--lilac{flex:none;width:54px;padding:0;--bg:var(--lilac);--fg:var(--pu);--hv:var(--lilac-2)}
+  body{padding-bottom:92px}
+  .fab{top:auto;bottom:94px;translate:none}
+  .fab__a{flex-direction:row;width:auto;height:44px;padding:0 16px 0 7px;gap:10px;border-radius:22px 0 0 22px}
+  .fab__a:hover,.fab__a:focus-visible,.fab.is-open .fab__a{width:auto}
+  .fab__ic{width:30px;height:30px}
+  .fab__t{writing-mode:horizontal-tb;rotate:none;font-size:13.5px}
+  .fab__tip{display:none}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  :root{--r-xl:28px}
+  .hero{grid-template-columns:1fr 1fr}
+  .hm{grid-column:1/-1;min-height:600px}
+  .hp,.hs{grid-column:1/-1}
+  .hshop,.hadr{grid-column:span 1}
+  .hm__top{right:20px}
+  .hm__top .chip{white-space:normal;height:auto;min-height:34px;padding:8px 14px;line-height:1.35}
+  .hm__ctrl{left:20px;right:auto;bottom:auto;top:84px}
+  .logo--lg .logo__mark{height:50px}.logo--lg .logo__top{font-size:14px}.logo--lg .logo__num{font-size:34px}.logo--lg{gap:14px}
+  .pan .tile{gap:40px;min-height:300px}
+  .hm__body .h1{font-size:2.35rem}
+  .hm__cta .btn{flex:1}
+  .u2,.u3,.r2,.r3,.k-adr,.k-hrs{grid-column:1/13}
+  .f-mini{grid-template-columns:1fr 1fr}
+  .f-shop{border-radius:var(--r-xl);padding:22px}
+  .head{align-items:start}
+  .seg button{padding:0 14px;height:42px}
+  .mosaic__more{border-radius:var(--r-xl);padding:22px}
+  .mega__shop{border-radius:var(--r-xl)}
+  .u4{flex-direction:column;align-items:flex-start}
+  .foot{grid-template-columns:1fr}
+  .lb .round{top:auto;bottom:18px;margin:0}
+  .lb__cap{padding-bottom:72px}
+  .k-tel .num{font-size:clamp(1.7rem,8.4vw,2.4rem)}
+}
+</style>
+</head>
+
+<body id="top">
+<a class="skip" href="#main">Przejdź do treści</a>
+
+<!-- ============ SPRITE IKON ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 5.9 5.9l1.5-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></symbol>
+    <!-- znak drogi z logo (dwie belki) -->
+    <symbol id="road" viewBox="0 0 346 299"><path d="M128 0h30l-47 299H0zM188 0h30l128 299H235z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ PASEK GÓRNY ============ -->
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <div class="sw">
+      <span class="sw__label mono">Nasze firmy</span>
+      <nav class="sw__row" aria-label="Nasze firmy">
+        <a class="sw__opt is-active" href="#top" aria-current="page"><span class="mk"><svg viewBox="0 0 346 299"><use href="#road"/></svg></span>Poznańska 107 <span class="mono">Usługi</span></a>
+        <a class="sw__opt sw__opt--shop" href="#" data-shop><span class="mk"><svg viewBox="0 0 346 299"><use href="#road"/></svg></span>Mylna25 <span class="mono">Sklep</span><svg class="i"><use href="#i-ur"/></svg></a>
+      </nav>
+    </div>
+    <ul class="topbar__info">
+      <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+48733222954">+48 733 222 954</a></li>
+      <li><svg class="i"><use href="#i-pin"/></svg>ul. Poznańska 107, Komorniki</li>
+      <li><svg class="i"><use href="#i-clock"/></svg>8:00–16:00</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ NAGŁÓWEK ============ -->
+<header class="header" id="header">
+  <div class="pill">
+    <a class="logo" href="#top" aria-label="Poznańska 107 — strona główna">
+      <svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg>
+      <span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span>
+    </a>
+    <nav aria-label="Główna">
+      <ul class="nav">
+        <li><button type="button" aria-expanded="false" aria-controls="mega" id="mega-btn">Usługi <svg class="i"><use href="#i-chev"/></svg></button></li>
+        <li><a href="#realizacje">Realizacje</a></li>
+        <li><a href="#o-nas">O nas</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="pill__cta">
+      <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>733 222 954</small></a>
+      <button class="burger" type="button" aria-label="Otwórz menu" aria-controls="drawer" id="burger"><svg class="i"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+
+  <!-- MEGAMENU -->
+  <div class="mega" id="mega" role="region" aria-label="Usługi">
+    <div class="mega__grid">
+      <div class="mega__col">
+        <h3>Wnętrze <span>02</span></h3>
+        <a href="#uslugi" data-svc="usluga-wnetrze" data-prev="1771491237218-cbd4a707497e" data-cap="Pielęgnacja wnętrza">Kompleksowa pielęgnacja wnętrza <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a href="#uslugi" data-svc="usluga-skora" data-prev="1775848366579-3178bc69115c" data-cap="Renowacja tapicerki skórzanej"><span>Renowacja tapicerki skórzanej <span class="badge">Specjalność</span></span><svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="mega__col">
+        <h3>Zewnątrz <span>06</span></h3>
+        <a href="#uslugi" data-svc="usluga-lakier" data-prev="1617898528081-20d57598d40d" data-cap="Zabezpieczenie lakieru">Zabezpieczenie lakieru <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a href="#uslugi" data-svc="usluga-folia" data-prev="1632605157148-6313421c504b" data-cap="Zmiana koloru folią">Zmiana koloru folią <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a href="#uslugi" data-svc="usluga-polerowanie" data-prev="1780558852671-e47265577239" data-cap="Polerowanie lakieru">Polerowanie lakieru <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a href="#uslugi" data-svc="usluga-reflektory" data-prev="1665944956738-7bde2372622d" data-cap="Korekta reflektorów">Korekta reflektorów <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a href="#uslugi" data-svc="usluga-wgniecenia" data-prev="1788030467582-663f136ce63f" data-cap="Usuwanie wgnieceń">Usuwanie wgnieceń <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a href="#uslugi" data-svc="usluga-szyby" data-prev="1690022676526-2762ac826843" data-cap="Przyciemnianie szyb">Przyciemnianie szyb <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="mega__col">
+        <h3>Wygłuszanie <span>01</span></h3>
+        <a href="#uslugi" data-svc="usluga-wyglus" data-prev="1599836653544-c39c4666e627" data-cap="Wygłuszanie pojazdu">Wygłuszanie / wyciszanie pojazdu <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <figure class="mega__prev" aria-hidden="true">
+        <img id="mega-img" src="https://images.unsplash.com/photo-1775848366579-3178bc69115c?auto=format&fit=crop&w=700&q=70" alt="" width="700" height="760">
+        <figcaption id="mega-cap">Renowacja tapicerki skórzanej</figcaption>
+      </figure>
+    </div>
+    <!-- <div class="mega__shop">
+      <p><span class="chip chip--lime"><i></i>Druga firma</span> Szukasz chemii i akcesoriów do własnego auta? Zajrzyj do sklepu <a class="shop-link" href="#" data-shop>Mylna25.pl<svg class="i"><use href="#i-ur"/></svg></a></p>
+      <a class="btn btn--ink" style="min-height:48px;padding:0 22px" href="#kontakt">Umów rozmowę <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div> -->
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<!-- ============ 1. HERO (bento) ============ -->
+<section class="hero" data-hero aria-label="Wprowadzenie">
+  <div class="tile hm reveal">
+    <div class="slides" aria-hidden="true">
+      <div class="slide is-on"><img src="https://images.unsplash.com/photo-1787178605268-36282fb87172?auto=format&fit=crop&w=1800&q=72" alt="" width="1800" height="1200" fetchpriority="high"></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1699078042053-ecd9166d3f26?auto=format&fit=crop&w=1800&q=72" alt="" width="1800" height="1200" fetchpriority="low"></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1760135442898-edd0018b8682?auto=format&fit=crop&w=1800&q=72" alt="" width="1800" height="1200" fetchpriority="low"></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1705079483667-844c6e5c6085?auto=format&fit=crop&w=1800&q=72" alt="" width="1800" height="1200" fetchpriority="low"></div>
+    </div>
+    <div class="hm__top">
+      <span class="chip chip--glass"><i></i>Studio detailingu · Komorniki · od 2014</span>
+    </div>
+    <div class="hm__body">
+      <h1 class="d h1">Detailing <em>szyty</em> <br>na miarę.</h1>
+      <p class="lead"> Od 2014 roku dopasowujemy usługę do&nbsp;auta i&nbsp;do&nbsp;Ciebie — bez gotowych pakietów.</p>
+      <div class="hm__cta">
+        <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>+48 733 222 954</small></a>
+        <a class="btn btn--ghost" href="#realizacje">Zobacz realizacje <svg class="i"><use href="#i-down"/></svg></a>
+      </div>
+    </div>
+    <div class="hm__ctrl">
+      <div class="dots" role="tablist" aria-label="Slajdy"><button type="button" class="is-on" aria-label="Slajd 1"></button><button type="button" aria-label="Slajd 2"></button><button type="button" aria-label="Slajd 3"></button><button type="button" aria-label="Slajd 4"></button></div>
+      <button class="pp" type="button" data-pp aria-label="Zatrzymaj pokaz slajdów"><svg class="i"><use href="#i-pause"/></svg></button>
+    </div>
+  </div>
+
+  <a class="tile t-pu hp tile--hover reveal" style="--d:.06s" href="tel:+48733222954" aria-label="Zadzwoń +48 733 222 954">
+    <svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg>
+    <span class="mono">Zadzwoń — główny kontakt</span>
+    <div class="hp__row"><div><span class="hp__num">733 222 954</span><span class="hp__sub">8:00–16:00 · zadzwoń i umów się</span></div><span class="go" style="width:52px;height:52px"><svg class="i"><use href="#i-phone"/></svg></span></div>
+  </a>
+
+  <a class="tile hs tile--hover reveal" style="--d:.12s" href="#usluga-skora">
+    <img src="https://images.unsplash.com/photo-1781281209767-d5bcca177f79?auto=format&fit=crop&w=900&q=70" alt="Jasna perforowana tapicerka skórzana" width="900" height="600" loading="lazy">
+    <div class="hs__in">
+      <div><span class="chip chip--lime" style="position:static;margin-bottom:12px"><i></i>Specjalność</span><h3>Renowacja tapicerki skórzanej</h3></div>
+      <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span>
+    </div>
+  </a>
+
+  <a class="tile t-lime hshop tile--hover reveal" style="--d:.18s" href="#" data-shop>
+    <span class="mono">Sklep</span>
+    <b>Mylna25.pl<br><span style="font-weight:500;font-size:.72em;letter-spacing:-.02em;opacity:.8">chemia i akcesoria</span></b>
+    <span class="go"><svg class="i"><use href="#i-ur"/></svg></span>
+  </a>
+
+  <div class="tile hadr reveal" style="--d:.24s">
+    <span class="mono">Lokalizacja</span>
+    <div><b>ul. Poznańska 107</b><span>Komorniki · 8:00–16:00</span></div>
+  </div>
+</section>
+
+<!-- ============ 2. USP ============ -->
+<section class="sec" id="dlaczego">
+  <div class="head">
+    <div><span class="chip reveal"><i></i>Dlaczego Poznańska 107</span><h2 class="d h2 reveal" style="--d:.06s">Małe studio detialingowe. <em>Wielkie efekty.</em></h2></div>
+    <p class="lead reveal" style="--d:.1s">Nie jesteśmy dużą siecią i&nbsp;nie chcemy nią być. Dzięki temu każdy klient i&nbsp;każde auto dostają tyle czasu, ile potrzebują.</p>
+  </div>
+  <div class="bento usp">
+    <article class="tile t-pud u u1 reveal">
+      <svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg>
+      <span class="n" style="background:rgba(255,255,255,.14);color:#fff;margin:0">01</span>
+      <div><div class="big" aria-hidden="true">2014</div></div>
+      <div><h3 class="d h3" style="margin-bottom:12px">Doświadczenie od&nbsp;2014&nbsp;roku</h3><p>Znamy branżę od lat. Przetrwaliśmy wiele zmieniających się trendów, więc wiemy, co naprawdę się sprawdza.</p></div>
+    </article>
+    <article class="tile u u2 reveal" style="--d:.06s"><span class="n">02</span><h3 class="d h3">Indywidualne podejście</h3><p>Mniejsza skala to więcej uwagi dla każdego klienta i&nbsp;każdego auta. Usługa jest szyta na&nbsp;miarę.</p></article>
+    <article class="tile t-ink u u3 reveal" style="--d:.12s"><span class="n">03</span><h3 class="d h3">Bliska relacja z&nbsp;klientem</h3><p>Bezpośredni kontakt zamiast anonimowego procesu.</p></article>
+    <article class="tile t-lilac u u4 reveal" style="--d:.18s">
+      <div><span class="n" style="background:#fff;margin-bottom:18px">04</span><h3 class="d h3">Siła poleceń</h3><p>Nowi klienci przychodzą od&nbsp;dotychczasowych. Tak wygląda zaufanie budowane latami.</p></div>
+      <a class="go" style="background:var(--pu);color:#fff;width:56px;height:56px" href="#polecenia" aria-label="Przejdź do sekcji Polecenia"><svg class="i"><use href="#i-arrow"/></svg></a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 3. WYRÓŻNIONA USŁUGA ============ -->
+<section class="sec" id="usluga-skora">
+  <div class="bento">
+    <div class="tile f-ba reveal">
+      <div class="ba" data-ba>
+        <img src="https://images.unsplash.com/photo-1781281209767-d5bcca177f79?auto=format&fit=crop&w=1400&q=72" alt="Tapicerka skórzana — po renowacji" width="1400" height="1100" loading="lazy">
+        <div class="ba__before"><img src="https://images.unsplash.com/photo-1781281209767-d5bcca177f79?auto=format&fit=crop&w=1400&q=72" alt="Tapicerka skórzana — przed renowacją" width="1400" height="1100" loading="lazy"></div>
+        <span class="chip chip--ink ba__tag ba__tag--l">Przed</span><span class="chip chip--lime ba__tag ba__tag--r"><i></i>Po</span>
+        <div class="ba__line"></div>
+        <div class="ba__knob"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Porównanie przed i po renowacji — przesuń suwak">
+        <span class="ba__note">Podgląd modułu · docelowo zdjęcia z realizacji</span>
+      </div>
+    </div>
+    <div class="tile t-lilac f-txt reveal" style="--d:.08s">
+      <span class="chip"><i></i>Nasza specjalność</span>
+      <h2 class="d h2">Renowacja tapicerki skórzanej</h2>
+      <p class="lead">Skóra pęka, wyciera się i traci kolor. Przywracamy jej wygląd i&nbsp;miękkość — dobierając metodę do&nbsp;stanu Twojego wnętrza.</p>
+      <div class="ctas"><a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Opisz nam stan wnętrza</a><a class="link" href="#uslugi" data-svc="usluga-skora">Szczegóły <svg class="i"><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="f-mini">
+      <div class="tile mini reveal" style="--d:.12s"><span class="n">01</span><div><b>Czyszczenie</b><span>Gruntowne czyszczenie i&nbsp;odtłuszczenie skóry</span></div></div>
+      <div class="tile mini reveal" style="--d:.16s"><span class="n">02</span><div><b>Naprawa</b><span>Pęknięcia, przetarcia i&nbsp;uszkodzenia</span></div></div>
+      <div class="tile mini reveal" style="--d:.2s"><span class="n">03</span><div><b>Kolor</b><span>Odświeżenie lub zmiana koloru</span></div></div>
+      <div class="tile mini reveal" style="--d:.24s"><span class="n">04</span><div><b>Ochrona</b><span>Zabezpieczenie przed dalszym zużyciem</span></div></div>
+    </div>
+    <div class="tile t-lime f-shop reveal">
+      <p><span class="mono" style="opacity:.7">Po renowacji</span> Skórę warto pielęgnować. Odpowiednie środki znajdziesz w&nbsp;sklepie <a class="shop-link" href="#" data-shop style="background:var(--ink);color:var(--lime)">Mylna25.pl<svg class="i"><use href="#i-ur"/></svg></a></p>
+      <a class="btn btn--ink" style="min-height:50px" href="#" data-shop>Przejdź do sklepu <svg class="i"><use href="#i-ur"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ USŁUGI (karuzela) ============ -->
+</div>
+<section class="sec" id="uslugi">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="chip reveal"><i></i>Usługi</span><h2 class="d h2 reveal" style="--d:.06s">Poznaj nasze usługi.</em></h2><p class="lead reveal" style="--d:.1s">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nulla repudiandae cupiditate nemo reprehenderit non, quae, dolorem quia impedit alias quasi enim quaerat mollitia aspernatur.</p></div>
+      <div class="arrows reveal" style="--d:.12s"><button class="round" type="button" data-t-prev aria-label="Poprzednie usługi"><svg class="i"><use href="#i-arrow-l"/></svg></button><button class="round" type="button" data-t-next aria-label="Następne usługi"><svg class="i"><use href="#i-arrow"/></svg></button></div>
+    </div>
+    <div class="seg reveal" role="group" aria-label="Obszary usług" style="margin-bottom:20px">
+      <button type="button" data-g="wnetrze" class="is-on">Wnętrze <span>02</span></button>
+      <button type="button" data-g="zewnatrz">Zewnątrz <span>06</span></button>
+      <button type="button" data-g="wyglus">Wygłuszanie <span>01</span></button>
+    </div>
+  </div>
+
+  <div class="track" id="svc-track" tabindex="0" role="region" aria-label="Usługi — przewiń poziomo">
+    <a class="svc" id="usluga-wnetrze" data-g="wnetrze" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Wnętrze</span><span class="svc__n">01</span></div><div class="svc__b"><h3 class="d h3">Kompleksowa pielęgnacja wnętrza</h3><p>Dokładne czyszczenie, odświeżenie i&nbsp;zabezpieczenie wszystkich powierzchni we wnętrzu auta.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-skora-card" data-g="wnetrze" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1775848366579-3178bc69115c?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Wnętrze</span><span class="svc__n">02</span></div><div class="svc__b"><h3 class="d h3">Renowacja tapicerki skórzanej <span class="badge">Specjalność</span></h3><p>Naprawa uszkodzeń, odświeżenie koloru i&nbsp;zabezpieczenie skóry — aby znów wyglądała i&nbsp;była przyjemna w&nbsp;dotyku.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-lakier" data-g="zewnatrz" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1617898528081-20d57598d40d?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Zewnątrz</span><span class="svc__n">03</span></div><div class="svc__b"><h3 class="d h3">Zabezpieczenie lakieru</h3><p>Folia ochronna, powłoka lub wosk — dobrane do&nbsp;auta i&nbsp;sposobu, w&nbsp;jaki z&nbsp;niego korzystasz.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-folia" data-g="zewnatrz" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1632605157148-6313421c504b?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Zewnątrz</span><span class="svc__n">04</span></div><div class="svc__b"><h3 class="d h3">Zmiana koloru folią</h3><p>Oklejanie całego auta lub wybranych elementów — nowy wygląd bez ingerencji w&nbsp;lakier.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-polerowanie" data-g="zewnatrz" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1780558852671-e47265577239?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Zewnątrz</span><span class="svc__n">05</span></div><div class="svc__b"><h3 class="d h3">Polerowanie lakieru</h3><p>Usuwanie rys i&nbsp;matowienia, odzyskanie głębi koloru i&nbsp;połysku.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-reflektory" data-g="zewnatrz" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1665944956738-7bde2372622d?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Zewnątrz</span><span class="svc__n">06</span></div><div class="svc__b"><h3 class="d h3">Korekta reflektorów</h3><p>Przywracamy przejrzystość zmatowiałych kloszy — lepszy wygląd i&nbsp;widoczność.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-wgniecenia" data-g="zewnatrz" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1788030467582-663f136ce63f?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Zewnątrz</span><span class="svc__n">07</span></div><div class="svc__b"><h3 class="d h3">Usuwanie wgnieceń</h3><p>Likwidacja wgnieceń i&nbsp;poprawa wyglądu karoserii.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-szyby" data-g="zewnatrz" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1690022676526-2762ac826843?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Zewnątrz</span><span class="svc__n">08</span></div><div class="svc__b"><h3 class="d h3">Przyciemnianie szyb</h3><p>Folie dobrane do&nbsp;auta — więcej prywatności i&nbsp;komfortu podczas jazdy.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc" id="usluga-wyglus" data-g="wyglus" href="#kontakt"><div class="svc__img"><img src="https://images.unsplash.com/photo-1599836653544-c39c4666e627?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" width="800" height="620"><span class="chip"><i></i>Wygłuszanie</span><span class="svc__n">09</span></div><div class="svc__b"><h3 class="d h3">Wygłuszanie / wyciszanie pojazdu</h3><p>Mniej hałasu z&nbsp;drogi i&nbsp;układu jezdnego, wyższy komfort w&nbsp;trasie.</p><span class="svc__go">Zapytaj o usługę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div></a>
+    <a class="svc svc--cta" data-g="wyglus" href="tel:+48733222954"><svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg><div><span class="chip chip--lime"><i></i>Szyte na miarę</span><h3 class="d h3" style="margin-top:22px">Nie znalazłeś czego szukasz?</h3><p>Robimy też rzeczy, których nie ma na liście. Zadzwoń — porozmawiamy.</p></div><span class="btn btn--lime" style="align-self:flex-start;margin-top:26px"><svg class="i"><use href="#i-phone"/></svg>733 222 954</span></a>
+  </div>
+
+  <div class="wrap">
+    <div class="prog"><div class="prog__bar"><i id="svc-prog"></i></div><span class="mono">Przeciągnij lub użyj strzałek</span></div>
+  </div>
+</section>
+
+<div class="wrap" id="main2">
+
+<!-- ============ 4. GALERIA — bento mosaic ============ -->
+<section class="sec" id="realizacje">
+  <div class="head">
+    <div><span class="chip reveal"><i></i>Realizacje</span><h2 class="d h2 reveal" style="--d:.06s">Zobacz efekty <em>Naszej pracy.</em></h2></div>
+    <p class="lead reveal" style="--d:.1s">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet, eveniet. Nisi vitae sequi perspiciatis voluptates totam. Nobis praesentium voluptatum alias, sequi architect.</p>
+  </div>
+  <div class="mosaic" id="mosaic">
+    <button class="g s22 reveal" data-full="1780558852670-3f49298ecc1f" data-t="Polerowanie lakieru"><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=1000&q=70" alt="Polerowanie lakieru" width="1000" height="1000" loading="lazy"><span class="cap"><strong>Polerowanie lakieru</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g reveal" style="--d:.05s" data-full="1781281209199-a49600e1fcf0" data-t="Renowacja tapicerki skórzanej"><img src="https://images.unsplash.com/photo-1781281209199-a49600e1fcf0?auto=format&fit=crop&w=600&q=70" alt="Skórzana tapicerka ze szwem" width="600" height="600" loading="lazy"><span class="cap"><strong>Renowacja skóry</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g s12 reveal" style="--d:.1s" data-full="1646531840695-62810bcd1171" data-t="Zmiana koloru folią"><img src="https://images.unsplash.com/photo-1646531840695-62810bcd1171?auto=format&fit=crop&w=700&q=70" alt="Oklejanie auta pomarańczową folią" width="700" height="1000" loading="lazy"><span class="cap"><strong>Zmiana koloru folią</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g reveal" style="--d:.15s" data-full="1770700391793-22fc46041c2b" data-t="Powłoka ochronna"><img src="https://images.unsplash.com/photo-1770700391793-22fc46041c2b?auto=format&fit=crop&w=600&q=70" alt="Krople wody na lakierze z powłoką" width="600" height="600" loading="lazy"><span class="cap"><strong>Powłoka ochronna</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g s21 reveal" data-full="1787178605090-8532e8a6ba00" data-t="Zabezpieczenie lakieru"><img src="https://images.unsplash.com/photo-1787178605090-8532e8a6ba00?auto=format&fit=crop&w=1000&q=70" alt="Matowy czarny samochód sportowy w garażu" width="1000" height="500" loading="lazy"><span class="cap"><strong>Zabezpieczenie lakieru</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g s12 reveal" style="--d:.05s" data-full="1778784076372-33d719338063" data-t="Wygłuszanie pojazdu"><img src="https://images.unsplash.com/photo-1778784076372-33d719338063?auto=format&fit=crop&w=700&q=70" alt="Panel drzwi we wnętrzu auta" width="700" height="1000" loading="lazy"><span class="cap"><strong>Wygłuszanie pojazdu</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g reveal" style="--d:.1s" data-full="1665944956738-7bde2372622d" data-t="Korekta reflektorów"><img src="https://images.unsplash.com/photo-1665944956738-7bde2372622d?auto=format&fit=crop&w=600&q=70" alt="Reflektory sportowego auta" width="600" height="600" loading="lazy"><span class="cap"><strong>Korekta reflektorów</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g s21 reveal" data-full="1711513503808-53380d724182" data-t="Polerowanie lakieru"><img src="https://images.unsplash.com/photo-1711513503808-53380d724182?auto=format&fit=crop&w=1000&q=70" alt="Czerwone auto sportowe w garażu" width="1000" height="500" loading="lazy"><span class="cap"><strong>Polerowanie lakieru</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+    <button class="g reveal" style="--d:.1s" data-full="1771491237218-cbd4a707497e" data-t="Pielęgnacja wnętrza"><img src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=600&q=70" alt="Czyszczenie deski rozdzielczej" width="600" height="600" loading="lazy"><span class="cap"><strong>Pielęgnacja wnętrza</strong><span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></button>
+  </div>
+  <div class="mosaic__more reveal"><span>Chcesz zobaczyć więcej?</span><a class="btn btn--ink" style="min-height:48px;padding:0 22px" href="#" onclick="return false">Pełna galeria <svg class="i"><use href="#i-arrow"/></svg></a></div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Powiększone zdjęcie">
+  <div class="lb__in">
+    <button class="round lb__x" type="button" aria-label="Zamknij" data-lb-close><svg class="i"><use href="#i-x"/></svg></button>
+    <button class="round lb__btn lb__btn--p" type="button" aria-label="Poprzednie" data-lb-prev><svg class="i"><use href="#i-arrow-l"/></svg></button>
+    <img id="lb-img" alt="">
+    <button class="round lb__btn lb__btn--n" type="button" aria-label="Następne" data-lb-next><svg class="i"><use href="#i-arrow"/></svg></button>
+    <div class="lb__cap"><span id="lb-cap"></span><span class="mono" id="lb-n"></span></div>
+  </div>
+</dialog>
+
+<!-- ============ 5. POLECENIA (zamiast opinii) ============ -->
+<section class="sec" id="polecenia">
+  <div class="bento">
+    <article class="tile t-pud r1 reveal">
+      <span class="orb orb--a"></span><span class="orb orb--b"></span>
+      <span class="chip chip--glass" style="align-self:flex-start"><i></i>Polecenia</span>
+      <h2 class="giant">Godni <em>polecenia.</em></h2>
+      <div class="r1__b">
+        <p class="lead">Od&nbsp;2014&nbsp;roku nowi klienci trafiają do&nbsp;nas od&nbsp;dotychczasowych — od&nbsp;znajomych, rodziny i&nbsp;współpracowników. Przez lata nie potrzebowaliśmy reklamy ani strony. Ta strona jest po&nbsp;to, żebyś mógł zobaczyć naszą pracę, zanim zadzwonisz.</p>
+      </div>
+    </article>
+    <article class="tile t-pu r2 reveal" style="--d:.08s"><span class="mono" style="opacity:.75">Doświadczenie</span><div><div class="num">12</div><span class="s">lat pracy dzięki poleceniom klientów</span></div></article>
+    <a class="tile r3 tile--hover reveal" style="--d:.14s" href="tel:+48733222954"><span class="mono" style="color:var(--ink-3)">Porozmawiajmy</span><div style="display:flex;align-items:end;justify-content:space-between;gap:14px"><b>Zadzwoń<br>do nas</b><span class="go" style="background:var(--lime);width:60px;height:60px"><svg class="i"><use href="#i-phone"/></svg></span></div></a>
+  </div>
+</section>
+
+<!-- ============ 6. O NAS + PROCES ============ -->
+<section class="sec" id="o-nas">
+  <div class="bento">
+    <figure class="tile a1 reveal"><img src="https://images.unsplash.com/photo-1665326278095-6526bd0990d8?auto=format&fit=crop&w=1100&q=72" alt="Pracownia detailingu z oświetleniem studyjnym" loading="lazy" width="1100" height="1300"><span class="chip chip--glass"><i></i>Pracownia · Komorniki</span></figure>
+    <div class="tile a2 reveal" style="--d:.06s">
+      <span class="chip"><i></i>O nas</span>
+      <h2 class="d h2">Historia nszej <em>firmy</em></h2>
+      <p class="lead">Od&nbsp;2014&nbsp;roku zajmujemy się detailingiem w&nbsp;Komornikach. Każdemu autu poświęcamy tyle uwagi, ile potrzebuje — bez pośpiechu i&nbsp;bez gotowych szablonów.</p>
+      <p>Nie sprzedajemy pakietów. Dopytujemy, słuchamy i&nbsp;razem z&nbsp;Tobą szukamy złotego środka — żebyś wiedział, za co płacisz i&nbsp;czego się spodziewać.</p>
+    </div>
+    <div class="tile t-lilac a3 reveal" style="--d:.12s">
+      <p><strong>Pracujemy wyłącznie na&nbsp;renomowanych produktach.</strong> Zaopatrujemy się w&nbsp;nie w&nbsp;sklepie <a class="shop-link" href="#" data-shop>Mylna25.pl<svg class="i"><use href="#i-ur"/></svg></a> — naszej drugiej firmie.</p>
+      <a class="link" href="#" onclick="return false">Poznaj naszą historię <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+
+  <div class="head" style="margin-top:clamp(56px,7vw,104px)">
+    <div><span class="chip reveal"><i></i>Jak pracujemy</span><h3 class="d h2 reveal" style="--d:.06s">Od telefonu <em>do odbioru.</em></h3></div>
+    <div class="arrows reveal" style="--d:.1s"><button class="round" type="button" data-p-prev aria-label="Poprzedni krok"><svg class="i"><use href="#i-arrow-l"/></svg></button><button class="round" type="button" data-p-next aria-label="Następny krok"><svg class="i"><use href="#i-arrow"/></svg></button></div>
+  </div>
+</section>
+</div>
+
+<div class="track" id="proc-track" tabindex="0" role="region" aria-label="Proces współpracy — przewiń poziomo" style="margin-top:-6px">
+  <article class="stepc"><span class="n">1</span><div><h4>Rozmowa i&nbsp;poznanie potrzeb</h4><p>Spokojna rozmowa bez narzucania własnej opinii. Dopytujemy i&nbsp;słuchamy, czego potrzebujesz — to podstawa usługi szytej na&nbsp;miarę.</p></div></article>
+  <article class="stepc"><span class="n">2</span><div><h4>Propozycja rozwiązania</h4><p>Proponujemy kompleksowe rozwiązanie dopasowane do&nbsp;Ciebie i&nbsp;wspólnie szukamy złotego środka.</p></div></article>
+  <article class="stepc"><span class="n">3</span><div><h4>Wycena</h4><p>Ustalamy kwotę za każdą usługę lub jej część — wiesz, za co płacisz.</p></div></article>
+  <article class="stepc"><span class="n">4</span><div><h4>Termin</h4><p>Ustalamy termin dogodny dla obu stron.</p></div></article>
+  <article class="stepc"><span class="n">5</span><div><h4>Realizacja i&nbsp;odbiór</h4><p>Wykonujemy prace, a&nbsp;przy odbiorze razem oglądamy efekt.</p></div></article>
+</div>
+
+<div class="wrap" id="main3">
+<!-- ============ 7. KONTAKT ============ -->
+<section class="sec" id="kontakt">
+  <div class="head">
+    <div><span class="chip reveal"><i></i>Kontakt</span><h2 class="d h2 reveal" style="--d:.06s">Zadzwoń. <em>Resztą zajmiemy się razem.</em></h2></div>
+  </div>
+  <div class="bento">
+    <div class="tile k-map reveal">
+      <iframe title="Mapa dojazdu — ul. Poznańska 107, Komorniki" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pozna%C5%84ska%20107%2C%20Komorniki&output=embed&hl=pl"></iframe>
+      <span class="chip"><i></i>Poznańska 107</span>
+    </div>
+    <a class="tile t-pu k-tel tile--hover reveal" style="--d:.06s" href="tel:+48733222954">
+      <svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg>
+      <span class="mono" style="opacity:.75">Zadzwoń — główny kontakt</span>
+      <div style="display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap"><span class="num">+48 733 222 954</span><span class="go" style="background:var(--lime);width:60px;height:60px"><svg class="i"><use href="#i-phone"/></svg></span></div>
+    </a>
+    <div class="tile k-adr reveal" style="--d:.1s">
+      <div><span class="mono">Adres</span><b>ul. Poznańska 107<br>Komorniki</b></div>
+      <a class="btn btn--line" style="min-height:48px;padding:0 20px;align-self:flex-start" href="https://www.google.com/maps/dir/?api=1&destination=Pozna%C5%84ska+107%2C+Komorniki" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Wyznacz trasę</a>
+    </div>
+    <div class="tile t-ink k-hrs reveal" style="--d:.14s">
+      <div><span class="mono">Godziny</span><b>8:00–<br>16:00</b></div>
+      <span class="s">telefonicznie i&nbsp;na miejscu</span>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+<!-- ============ STOPKA ============ -->
+<footer class="footer dark">
+  <section id="pod-jednym-dachem" aria-labelledby="roof-h">
+    <div class="roof__h">
+      <div><h2 class="d h2" id="roof-h" style="margin-top:18px">Dwie firmy. <em>Jeden cel.</em></h2></div>
+      <p>Usługi detailingowe i&nbsp;sklep z&nbsp;artykułami detailingowymi — prowadzimy oba. Przechodź między nimi jednym kliknięciem.</p>
+    </div>
+    <div class="pan">
+      <a class="tile t-pu tile--hover" href="#top" aria-current="page">
+        <svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg>
+        <div class="pan__top">
+          <span class="logo logo--lg"><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span></span>
+          <span class="chip chip--glass"><i></i>Jesteś tutaj</span>
+        </div>
+        <div><h3>Usługi detailingowe</h3><p>Polerowanie, folie, renowacja skóry, wygłuszanie. Od 2014 roku w&nbsp;Komornikach.</p><span class="pan__go">Wróć na górę <span class="go"><svg class="i"><use href="#i-arrow"/></svg></span></span></div>
+      </a>
+      <a class="tile t-lime tile--hover" href="#" data-shop>
+        <svg class="road-bg" viewBox="0 0 346 299" aria-hidden="true"><use href="#road"/></svg>
+        <div class="pan__top">
+          <span class="logo logo--lg"><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Mylna</span><span class="logo__num">25</span></span></span>
+          <span class="chip chip--ink"><i style="background:var(--lime)"></i>Sklep</span>
+        </div>
+        <div><h3>Sklep z&nbsp;artykułami detailingowymi</h3><p>Renomowana chemia i&nbsp;akcesoria — te same, na&nbsp;których pracujemy w&nbsp;pracowni.</p><span class="pan__go">Przejdź do Mylna25.pl <span class="go"><svg class="i"><use href="#i-ur"/></svg></span></span></div>
+      </a>
+    </div>
+  </section>
+  <div class="foot">
+    <div>
+      <a class="logo on-dark" href="#top" aria-label="Poznańska 107"><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span></a>
+      <p style="margin-top:20px">Pracownia detailingu w&nbsp;Komornikach. Od&nbsp;2014&nbsp;roku.</p>
+    </div>
+    <div><h4>Nawigacja</h4><ul><li><a href="#uslugi">Usługi</a></li><li><a href="#realizacje">Realizacje</a></li><li><a href="#o-nas">O nas</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
+    <div><h4>Usługi</h4><ul><li><a href="#uslugi" data-g-link="wnetrze">Wnętrze</a></li><li><a href="#uslugi" data-g-link="zewnatrz">Zewnątrz</a></li><li><a href="#uslugi" data-g-link="wyglus">Wygłuszanie</a></li><li><a href="#" data-shop>Sklep Mylna25.pl ↗</a></li></ul></div>
+    <div><h4>Kontakt</h4><ul><li><a href="tel:+48733222954">+48 733 222 954</a></li><li>ul. Poznańska 107, Komorniki</li><li>8:00–16:00</li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Poznańska 107. Wszelkie prawa zastrzeżone.</span><span>Krzysztof Zalewski · Koncept C</span></div>
+</footer>
+
+<!-- ============ PRAWY, RUCHOMY ELEMENT → SKLEP ============ -->
+<aside class="fab" id="fab" aria-label="Sklep Mylna25">
+  <a class="fab__a" href="#" data-shop aria-label="Przejdź do sklepu Mylna25.pl">
+    <span class="fab__tip"><b>Mylna25.pl</b>Nasz sklep: chemia i&nbsp;akcesoria detailingowe, na&nbsp;których pracujemy.</span>
+    <span class="fab__ic"><svg class="i"><use href="#i-ur"/></svg></span>
+    <span class="fab__t">Sklep <b>Mylna25.pl</b></span>
+  </a>
+</aside>
+
+<!-- mobilny pasek Zadzwoń -->
+<div class="callbar">
+  <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>733 222 954</small></a>
+  <a class="btn btn--lilac" href="#kontakt" aria-label="Kontakt i mapa"><svg class="i"><use href="#i-pin"/></svg></a>
+</div>
+
+<!-- mobilne menu -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__top">
+    <a class="logo" href="#top" data-close><svg class="logo__mark" aria-hidden="true"><use href="#road"/></svg><span class="logo__txt"><span class="logo__top">Poznańska</span><span class="logo__num">107</span></span></a>
+    <button class="burger" type="button" aria-label="Zamknij menu" data-close><svg class="i"><use href="#i-x"/></svg></button>
+  </div>
+  <nav aria-label="Menu mobilne">
+    <details>
+      <summary>Usługi <svg class="i"><use href="#i-chev"/></svg></summary>
+      <div>
+        <h5>Wnętrze</h5><a href="#uslugi" data-svc="usluga-wnetrze">Kompleksowa pielęgnacja wnętrza</a><a href="#uslugi" data-svc="usluga-skora-card">Renowacja tapicerki skórzanej</a>
+        <h5>Zewnątrz</h5><a href="#uslugi" data-svc="usluga-lakier">Zabezpieczenie lakieru</a><a href="#uslugi" data-svc="usluga-folia">Zmiana koloru folią</a><a href="#uslugi" data-svc="usluga-polerowanie">Polerowanie lakieru</a><a href="#uslugi" data-svc="usluga-reflektory">Korekta reflektorów</a><a href="#uslugi" data-svc="usluga-wgniecenia">Usuwanie wgnieceń</a><a href="#uslugi" data-svc="usluga-szyby">Przyciemnianie szyb</a>
+        <h5>Wygłuszanie</h5><a href="#uslugi" data-svc="usluga-wyglus">Wygłuszanie / wyciszanie pojazdu</a>
+      </div>
+    </details>
+    <a href="#realizacje" data-close>Realizacje</a>
+    <a href="#o-nas" data-close>O nas</a>
+    <a href="#kontakt" data-close>Kontakt</a>
+  </nav>
+  <div class="drawer__foot">
+    <nav class="sw__row" aria-label="Nasze firmy">
+      <a class="sw__opt is-active" href="#top" data-close><span class="mk"><svg viewBox="0 0 346 299"><use href="#road"/></svg></span>Poznańska 107</a>
+      <a class="sw__opt sw__opt--shop" href="#" data-shop><span class="mk"><svg viewBox="0 0 346 299"><use href="#road"/></svg></span>Mylna25 <svg class="i"><use href="#i-ur"/></svg></a>
+    </nav>
+    <a class="btn" href="tel:+48733222954"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń <small>+48 733 222 954</small></a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+  /* ============================================================
+     ADRES SKLEPU — gdy powstanie strona Mylna25, wpisz go tutaj.
+     Dopóki pole jest puste, kliknięcie pokazuje komunikat podglądu.
+     ============================================================ */
+  const SHOP_URL = '';
+  const U = (id, w = 1400, q = 72) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=${q}`;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canHover = matchMedia('(hover:hover)').matches;
+
+  /* --- polskie „sierotki” --- */
+  (function orphans(){
+    const re = /(^|[\s(„"])([aiouwzAIOUWZ]|na|do|po|za|od|we|ze|ku|że|bo|lub|czy)\s+(?=\S)/g;
+    $$('#main').forEach(root => {
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+      nodes.forEach(n => { if (n.parentElement.closest('script,style,svg')) return; const t = n.nodeValue.replace(re, '$1$2 ').replace(re, '$1$2 '); if (t !== n.nodeValue) n.nodeValue = t; });
+    });
+  })();
+
+  /* --- link do sklepu --- */
+  const toast = $('#toast'); let tt;
+  function say(msg){ toast.textContent = msg; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 4200); }
+  $$('[data-shop]').forEach(a => {
+    if (SHOP_URL) a.href = SHOP_URL;
+    a.addEventListener('click', e => { if (!SHOP_URL) { e.preventDefault(); say('Tu będzie przejście do sklepu Mylna25.pl — strona sklepu jest w przygotowaniu.'); } });
+  });
+
+  /* --- megamenu --- */
+  const header = $('#header'), mega = $('#mega'), megaBtn = $('#mega-btn'); let closeT;
+  const openMega = () => { clearTimeout(closeT); mega.classList.add('is-open'); megaBtn.setAttribute('aria-expanded', 'true'); };
+  const closeMega = () => { mega.classList.remove('is-open'); megaBtn.setAttribute('aria-expanded', 'false'); };
+  megaBtn.addEventListener('click', e => { if (canHover && e.detail > 0) return openMega(); mega.classList.contains('is-open') ? closeMega() : openMega(); });
+  megaBtn.parentElement.addEventListener('mouseenter', () => { if (canHover) openMega(); });
+  header.addEventListener('mouseleave', () => { closeT = setTimeout(closeMega, 170); });
+  header.addEventListener('mouseenter', () => clearTimeout(closeT));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && mega.classList.contains('is-open')) { closeMega(); megaBtn.focus(); } });
+  document.addEventListener('click', e => { if (!header.contains(e.target)) closeMega(); });
+  mega.addEventListener('focusout', e => { if (!mega.contains(e.relatedTarget) && e.relatedTarget !== megaBtn) closeMega(); });
+  const mImg = $('#mega-img'), mCap = $('#mega-cap');
+  $$('[data-prev]', mega).forEach(a => {
+    const show = () => { const src = U(a.dataset.prev, 700, 70); if (mImg.src !== src) { mImg.style.opacity = 0; const im = new Image(); im.onload = () => { mImg.src = src; mImg.style.opacity = 1; }; im.src = src; } mCap.textContent = a.dataset.cap; };
+    a.addEventListener('mouseenter', show); a.addEventListener('focus', show);
+  });
+
+  /* --- menu mobilne --- */
+  const drawer = $('#drawer');
+  const setDrawer = on => { drawer.classList.toggle('is-open', on); drawer.setAttribute('aria-hidden', String(!on)); document.body.style.overflow = on ? 'hidden' : ''; };
+  $('#burger').addEventListener('click', () => setDrawer(true));
+  $$('[data-close]', drawer).forEach(el => el.addEventListener('click', () => setDrawer(false)));
+
+  /* --- karuzela (wspólna): strzałki, przeciąganie, pasek postępu --- */
+  function carousel(track, { prev, next, prog }) {
+    const upd = () => {
+      const max = track.scrollWidth - track.clientWidth; const p = max > 0 ? track.scrollLeft / max : 0;
+      if (prog) { const w = Math.max(10, track.clientWidth / track.scrollWidth * 100); prog.style.width = w + '%'; prog.style.left = (p * (100 - w)) + '%'; }
+      if (prev) prev.disabled = track.scrollLeft < 8; if (next) next.disabled = track.scrollLeft > max - 8;
+    };
+    track.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
+    const step = () => Math.max(300, track.clientWidth * .55);
+    if (prev) prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+    if (next) next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+    track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); track.scrollBy({ left: step(), behavior: 'smooth' }); } if (e.key === 'ArrowLeft') { e.preventDefault(); track.scrollBy({ left: -step(), behavior: 'smooth' }); } });
+    let down = false, sx = 0, sl = 0, moved = 0;
+    track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = 0; sx = e.clientX; sl = track.scrollLeft; });
+    addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); if (moved > 6) { track.classList.add('drag'); track.scrollLeft = sl - dx; } });
+    addEventListener('pointerup', () => { if (!down) return; down = false; setTimeout(() => track.classList.remove('drag'), 0); });
+    track.addEventListener('click', e => { if (moved > 6) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
+    return { upd };
+  }
+
+  /* --- usługi: karuzela + przełącznik obszarów --- */
+  const svcTrack = $('#svc-track');
+  carousel(svcTrack, { prev: $('[data-t-prev]'), next: $('[data-t-next]'), prog: $('#svc-prog') });
+  const segBtns = $$('.seg button');
+  const leftPad = () => parseFloat(getComputedStyle(svcTrack).paddingLeft) || 0;
+  const firstOf = g => $(`.svc[data-g="${g}"]`, svcTrack);
+  function scrollToCard(card, smooth = true) { svcTrack.scrollTo({ left: card.offsetLeft - leftPad(), behavior: smooth && !reduce ? 'smooth' : 'auto' }); }
+  segBtns.forEach(b => b.addEventListener('click', () => scrollToCard(firstOf(b.dataset.g))));
+  const setSeg = g => segBtns.forEach(b => b.classList.toggle('is-on', b.dataset.g === g));
+  svcTrack.addEventListener('scroll', () => {
+    const x = svcTrack.scrollLeft + leftPad() + 40; const cards = $$('.svc[data-g]', svcTrack);
+    const max = svcTrack.scrollWidth - svcTrack.clientWidth;
+    if (svcTrack.scrollLeft > max - 8) return setSeg('wyglus');
+    let cur = cards[0]; cards.forEach(c => { if (c.offsetLeft <= x) cur = c; }); setSeg(cur.dataset.g);
+  }, { passive: true });
+  function openService(id) {
+    const card = document.getElementById(id) || document.getElementById(id + '-card'); if (!card) return;
+    const sec = $('#uslugi');
+    scrollTo({ top: sec.getBoundingClientRect().top + scrollY - 90, behavior: reduce ? 'auto' : 'smooth' });
+    setTimeout(() => { scrollToCard(card); card.classList.add('flash'); setTimeout(() => card.classList.remove('flash'), 2400); }, reduce ? 0 : 450);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-svc]'); if (a) { e.preventDefault(); closeMega(); setDrawer(false); openService(a.dataset.svc === 'usluga-skora' ? 'usluga-skora-card' : a.dataset.svc); return; }
+    const gl = e.target.closest('a[data-g-link]'); if (gl) { e.preventDefault(); scrollTo({ top: $('#uslugi').getBoundingClientRect().top + scrollY - 90, behavior: reduce ? 'auto' : 'smooth' }); setTimeout(() => scrollToCard(firstOf(gl.dataset.gLink)), reduce ? 0 : 450); }
+  });
+  carousel($('#proc-track'), { prev: $('[data-p-prev]'), next: $('[data-p-next]') });
+
+  /* --- hero --- */
+  (function hero(){
+    const root = $('[data-hero]'); const slides = $$('.slide', root), dots = $$('.dots button', root), pp = $('[data-pp]', root);
+    const DUR = 7000; let i = 0, timer, paused = reduce;
+    root.style.setProperty('--dur', DUR + 'ms');
+    function paint(){ slides.forEach((s, k) => s.classList.toggle('is-on', k === i)); dots.forEach(d => d.classList.remove('is-on')); void root.offsetWidth; dots[i].classList.add('is-on'); }
+    function arm(){ clearTimeout(timer); if (!paused) timer = setTimeout(() => go(i + 1), DUR); }
+    function go(n){ i = (n + slides.length) % slides.length; paint(); arm(); }
+    dots.forEach((d, k) => d.addEventListener('click', () => go(k)));
+    function setPaused(p){ paused = p; root.classList.toggle('is-paused', p); pp.innerHTML = `<svg class="i"><use href="#${p ? 'i-play' : 'i-pause'}"/></svg>`; pp.setAttribute('aria-label', p ? 'Wznów pokaz slajdów' : 'Zatrzymaj pokaz slajdów'); if (p) clearTimeout(timer); else go(i); }
+    pp.addEventListener('click', () => setPaused(!paused));
+    if (reduce) setPaused(true); else { paint(); arm(); }
+    document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else if (!paused) arm(); });
+  })();
+
+  /* --- przed / po --- */
+  (function ba(){
+    $$('[data-ba]').forEach(el => {
+      const r = $('input', el); let touched = false;
+      const set = v => el.style.setProperty('--pos', v + '%');
+      r.addEventListener('input', () => { touched = true; set(r.value); });
+      set(50);
+      if (reduce) return;
+      new IntersectionObserver((en, ob) => { if (!en[0].isIntersecting) return; ob.disconnect();
+        const t0 = performance.now(), D = 2200;
+        (function tick(t){ if (touched) return; const p = Math.min((t - t0) / D, 1); const v = 50 + Math.sin(p * Math.PI * 2) * 26 * (1 - p * .2); set(v); r.value = v; if (p < 1) requestAnimationFrame(tick); else { set(50); r.value = 50; } })(t0);
+      }, { threshold: .55 }).observe(el);
+    });
+  })();
+
+  /* --- galeria: lightbox --- */
+  (function gallery(){
+    const items = $$('.g'); const lb = $('#lb'), lbImg = $('#lb-img'), lbCap = $('#lb-cap'), lbN = $('#lb-n'); let idx = 0;
+    const show = n => { idx = (n + items.length) % items.length; const s = items[idx]; lbImg.src = U(s.dataset.full, 1800, 80); lbImg.alt = s.dataset.t; lbCap.textContent = s.dataset.t; lbN.textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0'); };
+    items.forEach((s, k) => s.addEventListener('click', () => { show(k); lb.showModal(); }));
+    $('[data-lb-close]').addEventListener('click', () => lb.close());
+    $('[data-lb-prev]').addEventListener('click', () => show(idx - 1));
+    $('[data-lb-next]').addEventListener('click', () => show(idx + 1));
+    lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb__in')) lb.close(); });
+    lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+  })();
+
+  /* --- pojawianie się kafelków --- */
+  const io = new IntersectionObserver(en => en.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .08, rootMargin: '0px 0px -4% 0px' });
+  $$('.reveal').forEach(el => io.observe(el));
+
+  /* --- boczna zakładka → sklep: ukryj przy kaflu w stopce; krótki „peek” raz na sesję --- */
+  (function tab(){
+    const f = $('#fab'), roof = $('#pod-jednym-dachem');
+    new IntersectionObserver(en => f.classList.toggle('is-hidden', en[0].isIntersecting), { threshold: .3 }).observe(roof);
+    let seen = false; try { seen = sessionStorage.getItem('p107c-peek') === '1'; } catch (e) {}
+    if (!seen && !reduce && matchMedia('(min-width:981px)').matches) {
+      setTimeout(() => { f.classList.add('is-open'); setTimeout(() => f.classList.remove('is-open'), 3400); try { sessionStorage.setItem('p107c-peek', '1'); } catch (e) {} }, 4200);
+    }
+  })();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Poznańska 107 — dostęp dla wyszukiwarek i asystentów AI
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /koncepty/
+
+# Boty AI (wyszukiwanie i odpowiedzi) — dozwolone
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://poznanska107.pl/sitemap.xml

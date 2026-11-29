@@ -1,0 +1,8 @@
+# system / narzędzia
+.DS_Store
+.claude/
+__pycache__/
+
+# ciężkie zrzuty ekranu konceptów (do 80 MB) i dokumenty wewnętrzne klienta
+screencapture-*
+Brief - Poznanska107.docx.pdf

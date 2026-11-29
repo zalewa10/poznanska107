@@ -1,0 +1,19 @@
+{
+  "name": "Poznańska 107 — dobudowa makiet",
+  "id": "poznanska107-makiety-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["https://images.unsplash.com"],
+    "reasoning": "Pobieranie tymczasowych zdjęć ze stocka (Unsplash) do makiet."
+  },
+  "menu": [
+    { "name": "Tylko wersja C (nowa strona)", "command": "c" },
+    { "name": "Tylko wersja A", "command": "a" },
+    { "name": "Tylko wersja B (mobile + menu)", "command": "b" },
+    { "separator": true },
+    { "name": "Wszystko (A, B, C)", "command": "all" }
+  ]
+}

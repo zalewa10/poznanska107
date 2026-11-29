@@ -1,0 +1,66 @@
+# Poznańska 107 — strona studia detailingu
+
+Statyczna strona (HTML + CSS + JS, bez frameworków) studia detailingu **Poznańska 107** w Komornikach.
+Projekt: wersja B „Pracownia” (ciemna, akcent Lava Orange), nagłówki bezszeryfowe (Archivo).
+
+## Struktura
+
+```
+index.html                     strona główna
+uslugi/index.html              lista usług
+uslugi/<usługa>/index.html     9 podstron usług
+realizacje/index.html          galeria z filtrami
+o-nas/index.html               o firmie + proces współpracy
+kontakt/index.html             kontakt + mapa
+404.html                       strona błędu
+sitemap.xml, robots.txt, llms.txt
+assets/css/style.css           style
+assets/js/main.js              skrypty (stała SHOP_URL = adres sklepu Mylna25)
+assets/fonts/                  fonty Google (SIL OFL 1.1), hostowane lokalnie
+assets/img/                    logo, favicon, obraz do udostępnień (og-image.jpg)
+tools/build.py                 generator wszystkich stron
+tools/src/home.html            treść strony głównej
+koncepty/                      archiwum: koncepty A/B/C i plugin do Figmy
+```
+
+## Jak edytować
+
+Strony HTML są **generowane** — nie edytuj ich ręcznie, bo zmiany zostaną nadpisane.
+
+1. Treść strony głównej: `tools/src/home.html`.
+2. Dane firmy, usługi, teksty podstron, galeria, meta tagi i schema.org: `tools/build.py`.
+3. Wygląd: `assets/css/style.css`. Zachowanie (menu, slider, galeria): `assets/js/main.js`.
+4. Przebuduj strony:
+
+```bash
+python3 tools/build.py
+```
+
+Podgląd lokalny:
+
+```bash
+python3 -m http.server 4174
+```
+
+i otwórz http://localhost:4174
+
+## Do uzupełnienia przed publikacją
+
+- **Domena**: `SITE_URL` w `tools/build.py` (teraz `https://poznanska107.pl`) — używana w canonical, Open Graph, schema.org i sitemap.
+- **Adres sklepu Mylna25**: `SHOP_URL` w `assets/js/main.js`.
+- **Dni otwarcia**: w schema.org brakuje `openingHoursSpecification` (godziny 8:00–16:00 są, dni do potwierdzenia).
+- **Treści z lorem ipsum**: hero strony głównej, opis usług, polecenia, historia firmy, opisy na podstronach usług.
+- **Zdjęcia**: obecnie tymczasowe ze stocka (Unsplash, ładowane z ich serwera) — do podmiany na zdjęcia z realizacji.
+- **Polityka prywatności**: strona osadza mapę Google — warto dodać politykę prywatności / informację o cookies.
+
+## SEO i widoczność w AI
+
+- Każda strona: unikalny `title` i `description`, `canonical`, Open Graph, Twitter Card, jeden nagłówek H1.
+- schema.org (JSON-LD): `AutomotiveBusiness` (dane firmy + katalog usług), `WebSite`, typ strony (`WebPage`, `CollectionPage`, `AboutPage`, `ContactPage`), `BreadcrumbList` na podstronach, `Service` na stronach usług, `ImageGallery` w realizacjach.
+- `sitemap.xml`, `robots.txt` (wpuszcza też boty wyszukiwarek AI) i `llms.txt` (streszczenie firmy dla modeli językowych).
+
+## Fonty
+
+Archivo, Geist i Geist Mono z Google Fonts (licencja SIL Open Font License 1.1 — darmowe także komercyjnie),
+pobrane i hostowane lokalnie w `assets/fonts/` (podzbiory latin + latin-ext z polskimi znakami).
+Strona nie łączy się z serwerami Google Fonts.
