@@ -8,19 +8,19 @@ Najważniejsze informacje:
 - Studio pracuje na produktach ze sklepu Mylna25 (sklep z artykułami detailingowymi) — to druga firma tych samych właścicieli.
 
 ## Usługi
-- [Kompleksowa pielęgnacja wnętrza](https://poznanska107.pl/uslugi/pielegnacja-wnetrza/): Dokładne czyszczenie, odświeżenie i zabezpieczenie wszystkich powierzchni we wnętrzu auta.
-- [Renowacja tapicerki skórzanej](https://poznanska107.pl/uslugi/renowacja-tapicerki-skorzanej/): Naprawa uszkodzeń, odświeżenie koloru i zabezpieczenie skóry — aby znów wyglądała i była przyjemna w dotyku.
-- [Zabezpieczenie lakieru](https://poznanska107.pl/uslugi/zabezpieczenie-lakieru/): Folia ochronna, powłoka lub wosk — dobrane do auta i sposobu użytkowania.
-- [Zmiana koloru folią](https://poznanska107.pl/uslugi/zmiana-koloru-folia/): Oklejanie całego auta lub wybranych elementów — nowy wygląd bez ingerencji w lakier.
-- [Polerowanie lakieru](https://poznanska107.pl/uslugi/polerowanie-lakieru/): Usuwanie rys i matowienia, odzyskanie głębi koloru i połysku.
-- [Korekta reflektorów](https://poznanska107.pl/uslugi/korekta-reflektorow/): Przywracamy przejrzystość zmatowiałych kloszy — lepszy wygląd i widoczność.
-- [Usuwanie wgnieceń](https://poznanska107.pl/uslugi/usuwanie-wgniecen/): Likwidacja wgnieceń i poprawa wyglądu karoserii.
-- [Przyciemnianie szyb](https://poznanska107.pl/uslugi/przyciemnianie-szyb/): Folie dobrane do auta — więcej prywatności i komfortu podczas jazdy.
-- [Wygłuszanie / wyciszanie pojazdu](https://poznanska107.pl/uslugi/wygluszanie-pojazdu/): Mniej hałasu z drogi i układu jezdnego, wyższy komfort w trasie.
+- [Kompleksowa pielęgnacja wnętrza](https://zalewa10.github.io/poznanska107/uslugi/pielegnacja-wnetrza/): Dokładne czyszczenie, odświeżenie i zabezpieczenie wszystkich powierzchni we wnętrzu auta.
+- [Renowacja tapicerki skórzanej](https://zalewa10.github.io/poznanska107/uslugi/renowacja-tapicerki-skorzanej/): Naprawa uszkodzeń, odświeżenie koloru i zabezpieczenie skóry — aby znów wyglądała i była przyjemna w dotyku.
+- [Zabezpieczenie lakieru](https://zalewa10.github.io/poznanska107/uslugi/zabezpieczenie-lakieru/): Folia ochronna, powłoka lub wosk — dobrane do auta i sposobu użytkowania.
+- [Zmiana koloru folią](https://zalewa10.github.io/poznanska107/uslugi/zmiana-koloru-folia/): Oklejanie całego auta lub wybranych elementów — nowy wygląd bez ingerencji w lakier.
+- [Polerowanie lakieru](https://zalewa10.github.io/poznanska107/uslugi/polerowanie-lakieru/): Usuwanie rys i matowienia, odzyskanie głębi koloru i połysku.
+- [Korekta reflektorów](https://zalewa10.github.io/poznanska107/uslugi/korekta-reflektorow/): Przywracamy przejrzystość zmatowiałych kloszy — lepszy wygląd i widoczność.
+- [Usuwanie wgnieceń](https://zalewa10.github.io/poznanska107/uslugi/usuwanie-wgniecen/): Likwidacja wgnieceń i poprawa wyglądu karoserii.
+- [Przyciemnianie szyb](https://zalewa10.github.io/poznanska107/uslugi/przyciemnianie-szyb/): Folie dobrane do auta — więcej prywatności i komfortu podczas jazdy.
+- [Wygłuszanie / wyciszanie pojazdu](https://zalewa10.github.io/poznanska107/uslugi/wygluszanie-pojazdu/): Mniej hałasu z drogi i układu jezdnego, wyższy komfort w trasie.
 
 ## Strony
-- [Strona główna](https://poznanska107.pl/)
-- [Wszystkie usługi](https://poznanska107.pl/uslugi/)
-- [Realizacje (zdjęcia prac)](https://poznanska107.pl/realizacje/)
-- [O nas](https://poznanska107.pl/o-nas/)
-- [Kontakt i dojazd](https://poznanska107.pl/kontakt/)
+- [Strona główna](https://zalewa10.github.io/poznanska107/)
+- [Wszystkie usługi](https://zalewa10.github.io/poznanska107/uslugi/)
+- [Realizacje (zdjęcia prac)](https://zalewa10.github.io/poznanska107/realizacje/)
+- [O nas](https://zalewa10.github.io/poznanska107/o-nas/)
+- [Kontakt i dojazd](https://zalewa10.github.io/poznanska107/kontakt/)

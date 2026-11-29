@@ -46,7 +46,8 @@ i otwórz http://localhost:4174
 
 ## Do uzupełnienia przed publikacją
 
-- **Domena**: `SITE_URL` w `tools/build.py` (teraz `https://poznanska107.pl`) — używana w canonical, Open Graph, schema.org i sitemap.
+- **Domena**: `SITE_URL` w `tools/build.py` (teraz wersja robocza `https://zalewa10.github.io/poznanska107`) — używana w canonical, Open Graph, schema.org i sitemap. Przy własnej domenie dodaj też plik `CNAME` i ustaw domenę w ustawieniach GitHub Pages.
+- **Indeksowanie**: `STAGING = True` w `tools/build.py` dodaje `noindex` na wszystkich stronach (wersja robocza z lorem ipsum). Przed publikacją ustaw `False` i przebuduj.
 - **Adres sklepu Mylna25**: `SHOP_URL` w `assets/js/main.js`.
 - **Dni otwarcia**: w schema.org brakuje `openingHoursSpecification` (godziny 8:00–16:00 są, dni do potwierdzenia).
 - **Treści z lorem ipsum**: hero strony głównej, opis usług, polecenia, historia firmy, opisy na podstronach usług.

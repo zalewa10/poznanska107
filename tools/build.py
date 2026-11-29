@@ -20,9 +20,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # =====================================================================
 # DANE — zmieniaj tutaj
 # =====================================================================
-# Adres docelowej domeny (bez ukośnika na końcu). Używany w canonical,
-# Open Graph, schema.org i sitemap.xml. Zmień, jeśli domena jest inna.
-SITE_URL = "https://poznanska107.pl"
+# Adres strony (bez ukośnika na końcu). Używany w canonical, Open Graph,
+# schema.org i sitemap.xml. Teraz: wersja robocza na GitHub Pages.
+# Po podpięciu docelowej domeny wpisz np. "https://poznanska107.pl".
+SITE_URL = "https://zalewa10.github.io/poznanska107"
+
+# Wersja robocza: True = każda strona ma noindex (Google jej nie zaindeksuje,
+# bo treści to jeszcze lorem ipsum). Przed publikacją na domenie ustaw False.
+STAGING = True
+
+# Ścieżka strony w domenie ("/" dla własnej domeny, "/poznanska107/" dla
+# GitHub Pages). Wyliczana z SITE_URL; potrzebna stronie 404, która może być
+# wyświetlona pod dowolnym adresem.
+BASE_PATH = "/" + SITE_URL.split("://", 1)[1].partition("/")[2].strip("/") + "/"
+BASE_PATH = BASE_PATH.replace("//", "/")
 
 FIRM = {
     "name": "Poznańska 107",
@@ -401,6 +412,8 @@ def render(path, title, desc, body, current=None, crumbs=None, page_type="WebPag
     depth = path.count("/")
     P = "../" * depth if prefix is None else prefix
     url = SITE_URL + "/" + path
+    if STAGING:
+        robots = "noindex, nofollow"
     crumbs_full = ([("Strona główna", "")] + crumbs) if crumbs else None
     ld = jsonld(path, title, desc, page_type, crumbs_full, extra)
     html = f"""<!doctype html>
@@ -684,11 +697,11 @@ def build():
     <p class="kicker">Błąd 404</p>
     <h1 class="d h1">Tej strony <em>nie ma.</em></h1>
     <p>Mogła zostać przeniesiona albo adres zawiera literówkę. Wróć na stronę główną albo zadzwoń — pomożemy.</p>
-    <div class="page-hero__cta" style="justify-content:center"><a class="btn btn--ghost" href="/">Strona główna {ICON("i-arrow")}</a>{BTN_CALL()}</div>
+    <div class="page-hero__cta" style="justify-content:center"><a class="btn btn--ghost" href="{BASE_PATH}">Strona główna {ICON("i-arrow")}</a>{BTN_CALL()}</div>
   </div>
 </section>"""
     # 404 serwowana pod dowolnym adresem — ścieżki od katalogu głównego domeny
-    render("404.html", "Nie znaleziono strony | Poznańska 107", "Strona nie istnieje.", body, robots="noindex, follow", prefix="/")
+    render("404.html", "Nie znaleziono strony | Poznańska 107", "Strona nie istnieje.", body, robots="noindex, follow", prefix=BASE_PATH)
 
     # ---------- sitemap.xml ----------
     prio = lambda p: "1.0" if p == "" else ("0.8" if p.count("/") == 1 else "0.7")
