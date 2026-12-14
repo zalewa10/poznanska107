@@ -375,7 +375,7 @@
       <nav aria-label="Stopka — usługi"><h4>Usługi</h4><ul><li><a href="../../uslugi/#wnetrze">Wnętrze</a></li><li><a href="../../uslugi/#zewnatrz">Zewnątrz</a></li><li><a href="../../uslugi/#wyglus">Wygłuszanie</a></li><li><a href="#" data-shop>Sklep Mylna25.pl ↗</a></li></ul></nav>
       <div><h4>Kontakt</h4><address style="font-style:normal"><ul><li><a href="tel:+48733222954">+48 733 222 954</a></li><li>ul. Poznańska 107, Komorniki</li><li>8:00–16:00</li></ul></address></div>
     </div>
-    <div class="legal"><span>© 2026 Poznańska 107. Wszelkie prawa zastrzeżone.</span><span>Projekt i&nbsp;wykonanie: Krzysztof Zalewski</span></div>
+    <div class="legal"><span>© 2026 Poznańska 107. Wszelkie prawa zastrzeżone.</span><nav class="legal__links" aria-label="Informacje prawne"><a href="../../polityka-prywatnosci/">Polityka prywatności</a><a href="../../polityka-cookies/">Polityka cookies</a><button type="button" data-cc-open>Ustawienia cookies</button></nav><span>Projekt i&nbsp;wykonanie: Krzysztof Zalewski</span></div>
   </div>
 </footer>
 
@@ -436,6 +436,33 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<section class="cc" id="cc" aria-labelledby="cc-h" data-cookie="p107_consent" data-days="180" data-version="1" data-path="/poznanska107/" hidden>
+  <h2 id="cc-h">Ciasteczka na tej stronie</h2>
+  <p>Zapisujemy niezbędny plik cookie, który pamięta Twój wybór. Za Twoją zgodą wczytamy też mapę Google — wtedy Google otrzyma m.in. Twój adres IP i może zapisać własne pliki cookies. Zgodę możesz zmienić w każdej chwili.</p>
+  <p class="cc-links"><a href="../../polityka-cookies/">Polityka cookies</a><a href="../../polityka-prywatnosci/">Polityka prywatności</a></p>
+  <div class="cc-btns">
+    <button class="btn" type="button" data-cc-accept>Akceptuję wszystkie</button>
+    <button class="btn" type="button" data-cc-reject>Odrzucam opcjonalne</button>
+    <button class="btn btn--ghost" type="button" data-cc-open>Ustawienia</button>
+  </div>
+</section>
+<dialog class="cc-dlg" id="cc-dlg" aria-labelledby="cc-dlg-h">
+  <form class="cc-form" data-cc-form>
+    <div class="cc-dlg__top"><h2 id="cc-dlg-h">Ustawienia cookies</h2><button class="round" type="button" aria-label="Zamknij" data-cc-close><svg class="i"><use href="#i-x"/></svg></button></div>
+    <div class="cc-opt"><div><label for="dlg-necessary">Niezbędne</label> <span class="cc-always">zawsze aktywne</span><p id="dlg-necessary-d">Potrzebne, aby strona pamiętała Twój wybór dotyczący cookies. Nie wymagają zgody i nie można ich wyłączyć.</p></div>
+      <input class="cc-switch" type="checkbox" role="switch" id="dlg-necessary" aria-describedby="dlg-necessary-d" checked disabled></div>
+<div class="cc-opt"><div><label for="dlg-maps">Mapy Google</label><p id="dlg-maps-d">Mapa dojazdu osadzona z serwisu Google. Po włączeniu Google (Google Ireland Ltd.) otrzymuje m.in. Twój adres IP i może zapisywać własne pliki cookies.</p></div>
+      <input class="cc-switch" type="checkbox" role="switch" id="dlg-maps" aria-describedby="dlg-maps-d" data-cc-cat="maps" data-cc-clear=""></div>
+    <p class="cc-links"><a href="../../polityka-cookies/">Pełna lista ciasteczek</a></p>
+    <div class="cc-btns">
+      <button class="btn" type="button" data-cc-accept>Akceptuję wszystkie</button>
+      <button class="btn" type="button" data-cc-reject>Odrzucam opcjonalne</button>
+      <button class="btn btn--ghost" type="submit">Zapisz wybór</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="../../assets/js/consent.js" defer></script>
 <script src="../../assets/js/main.js" defer></script>
 </body>
 </html>

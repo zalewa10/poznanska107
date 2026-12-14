@@ -13,8 +13,11 @@ realizacje/index.html          galeria z filtrami
 o-nas/index.html               o firmie + proces współpracy
 kontakt/index.html             kontakt + mapa
 404.html                       strona błędu
+polityka-cookies/              ustawienia zgód i lista ciasteczek
+polityka-prywatnosci/          polityka prywatności
 sitemap.xml, robots.txt, llms.txt
 assets/css/style.css           style
+assets/js/consent.js           zgody na cookies
 assets/js/main.js              skrypty (stała SHOP_URL = adres sklepu Mylna25)
 assets/fonts/                  fonty Google (SIL OFL 1.1), hostowane lokalnie
 assets/img/                    logo, favicon, obraz do udostępnień (og-image.jpg)
@@ -52,7 +55,16 @@ i otwórz http://localhost:4174
 - **Dni otwarcia**: w schema.org brakuje `openingHoursSpecification` (godziny 8:00–16:00 są, dni do potwierdzenia).
 - **Treści z lorem ipsum**: hero strony głównej, opis usług, polecenia, historia firmy, opisy na podstronach usług.
 - **Zdjęcia**: obecnie tymczasowe ze stocka (Unsplash, ładowane z ich serwera) — do podmiany na zdjęcia z realizacji.
-- **Polityka prywatności**: strona osadza mapę Google — warto dodać politykę prywatności / informację o cookies.
+- **Polityka prywatności**: `/polityka-prywatnosci/` ma na razie lorem ipsum (funkcja `legal_pages` w `tools/build.py`). Uzupełnić przed publikacją i dać do sprawdzenia.
+
+## Cookies i zgody
+
+- Kategorie, teksty i tabela ciasteczek: `CONSENT_CATEGORIES` w `tools/build.py`.
+- Działają: niezbędne (`p107_consent`, 6 miesięcy) i Mapy Google (mapa ładuje się dopiero po zgodzie).
+- „Analityczne” i „Marketingowe” są przygotowane, ale ukryte (`active=False`).
+- Dodanie narzędzia: ustaw `active=True`, uzupełnij `cookies`, wstaw kod jako
+  `<script type="text/plain" data-consent="analytics">…</script>`, podnieś `CONSENT_VERSION` i przebuduj.
+- Inne treści zewnętrzne (np. YouTube) dodawaj z `data-consent` i `data-src` zamiast `src`.
 
 ## SEO i widoczność w AI
 

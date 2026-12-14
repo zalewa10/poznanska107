@@ -11,6 +11,7 @@ Treść strony głównej: tools/src/home.html
 Treści podstron, usługi i dane firmy: w tym pliku (sekcje DANE i STRONY).
 Style: assets/css/style.css, skrypty: assets/js/main.js
 """
+import re
 import json
 import os
 from datetime import date
@@ -124,6 +125,129 @@ STEPS = [
     ("Termin", "Ustalamy termin dogodny dla obu stron."),
     ("Realizacja i&nbsp;odbiór", "Wykonujemy prace, a&nbsp;przy odbiorze razem oglądamy efekt."),
 ]
+
+
+# =====================================================================
+# COOKIES I ZGODY — jedno źródło dla banera, ustawień i tabeli ciasteczek
+# =====================================================================
+CONSENT_COOKIE = "p107_consent"
+CONSENT_DAYS = 180
+# Podnieś numer, gdy dodajesz narzędzie lub kategorię — baner zapyta ponownie.
+CONSENT_VERSION = 1
+# active=False: kategoria jest gotowa, ale ukryta, bo strona nic w niej nie używa.
+# clear: nazwy własnych cookies usuwanych po wycofaniu zgody.
+# cookies: (nazwa, dostawca, cel, czas przechowywania)
+CONSENT_CATEGORIES = [
+    dict(key="necessary", name="Niezbędne", required=True, active=True,
+         desc="Potrzebne, aby strona pamiętała Twój wybór dotyczący cookies. Nie wymagają zgody i nie można ich wyłączyć.",
+         clear=[], cookies=[(CONSENT_COOKIE, "Poznańska 107 (ta strona)", "Zapamiętuje, na które kategorie wyrażasz zgodę, i datę wyboru.", "6 miesięcy")]),
+    dict(key="maps", name="Mapy Google", required=False, active=True,
+         desc="Mapa dojazdu osadzona z serwisu Google. Po włączeniu Google (Google Ireland Ltd.) otrzymuje m.in. Twój adres IP i może zapisywać własne pliki cookies.",
+         clear=[], cookies=[("NID i inne pliki Google", "Google (google.com)", "Działanie mapy, zapamiętywanie preferencji, bezpieczeństwo. Pliki ustawia i kontroluje Google.", "zwykle do 6 miesięcy; szczegóły w zasadach Google")]),
+    dict(key="analytics", name="Analityczne", required=False, active=False,
+         desc="Statystyki odwiedzin, które pomagają ulepszać stronę.", clear=["_ga", "_gid"], cookies=[]),
+    dict(key="marketing", name="Marketingowe", required=False, active=False,
+         desc="Pomiar skuteczności reklam i dopasowywanie ich treści.", clear=["_fbp", "_gcl_au"], cookies=[]),
+]
+
+
+def consent_options(prefix):
+    out = []
+    for c in (c for c in CONSENT_CATEGORIES if c["active"]):
+        cid = f"{prefix}-{c['key']}"
+        state = "checked disabled" if c["required"] else f'data-cc-cat="{c["key"]}" data-cc-clear="{",".join(c["clear"])}"'
+        always = ' <span class="cc-always">zawsze aktywne</span>' if c["required"] else ""
+        out.append(f'''<div class="cc-opt"><div><label for="{cid}">{c["name"]}</label>{always}<p id="{cid}-d">{c["desc"]}</p></div>
+      <input class="cc-switch" type="checkbox" role="switch" id="{cid}" aria-describedby="{cid}-d" {state}></div>''')
+    return "\n".join(out)
+
+
+def consent_html(P):
+    return f"""<section class="cc" id="cc" aria-labelledby="cc-h" data-cookie="{CONSENT_COOKIE}" data-days="{CONSENT_DAYS}" data-version="{CONSENT_VERSION}" data-path="{BASE_PATH}" hidden>
+  <h2 id="cc-h">Ciasteczka na tej stronie</h2>
+  <p>Zapisujemy niezbędny plik cookie, który pamięta Twój wybór. Za Twoją zgodą wczytamy też mapę Google — wtedy Google otrzyma m.in. Twój adres IP i może zapisać własne pliki cookies. Zgodę możesz zmienić w każdej chwili.</p>
+  <p class="cc-links"><a href="{P}polityka-cookies/">Polityka cookies</a><a href="{P}polityka-prywatnosci/">Polityka prywatności</a></p>
+  <div class="cc-btns">
+    <button class="btn" type="button" data-cc-accept>Akceptuję wszystkie</button>
+    <button class="btn" type="button" data-cc-reject>Odrzucam opcjonalne</button>
+    <button class="btn btn--ghost" type="button" data-cc-open>Ustawienia</button>
+  </div>
+</section>
+<dialog class="cc-dlg" id="cc-dlg" aria-labelledby="cc-dlg-h">
+  <form class="cc-form" data-cc-form>
+    <div class="cc-dlg__top"><h2 id="cc-dlg-h">Ustawienia cookies</h2><button class="round" type="button" aria-label="Zamknij" data-cc-close>{ICON("i-x")}</button></div>
+    {consent_options("dlg")}
+    <p class="cc-links"><a href="{P}polityka-cookies/">Pełna lista ciasteczek</a></p>
+    <div class="cc-btns">
+      <button class="btn" type="button" data-cc-accept>Akceptuję wszystkie</button>
+      <button class="btn" type="button" data-cc-reject>Odrzucam opcjonalne</button>
+      <button class="btn btn--ghost" type="submit">Zapisz wybór</button>
+    </div>
+  </form>
+</dialog>"""
+
+
+def map_frame(title, src):
+    return f"""<iframe title="{title}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-consent="maps" data-src="{src}" hidden></iframe>
+        <div class="map__consent" data-consent-ph="maps">
+          <p>Mapa Google wczyta się po wyrażeniu zgody. Google otrzyma wtedy m.in. Twój adres IP i może zapisać pliki cookies.</p>
+          <button class="btn" type="button" data-cc-grant="maps">Pokaż mapę</button>
+          <a href="{FIRM['maps_dir']}" target="_blank" rel="noopener">Otwórz w Mapach Google ↗</a>
+        </div>"""
+
+
+def legal_pages(pages):
+    P = "../"
+    cats = [c for c in CONSENT_CATEGORIES if c["active"]]
+    tables = "".join(
+        f'''<h3>{c["name"]}</h3><div class="cc-table"><table>
+        <thead><tr><th scope="col">Nazwa</th><th scope="col">Dostawca</th><th scope="col">Cel</th><th scope="col">Czas</th></tr></thead>
+        <tbody>{"".join(f"<tr><td data-l='Nazwa'>{n}</td><td data-l='Dostawca'>{pr}</td><td data-l='Cel'>{cel}</td><td data-l='Czas'>{t}</td></tr>" for n, pr, cel, t in c["cookies"])}</tbody>
+      </table></div>''' for c in cats if c["cookies"])
+    body = page_hero(P, [("Polityka cookies", "polityka-cookies/")], "Polityka <em>cookies</em>",
+                     "Tu zmienisz lub wycofasz zgodę i sprawdzisz, jakie pliki cookies zapisuje strona.") + f"""
+<section class="sec" style="padding-top:clamp(24px,4vw,56px)">
+  <div class="wrap legal-doc">
+    <h2 id="ustawienia">Twoje ustawienia</h2>
+    <p data-cc-status role="status">Nie dokonano jeszcze wyboru.</p>
+    <noscript><p>Bez JavaScriptu strona nie zapisuje cookies i nie wczytuje mapy.</p></noscript>
+    <form class="cc-form cc-form--page" data-cc-form>
+      {consent_options("page")}
+      <div class="cc-btns">
+        <button class="btn" type="button" data-cc-accept>Akceptuję wszystkie</button>
+        <button class="btn" type="button" data-cc-reject>Odrzucam opcjonalne</button>
+        <button class="btn btn--ghost" type="submit">Zapisz wybór</button>
+      </div>
+    </form>
+    <h2>Lista ciasteczek</h2>
+    {tables}
+    <p>Zasady Google dotyczące plików cookies: <a href="https://policies.google.com/technologies/cookies?hl=pl" target="_blank" rel="noopener">policies.google.com/technologies/cookies</a>.</p>
+    <h2>Czym są pliki cookies</h2>
+    <p>To małe pliki tekstowe zapisywane w Twojej przeglądarce. Pliki niezbędne zapisujemy bez zgody, pozostałe dopiero po jej wyrażeniu. Odmowa nie ogranicza dostępu do treści strony — nie zobaczysz jedynie osadzonej mapy.</p>
+    <h2>Jak wycofać zgodę</h2>
+    <p>Zmień ustawienia powyżej albo wybierz „Ustawienia cookies” w stopce. Wycofanie nie wpływa na zgodność z prawem wcześniejszego przetwarzania. Zapisane pliki usuniesz też w ustawieniach przeglądarki.</p>
+    <p>Więcej o przetwarzaniu danych: <a href="{P}polityka-prywatnosci/">polityka prywatności</a>.</p>
+  </div>
+</section>"""
+    pages.append(("polityka-cookies/", render("polityka-cookies/", "Polityka cookies i ustawienia zgód | Poznańska 107",
+                  "Lista plików cookies na stronie Poznańska 107 i ustawienia zgód: zmień lub wycofaj zgodę w dowolnym momencie.",
+                  body, crumbs=[("Polityka cookies", "polityka-cookies/")])))
+
+    sections = ["Administrator danych", "Jakie dane przetwarzamy", "Cele i podstawy prawne", "Odbiorcy danych",
+                "Przekazywanie danych poza EOG", "Okres przechowywania", "Twoje prawa", "Kontakt w sprawie danych"]
+    content = "".join(f"<h2>{i}. {h}</h2><p>{LOREM[0]}</p><p>{LOREM[1]}</p>" for i, h in enumerate(sections, 1))
+    body = page_hero(P, [("Polityka prywatności", "polityka-prywatnosci/")], "Polityka <em>prywatności</em>",
+                     "Zasady przetwarzania danych osobowych. Treść w przygotowaniu.") + f"""
+<section class="sec" style="padding-top:clamp(24px,4vw,56px)">
+  <div class="wrap legal-doc">
+    {content}
+    <h2>Pliki cookies</h2>
+    <p>Listę plików cookies i ustawienia zgód znajdziesz w <a href="{P}polityka-cookies/">polityce cookies</a>.</p>
+  </div>
+</section>"""
+    pages.append(("polityka-prywatnosci/", render("polityka-prywatnosci/", "Polityka prywatności | Poznańska 107",
+                  "Polityka prywatności strony studia detailingu Poznańska 107 w Komornikach.",
+                  body, crumbs=[("Polityka prywatności", "polityka-prywatnosci/")])))
 
 
 # =====================================================================
@@ -257,7 +381,7 @@ def footer(P):
       <nav aria-label="Stopka — usługi"><h4>Usługi</h4><ul>{groups}<li><a href="#" data-shop>Sklep Mylna25.pl ↗</a></li></ul></nav>
       <div><h4>Kontakt</h4><address style="font-style:normal"><ul><li><a href="tel:{FIRM['phone']}">{FIRM['phone_h']}</a></li><li>{FIRM['street']}, {FIRM['city']}</li><li>{FIRM['hours']}</li></ul></address></div>
     </div>
-    <div class="legal"><span>© {date.today().year} Poznańska 107. Wszelkie prawa zastrzeżone.</span><span>Projekt i&nbsp;wykonanie: Krzysztof Zalewski</span></div>
+    <div class="legal"><span>© {date.today().year} Poznańska 107. Wszelkie prawa zastrzeżone.</span><nav class="legal__links" aria-label="Informacje prawne"><a href="{P}polityka-prywatnosci/">Polityka prywatności</a><a href="{P}polityka-cookies/">Polityka cookies</a><button type="button" data-cc-open>Ustawienia cookies</button></nav><span>Projekt i&nbsp;wykonanie: Krzysztof Zalewski</span></div>
   </div>
 </footer>"""
 
@@ -319,7 +443,9 @@ def chrome_tail(P):
   </div>
 </dialog>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>"""
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+{consent_html(P)}"""
 
 
 # =====================================================================
@@ -462,13 +588,14 @@ def render(path, title, desc, body, current=None, crumbs=None, page_type="WebPag
 {header(P, current)}
 
 <main id="main">
-{body.replace('{{P}}', P)}
+{re.sub(r'<iframe title="(Mapa[^"]*)"[^>]*? src="([^"]*)"></iframe>', lambda m: map_frame(m[1], m[2]), body).replace('{{P}}', P)}
 </main>
 
 {footer(P)}
 
 {chrome_tail(P)}
 
+<script src="{P}assets/js/consent.js" defer></script>
 <script src="{P}assets/js/main.js" defer></script>
 </body>
 </html>
@@ -518,7 +645,7 @@ def contact_block():
         </div>
       </div>
       <div class="map reveal">
-        <iframe title="Mapa dojazdu — {FIRM['street']}, {FIRM['city']}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{FIRM['maps_embed']}"></iframe>
+        {map_frame(f"Mapa dojazdu — {FIRM['street']}, {FIRM['city']}", FIRM['maps_embed'])}
         <span class="map__pin">Poznańska 107</span>
       </div>
     </div>"""
@@ -689,6 +816,9 @@ def build():
     pages.append(("kontakt/", render("kontakt/", "Kontakt — Poznańska 107, Komorniki | tel. +48 733 222 954",
                                      f"Kontakt ze studiem detailingu Poznańska 107: {FIRM['street']}, {FIRM['postal']} {FIRM['city']}. Telefon {FIRM['phone_h']}, godziny otwarcia {FIRM['hours']}. Mapa dojazdu.",
                                      body, current="kontakt", crumbs=[("Kontakt", "kontakt/")], page_type="ContactPage")))
+
+    # ---------- Polityki ----------
+    legal_pages(pages)
 
     # ---------- 404 ----------
     body = f"""<section class="page-hero notfound">

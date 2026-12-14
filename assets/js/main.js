@@ -201,9 +201,9 @@
       }), { rootMargin: '-45% 0px -50% 0px' });
       $$('[data-tip]').forEach(s => tipIO.observe(s));
     }
-    let seen = false; try { seen = sessionStorage.getItem('p107-peek') === '1'; } catch (e) {}
-    if (!seen && !reduce && matchMedia('(min-width:981px)').matches) {
-      setTimeout(() => { f.classList.add('is-open'); setTimeout(() => f.classList.remove('is-open'), 3400); try { sessionStorage.setItem('p107-peek', '1'); } catch (e) {} }, 4200);
+    // tylko na stronie głównej; nic nie zapisujemy w przeglądarce
+    if ($('[data-hero]') && !reduce && matchMedia('(min-width:981px)').matches) {
+      setTimeout(() => { f.classList.add('is-open'); setTimeout(() => f.classList.remove('is-open'), 3400); }, 4200);
     }
   })();
 })();
