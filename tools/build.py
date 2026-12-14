@@ -395,12 +395,11 @@ def breadcrumbs_html(P, crumbs):
     return '<nav class="crumbs" aria-label="Okruszki">\n        <ol>' + "".join(items) + '</ol>\n      </nav>'
 
 
-def page_hero(P, crumbs, kicker, h1, lead, ctas="", bg=None):
+def page_hero(P, crumbs, h1, lead, ctas="", bg=None):
     bg_html = (f'\n  <div class="page-hero__bg" aria-hidden="true"><img src="{img(bg, 2000)}" alt="" width="2000" height="1250" fetchpriority="high"></div>\n  <div class="page-hero__shade"></div>' if bg else '')
     return f"""<section class="page-hero{' page-hero--img' if bg else ''}" aria-labelledby="h1">{bg_html}
   <div class="wrap">
       {breadcrumbs_html(P, crumbs)}
-    <p class="kicker">{kicker}</p>
     <h1 class="d h1" id="h1">{h1}</h1>
     <p class="lead">{lead}</p>
     {f'<div class="page-hero__cta">{ctas}</div>' if ctas else ''}
@@ -546,7 +545,7 @@ def build():
       <div class="svc-group__h reveal"><h2>{gname}</h2><span>{len(items):02d}</span></div>
       <div class="grid {cls}">{''.join(card(P, s, i) for i, s in enumerate(items))}</div>
     </div>""")
-    body = page_hero(P, [("Usługi", "uslugi/")], "Studio detailingu · Komorniki", "Usługi <em>detailingowe</em>",
+    body = page_hero(P, [("Usługi", "uslugi/")], "Usługi <em>detailingowe</em>",
                      "Trzy obszary, jedna zasada: najpierw rozmawiamy, potem proponujemy rozwiązanie. Nie ma gotowych pakietów — jest to, czego potrzebuje Twoje auto.",
                      BTN_CALL("Zadzwoń", FIRM["phone_h"])) + f"""
 <section class="sec" style="padding-top:clamp(24px,4vw,56px)">
@@ -579,7 +578,7 @@ def build():
       <div class="ba__knob"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
       <input type="range" min="0" max="100" value="50" aria-label="Porównanie przed i po — przesuń suwak">
     </div>"""
-        body = page_hero(P, [("Usługi", "uslugi/"), (s["name"], path)], GROUP_NAME[s["group"]], s["name"], s["desc"],
+        body = page_hero(P, [("Usługi", "uslugi/"), (s["name"], path)], s["name"], s["desc"],
                          BTN_CALL("Zadzwoń", FIRM["phone_h"]) + f'<a class="btn btn--ghost" href="{P}uslugi/">Wszystkie usługi {ICON("i-arrow")}</a>',
                          bg=s["hero"]) + f"""
 <section class="sec" style="padding-top:clamp(56px,7vw,104px)" data-tip="Chemia i akcesoria detailingowe — w naszym sklepie.">
@@ -622,7 +621,7 @@ def build():
     items = "".join(
         f'<button class="gal-item reveal" type="button" data-cat="{c}" data-full="{pid}" data-t="{t}"><img src="{img(pid, w if w < 1000 else 1000, 70)}" alt="{t}" width="{w}" height="{h}" loading="lazy"><figcaption><strong>{t}</strong><span class="mono">{GROUP_NAME[c]}</span></figcaption></button>'
         for pid, c, t, w, h in GALLERY)
-    body = page_hero(P, [("Realizacje", "realizacje/")], "Galeria prac", "Efekty widać. <em>Zobacz sam.</em>",
+    body = page_hero(P, [("Realizacje", "realizacje/")], "Efekty widać. <em>Zobacz sam.</em>",
                      "Wybór prac z&nbsp;naszego studia. Kliknij zdjęcie, aby je powiększyć — a&nbsp;jeśli chcesz zobaczyć konkretny rodzaj usługi, zadzwoń.") + f"""
 <section class="sec" style="padding-top:clamp(24px,4vw,56px)">
   <div class="wrap">
@@ -638,7 +637,7 @@ def build():
                                         body, current="realizacje", crumbs=[("Realizacje", "realizacje/")], page_type="CollectionPage", extra=[gallery_ld])))
 
     # ---------- O nas ----------
-    body = page_hero(P, [("O nas", "o-nas/")], "Od 2014 roku w Komornikach", "Małe studio, <em>duża uwaga.</em>",
+    body = page_hero(P, [("O nas", "o-nas/")], "Małe studio, <em>duża uwaga.</em>",
                      "Od&nbsp;2014&nbsp;roku zajmujemy się detailingiem w&nbsp;Komornikach. Każdemu autu poświęcamy tyle uwagi, ile potrzebuje — bez pośpiechu i&nbsp;bez gotowych szablonów.",
                      bg="1665326278095-6526bd0990d8") + f"""
 <section class="sec" style="padding-top:clamp(56px,7vw,104px)" data-tip="Nasze produkty pochodzą z jednego miejsca — sklepu Mylna25.">
@@ -680,7 +679,7 @@ def build():
                                    body, current="o-nas", crumbs=[("O nas", "o-nas/")], page_type="AboutPage")))
 
     # ---------- Kontakt ----------
-    body = page_hero(P, [("Kontakt", "kontakt/")], "Zadzwoń lub przyjedź", "Zadzwoń. <em>Resztą zajmiemy się razem.</em>",
+    body = page_hero(P, [("Kontakt", "kontakt/")], "Zadzwoń. <em>Resztą zajmiemy się razem.</em>",
                      f"{FIRM['street']}, {FIRM['postal']} {FIRM['city']} · {FIRM['hours']}") + f"""
 <section class="sec" style="padding-top:clamp(24px,4vw,56px)" data-tip="Zajrzyj też do sklepu — chemia i akcesoria detailingowe.">
   <div class="wrap">
